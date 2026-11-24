@@ -1,0 +1,147 @@
+\section{Examples and a quantitative comparison}\label{sec:examples}
+\subsection{Gap-dependent constants and a large uniform constant}
+Let
+\[
+ f_A(x,y)=e^x+Ay,\qquad
+ Q=[0,R]\times[0,1],\qquad R,A>0,\qquad D=\sqrt{R^2+1}.
+\]
+This function is convex, its minimum is at $(0,0)$, and
+$\nabla f_A(0,0)=(1,A)$.
+The full linear minimizer is $(0,0)$, so
+\[
+ G(x,y)=xe^x+Ay,\qquad
+ \|\nabla^2 f_A(x,y)\|=e^x\le1+xe^x\le1+G(x,y).
+\]
+Indeed, $(1-x)e^x$ is nonincreasing for $x\ge0$ and equals one
+at zero. Thus $L_0=L_1=1$ work for every $R,A$, whereas the
+smallest uniform Hessian bound on $Q$ is $L=e^R$.
+
+This example is retained only as a control: the linear oracle
+returns the minimizer, so a full initial step solves the problem.
+Varying $A$ from $(R,0)$ adds no new trajectories.
+
+\subsection{Separating the models with a nontrivial linear oracle}
+Consider the family
+\begin{equation}\label{eq:separation_family}
+ f(u,v,z)=e^u+e^R v+\tfrac12 z^2,\qquad
+ Q=[0,R]\times[0,1]\times[-1,1],\quad R\ge2.
+\end{equation}
+The unique minimizer is $(0,0,0)$, with gradient $(1,e^R,0)$,
+and $D=\sqrt{R^2+5}$. The linear minimizer has first two coordinates
+$0,0$ and, for $z\ne0$, third coordinate $-\operatorname{sign}(z)$.
+In particular, from $(R,0,1)$ it is not the global minimizer.
+Throughout $Q$,
+\[
+ G(u,v,z)=ue^u+e^R v+z^2+|z|,
+ \qquad \|\nabla^2 f\|=e^u\le1+G(u,v,z).
+\]
+Thus $L_0=L_1=1$, $\gamma=1$ are independent of $R$.
+
+\begin{theorem}[Polynomial versus exponential dependence]\label{thm:separation}
+For \eqref{eq:separation_family} from $(R,0,1)$ at any fixed
+accuracy $0<\varepsilon<1$, the gap-log rule reaches the certificate
+in $O(R^3)$ updates as $R\to\infty$.
+For the matched norm-log rule \eqref{eq:norm_log} with any fixed
+valid pair $K_0,K_1\ge0$, reaching even true objective error at most
+$\varepsilon$ requires at least
+\[
+ \frac{e^{R-1}-1}{e^{3\sqrt2}-1}
+\]
+updates. The same lower bound holds for the ordinary short step
+with any valid uniform constant $L$.
+\end{theorem}
+\begin{proof}
+The upper bound follows by substituting $G(x_0)=Re^R+2$,
+$D^2=R^2+5$, $L_0=L_1=1$, $\gamma=1$ in
+\eqref{eq:gap_iteration_bound}.
+
+At $(R,0,0)$ the gradient norm is $\sqrt2 e^R$ and the Hessian
+norm is $e^R$. Any valid pair therefore satisfies
+$K_0+K_1\sqrt2 e^R\ge e^R$. As the gradient norm everywhere on $Q$
+is at least $e^R$,
+\[
+ K_0+K_1\|\nabla f(x)\|\ge e^R/\sqrt2.
+\]
+By $\log(1+t)\le t$ (or the quadratic limit for $K_1=0$), the
+norm-log step is at most
+$G(x)/((K_0+K_1\|\nabla f(x)\|)\|s-x\|^2)$.
+A uniform short step with $L\ge e^R$ satisfies the same upper bound
+with coefficient $e^R/\sqrt2$.
+
+All iterates have $v=0$. Until the first iterate with $u<1$,
+let $h=\alpha u$ be the decrease of the first coordinate.
+Using $\|s-x\|^2\ge u^2$ and $z^2+|z|\le2$, we get
+\[
+ 0\le h\le\sqrt2 e^{-R}(e^u+2/u)
+ \le3\sqrt2 e^{u-R}\le3\sqrt2.
+\]
+Convexity of the exponential on $[0,3\sqrt2]$ yields
+\[
+ e^{-(u-h)}-e^{-u}\le(e^{3\sqrt2}-1)e^{-R}.
+\]
+Initially $e^{-u}=e^{-R}$. Objective error below one requires
+$u<1$, hence $e^{-u}>e^{-1}$. Summing up to the first such
+step proves the lower bound.
+\end{proof}
+This separates fixed explicit rules, not adaptive step selection.
+The constructed family isolates the effect of a large normal
+gradient component.
+
+\subsection{The case $L_0=0$ on a triangle}
+Consider
+\begin{equation}\label{eq:triangle}
+ f(u,v)=u+u^3(1+v^2/4),\qquad
+ Q=\operatorname{conv}\{(0,0),(1,1),(1/20,-1)\}.
+\end{equation}
+On $Q$, $0\le u\le1$ and $|v|\le1$.
+\[
+ \nabla^2 f(u,v)=
+ \begin{pmatrix}
+ 6u(1+v^2/4)&3u^2v/2\\
+ 3u^2v/2&u^3/2
+ \end{pmatrix},
+ \qquad
+ \det\nabla^2 f=3u^4(1-v^2/2).
+\]
+The Hessian is positive semidefinite and its norm is at most its
+trace, which is at most $8u$. Since $(0,0)\in Q$,
+\[
+ G(u,v)\ge\langle\nabla f(u,v),(u,v)\rangle\ge u.
+\]
+Thus $L_0=0$, $L_1=8$, $\gamma=1$ are valid. The minimizer $(0,0)$
+is unique, its gradient is $(1,0)$, and $Q$ is not strongly convex.
+At $(1,1)$ the gradient is $(19/4,1/2)$ and
+$\langle\nabla f(1,1),(1/20,-1)\rangle=-21/80<0$.
+The first linear minimizer is therefore the other vertex, not the
+global minimizer. Theorem~\ref{thm:face} guarantees exact finite
+termination when the logarithmic rule is continued.
+
+\subsection{A nonconvex objective with a nonzero optimal gradient}
+On $Q=[0,1]$, consider
+\[
+ f(x)=\int_0^x e^{-2t^2}\,dt.
+\]
+The minimizer is $x^*=0$, $f'(0)=1$, and $f''(x)<0$ for $x>0$.
+Moreover,
+\[
+ G(x)=xe^{-2x^2},\qquad
+ |f''(x)|=4G(x),\qquad
+ xf'(x)\ge e^{-2}x\ge e^{-2}f(x).
+\]
+Thus \eqref{eq:gap_smoothness} holds with $L_0=0,L_1=4$,
+and \eqref{eq:quasar} holds with $\gamma=e^{-2}$.
+This is a nonconvex member of the stated class.
+
+From $x_0=1$, the first logarithmic step gives
+$x_1=1-(\log2)/4\in(1/2,1)$.
+Since $xe^{-2x^2}$ decreases with $x$ on $(1/2,1]$,
+$G(x_1)>G(x_0)$ even though $f(x_1)<f(x_0)$.
+This explains why the stopping proof uses the monotone quantity
+$f(x_k)-\ell_k$ rather than assuming monotonicity of $G(x_k)$.
+The gradient norm increases toward one as the iterates approach
+the constrained minimum.
+
+Here too the linear oracle returns the minimizer $0$ and exact line search
+selects the full step. The purpose of this example is to verify membership
+in a nonconvex pure-gap class and the nonmonotonicity of $G$, not to
+demonstrate a difficult numerical problem.

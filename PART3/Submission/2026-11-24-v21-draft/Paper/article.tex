@@ -1,0 +1,44 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,float}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\hypersetup{pdftitle={Frank-Wolfe under gap-dependent smoothness},pdfauthor={Yaroslav P. Lyakhov and Stepan A. Suvorov}}
+\title{Frank-Wolfe under gap-dependent smoothness}
+\author{Yaroslav P. Lyakhov \and Stepan A. Suvorov}
+\date{24 November 2026 (v21 draft)}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the constrained curvature condition
+$\|\nabla^2f(x)\|\le L_0+L_1G(x)$, where $G$ is the full Frank-Wolfe gap.
+A directional transport bound yields logarithmic and rational descent
+steps. For quasar-convex objectives, a computable stopping certificate
+gives an update bound separating the $L_0/\varepsilon$ and
+$L_1\log(1/\varepsilon)$ contributions.
+When $L_0=0$, the minimizer set is the face exposed by the gradient
+at a minimizer; for a unique minimizer on a polytope, the logarithmic
+rule reaches it in finitely many updates in exact arithmetic.
+On a family with a large normal gradient component, we prove a
+polynomial versus exponential separation between explicit gap-based
+and gradient-norm-based steps. We also give bounds for strongly convex
+domains and Armijo search. Synthetic experiments illustrate both the
+benefits of gap-dependent parameters and limitations relative to
+adaptive competitors.
+\end{abstract}
+\input{model}
+\input{step}
+\input{rates}
+\input{armijo}
+\input{structure}
+\input{examples}
+\input{experiments}
+\input{discussion}
+\input{references}
+\end{document}

@@ -1,0 +1,167 @@
+\section{Reproducible numerical comparisons}\label{sec:experiments}
+The one-dimensional controls from v20 are retained with their
+original data. Below we focus on problems with nontrivial FW directions.
+
+\subsection{Protocol for multidimensional regression}
+We use \eqref{eq:poisson} over Euclidean balls. For
+$n\in\{4,12\}$ and seeds $11,29,47$, draw $m=12n$ independent
+standard Gaussian rows and normalize each to unit Euclidean norm.
+Draw a further Gaussian vector and scale its norm to $1.2$; call it
+$b$. Generate integer counts $y_i\sim\operatorname{Poisson}(e^{a_i^Tb})$.
+Use radii $R\in\{0.5,2,4\}$ and starts $0,Re_1,-Re_1$.
+The six datasets, three radii and three starts give 18 constrained
+problems and 54 starting configurations. Radii and starts sharing data
+are dependent conditions, not independent statistical samples.
+
+All methods use \eqref{eq:stop}, $\gamma=1$, $\varepsilon=10^{-4}$,
+and a cap of 20,000 outer attempts. Parameters are fixed in
+\texttt{benchmark\_multidim.py} and written to the protocol file
+before execution. The matrices and counts are saved.
+Proposition~\ref{prop:poisson} supplies gap and norm parameters;
+\eqref{eq:poisson_uniform} supplies the uniform bound.
+These bounds are not tuned after observing performance.
+
+Eight rules are compared. Gap-log uses \eqref{eq:log_step};
+Global-$L$ uses $\min\{1,G/(L\|s-x\|^2)\}$; Open-loop uses $2/(k+2)$.
+Armijo starts at $1$ and halves until \eqref{eq:armijo} holds.
+Backtracking uses the quadratic-model test of~\cite{pedregosa},
+with initial estimate $M=1$, per-iteration initial trial $M/2$,
+and doubling on failure. Norm-based uses
+$\min\{1,G/[e(K_0+K_1\|\nabla f\|)\|s-x\|^2]\}$ from~\cite{vyguzov}.
+Line bisection checks the endpoint derivative, then bisects a
+sign-changing bracket to width $10^{-12}$; it approximates exact
+line search. AC-FW implements Algorithms~1--2 and damping (6),
+with $\delta=1$, of~\cite{acfw}; its compulsory initial LMO move is
+charged and may increase the objective. The implementations are
+independent of the cited authors' software.
+
+Function, full-gradient and LMO counters increment on every actual call.
+Rejected function trials and gradients used in bisection are counted.
+Accepted function values are reused; after an AC rejection the unchanged
+gradient and atom are reused. No solver receives an optimum.
+Separately, SLSQP gives a diagnostic interval $[f(z)-G(z),f(z)]$;
+its largest computed width is $2.75\cdot10^{-7}$.
+Seven of the 18 reference solutions are on the boundary and eleven
+are interior according to the recorded tolerance. These are
+floating-point diagnostics, not exact optimality proofs.
+
+\subsection{Results and computational costs}
+There are 432 recorded solver runs. Gap-log and six other methods
+converge in all 54 configurations; Open-loop reaches the cap in nine,
+all with $n=4,R=4$. The unfinished final certificates range from
+$1.07\cdot10^{-4}$ to $1.80\cdot10^{-4}$ and remain in all summaries.
+Table~\ref{tab:costs} reports medians over all 54 configurations,
+including capped endpoints. The costs of a capped method must not
+be interpreted as guaranteed costs to convergence.
+
+\begin{table}[ht]
+\centering\small
+\caption{Recorded costs: successes, updates $N$, function calls $F$,
+gradient calls $H$, LMO calls $V$, and milliseconds.
+Time is first the median of three sequential untraced repetitions
+per configuration, then the median across configurations;
+validation and file output are excluded.}\label{tab:costs}
+\begin{tabular}{lrrrrrr}
+\toprule
+Rule & Success & $N$ & $F$ & $H$ & $V$ & ms\\
+\midrule
+\csname @@input\endcsname multidim_table.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+At $R=4$, Gap-log improves on the supplied uniform bound in median
+updates (216.5 versus 819), whereas the uniform rule is cheaper at
+the two smaller radii. Backtracking and AC-FW are substantially cheaper
+than Gap-log on this collection. Armijo uses fewer gradients and LMOs
+but pays for repeated function trials; line bisection uses many gradients.
+Separating oracle types changes the interpretation of update counts.
+The experiment supports limitations of a fixed global bound in some
+regimes, but not superiority over adaptive alternatives.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/multidim_en.pdf}
+\caption{Median best recorded certificate versus separate oracle budgets
+over the same 54 configurations. Values after termination or the run cap
+are held at the last best recorded value. The dotted line is $10^{-4}$.
+The panels use different cost units, which are not added together.}
+\label{fig:cost_curves}
+\end{figure}
+
+\paragraph{Reproducibility.}
+The original 432 runs, figure, table and checks are retained unchanged
+in the v20 directory. New runs use the independent script
+\texttt{Code/check\_v21.py} supplied with this revision.
+It checks descent and step bounds, and iteration bounds on the
+Poisson cases. For the triangle, Hessian and gap inequalities are also
+checked at 10,000 randomly sampled feasible points.
+These checks do not replace proofs.
+
+\subsection{Separating the step formula from the model}
+Six rules were rerun on the same 54 starting configurations.
+The rational step \eqref{eq:rational_step} and matched norm-log
+step \eqref{eq:norm_log} are included. All reached certificate $10^{-4}$.
+For explicit steps each oracle count is $N+1$.
+The table reports medians of the independent reruns; old timings
+are not mixed with the new measurements.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Rule & $R=0.5$ & $R=2$ & $R=4$ & All $N$ & All $F$\\
+\midrule
+Gap-log & 9 & 96 & 216.5 & 86.5 & 87.5\\
+Gap-rational & 9 & 102 & 231 & 93.5 & 94.5\\
+Norm-log & 8.5 & 94.5 & 207.5 & 83 & 84\\
+Global-$L$ & 3 & 69.5 & 819 & 69.5 & 70.5\\
+Armijo & 4 & 16 & 13 & 12.5 & 91\\
+Backtracking & 3 & 16.5 & 13.5 & 12.5 & 24.5\\
+\bottomrule
+\end{tabular}
+\caption{Median updates by radius and overall, and median function
+evaluations over all configurations.}
+\end{table}
+Overall, Norm-log takes slightly fewer updates than Gap-log on
+these cases, and Gap-rational slightly more. The benefit of the
+gap-dependent model is therefore not universal.
+
+\subsection{New analytical examples}
+For \eqref{eq:separation_family}, we use start $(R,0,1)$,
+$L_0=L_1=1$, $K_0=0$, $K_1=1$, $L=e^R$, $\varepsilon=10^{-4}$,
+and a cap of 20,000 updates. The oracle selects a zero third
+coordinate when the third gradient component is zero.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{r|rrrrrr}
+\toprule
+$R$ & Gap-log & Gap-rat. & Norm-log & Global-$L$ & Armijo & Backtr.\\
+\midrule
+2 & 10041 & 10067 & $20000^\dagger$ & $20000^\dagger$ & 2 & 7900\\
+4 & 10064 & 10110 & $20000^\dagger$ & $20000^\dagger$ & 11246 & 7854\\
+6 & 10096 & 10167 & $20000^\dagger$ & $20000^\dagger$ & 9601 & 7962\\
+8 & 10135 & 10237 & $20000^\dagger$ & $20000^\dagger$ & 12005 & 7942\\
+10 & 10181 & 10319 & $20000^\dagger$ & $20000^\dagger$ & 11227 & 7917\\
+\bottomrule
+\end{tabular}
+\caption{Updates on the separation family. A dagger indicates
+a capped run that did not reach the target certificate.}
+\end{table}
+Neither Norm-log nor Global-$L$ reached the target in any of the five
+runs. Gap-log and Gap-rational succeeded in all five; Backtracking
+also succeeded and used fewer updates.
+Gap-log and Gap-rational use $N+1$ function evaluations; Armijo and
+Backtracking require additional trials. For example, at $R=10$,
+Gap-log uses 10,182 function evaluations, Armijo 145,874, and
+Backtracking 15,835. This is an advantage in function evaluations
+over these adaptive implementations, not an advantage in every cost.
+
+On the triangle \eqref{eq:triangle} from $(1,1)$ with
+$D=\sqrt{1961}/20$, $L_0=0,L_1=8$, $K_0=0,K_1=8D$, and $L=8$,
+all six rules reached $(0,0)$ in the recorded arithmetic.
+For tolerances $10^{-4},10^{-8},10^{-12}$, Gap-log, Gap-rational,
+Norm-log, Global-$L$, Armijo and Backtracking required respectively
+22, 38, 50, 8, 2 and 2 updates. This illustrates Theorem~\ref{thm:face},
+not superiority over adaptive search.

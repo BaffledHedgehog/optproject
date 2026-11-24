@@ -1,0 +1,47 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec}
+\usepackage[english,russian]{babel}
+\IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}}{\setmainfont{Times New Roman}}
+\IfFontExistsTF{Liberation Sans}{\setsansfont{Liberation Sans}}{\setsansfont{Arial}}
+\IfFontExistsTF{DejaVu Sans Mono}{\setmonofont{DejaVu Sans Mono}[Scale=0.82]}{\setmonofont{Consolas}[Scale=0.82]}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,float}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Теорема}[section]
+\newtheorem{lemma}[theorem]{Лемма}
+\newtheorem{proposition}[theorem]{Утверждение}
+\newtheorem{corollary}[theorem]{Следствие}
+\hypersetup{pdftitle={Метод Франк-Вульф при гладкости через зазор},pdfauthor={Ярослав П. Ляхов и Степан А. Суворов}}
+\title{Метод Франк-Вульф при гладкости через зазор}
+\author{Ярослав П. Ляхов \and Степан А. Суворов}
+\date{24 ноября 2026 (проект v21)}
+\begin{document}
+\maketitle
+\begin{abstract}
+Рассматривается условие $\|\nabla^2f(x)\|\le L_0+L_1G(x)$,
+где $G$ --- полный зазор метода Франк-Вульф на допустимом множестве.
+Из оценки переноса кривизны выводятся логарифмический и рациональный
+шаги с гарантией спуска. Для квазар-выпуклых функций получена оценка
+числа обновлений с проверяемым критерием остановки, разделяющая
+вклады $L_0/\varepsilon$ и $L_1\log(1/\varepsilon)$.
+При $L_0=0$ множество минимумов является гранью, выделенной
+градиентом в минимуме; при единственном минимуме на многограннике
+логарифмический метод достигает его за конечное число шагов в точной
+арифметике. На семействе с большой нормальной компонентой градиента
+доказано разделение полиномиальной и экспоненциальной сложностей
+для явных шагов через зазор и через норму градиента.
+Для сильно выпуклых областей и поиска Армихо также получены оценки.
+Сравнение на синтетических задачах показывает как преимущества
+параметров через зазор, так и ограничения относительно адаптивных методов.
+\end{abstract}
+\input{model}
+\input{step}
+\input{rates}
+\input{armijo}
+\input{structure}
+\input{examples}
+\input{experiments}
+\input{discussion}
+\input{references}
+\end{document}

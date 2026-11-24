@@ -1,0 +1,20 @@
+\section{Limitations and interpretation}
+Gap-dependent smoothness can remove a large normal gradient component
+from the step coefficient. Theorem~\ref{thm:separation} shows that
+this can change the dependence on domain size even between matched
+logarithmic formulas. Theorem~\ref{thm:face} describes the geometry
+of the more restrictive case $L_0=0$.
+
+Explicit steps require valid $L_0,L_1,D$; the certificate additionally
+requires valid $\gamma$. Proposition~\ref{prop:poisson} supplies
+parameters for a concrete class, not a general estimation procedure.
+The guarantees require exact oracles; robustness to approximate or
+stochastic oracles remains open. Adaptive rules do not need fixed
+global parameters and often take fewer updates. The experiments
+do not establish universal superiority or optimal complexity bounds.
+
+\paragraph{Use of computational tools.}
+AI tools assisted with derivations, checks, implementation, and writing.
+The authors are responsible for the mathematical claims and reported results.
+Symbolic identities, floating-point controls, and mathematical proofs are
+reported separately; no formal proof-assistant certification is claimed.
