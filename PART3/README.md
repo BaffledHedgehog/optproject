@@ -3,7 +3,8 @@
 Основная статья — **v20 от 14.11.2026**, гладкость через полный FW-зазор.
 Авторы: Yaroslav P. Lyakhov и Stepan A. Suvorov.
 
-- [Русский PDF](Submission/2026-11-14-v20/paper_ru_v20.pdf), 13 страниц.
+- [Русский PDF](Submission/2026-11-14-v20/paper_ru_v20.pdf), 14 страниц;
+  русский текст отредактирован 1 декабря 2026 года.
 - [English PDF](Submission/2026-11-14-v20/paper_en_v20.pdf), 12 pages.
 - [Исходники и инструкции](Submission/2026-11-14-v20/README_RU.txt).
 - [Краткое объяснение](Submission/2026-11-14-v20/guide_professor_v20.txt).

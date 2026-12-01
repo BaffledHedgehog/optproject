@@ -10,13 +10,14 @@
     "pdf_created": true
   },
   "ru": {
-    "archive_sha256": "eac8156661096680930fedb72e76a1d172ef7e9409b6a8ff89cea721b053e535",
+    "archive_sha256": "0aad9f714470c235f643f84978d592a98f5c556f3971086c16a30d99ded15045",
     "passes": [
       0,
       0,
       0
     ],
     "warnings": [],
-    "pdf_created": true
+    "pdf_created": true,
+    "checked_date": "2026-12-01"
   }
 }

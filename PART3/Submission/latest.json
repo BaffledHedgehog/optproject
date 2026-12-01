@@ -14,7 +14,7 @@
   "revision_tag": "v20",
   "pages": {
     "en": 12,
-    "ru": 13
+    "ru": 14
   },
   "reproducibility": "2026-11-14-v20/README_RU.txt",
   "validation": "2026-11-14-v20/Evidence/checks/release_validation.json",
@@ -28,5 +28,6 @@
     "2026-11-12-v18",
     "2026-11-12-v17",
     "2026-11-01"
-  ]
+  ],
+  "russian_editorial_revision": "2026-12-01"
 }

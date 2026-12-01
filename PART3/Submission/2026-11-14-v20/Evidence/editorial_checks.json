@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-01",
+  "baseline_commit": "f514b9a24e81a3dabdf1d8a57229e1c34caa163b",
+  "files": {
+    "armijo.tex": {
+      "display_math_blocks": 3,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "eeb06f0a96e4239b1d80e84e29a185e62acd175765a71049aea9bcc30b74e0d1",
+      "after_sha256": "6dae1482690f76e9b4c75d5dc34b08f3d6e311db087d60483d2cd60d1cd28e3c"
+    },
+    "article.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "609841cb0c4d63f59aeee74cf913cb87842c3824678be6126c6c4404232034c1",
+      "after_sha256": "346228525a90a7b0bf8c080f9b2f30bb9097c5c44432b3fa7de1274795463ad5"
+    },
+    "discussion.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "527a178295b731d2c26b997d6004518ff15d44a55b65280b419b4d5d7dfd7a14",
+      "after_sha256": "77b2e9d41a6963da94b70f705e4ec85edcd0a90ed4bbca568453c2943de6f379"
+    },
+    "examples.tex": {
+      "display_math_blocks": 8,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "882df4a648e7dc3df0168d2feffb2136c084a892d1d93872f183c64290be3373",
+      "after_sha256": "be6cf705d507209561afb3bcc3f2afc8213b17861f6dbad943da758d98305fcc"
+    },
+    "experiments.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "34b07c8b255861393c49f0bd659f1e6c28b8214707ee4df7f3677f9d9402164a",
+      "after_sha256": "7d1b31f75c75428717b708f424219f6b177ff6e8ab60694fc9ba804acd356ee8"
+    },
+    "model.tex": {
+      "display_math_blocks": 4,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "44e5749429249092e572b885e0d0e50c1c585756cc225363cf483e41353e1588",
+      "after_sha256": "4d334fe31b27c916cd8899c61dc32ad528fe3757923b26cf02cbee7f64e2c472"
+    },
+    "multidim_table.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "0dd265f816f88d0fd36c3e867824309dc01f74aac5dfe1e3baf3d7de968577ec",
+      "after_sha256": "0dd265f816f88d0fd36c3e867824309dc01f74aac5dfe1e3baf3d7de968577ec"
+    },
+    "radius_table.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "764f1624c1bee0f227d443c5e750f204cc8a54968df717b7bf4326806869d4a8",
+      "after_sha256": "764f1624c1bee0f227d443c5e750f204cc8a54968df717b7bf4326806869d4a8"
+    },
+    "rates.tex": {
+      "display_math_blocks": 15,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "a2fd2e86e1f7b8b2ae741680adafa1810600eb734bb5eb185946a3caff3aa238",
+      "after_sha256": "09aef4aeef98b4bc9dbf69a010fd57c34c3881aa3f5d747628d0c0e6f8f71b18"
+    },
+    "references.tex": {
+      "display_math_blocks": 0,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "90697b57d20faf1ed6e55a8c1c3908ae9c96f061bf411edc27b922ec4f549941",
+      "after_sha256": "90697b57d20faf1ed6e55a8c1c3908ae9c96f061bf411edc27b922ec4f549941"
+    },
+    "step.tex": {
+      "display_math_blocks": 10,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "ed26a6ed8598544088fdf899a7b8a73ade7b39e3699eed71e1bf04dc758945d7",
+      "after_sha256": "e9f27f4e9fef002612c4f150b6ad3d43ec1ffe6207c2f375cab3003f15bf78c6"
+    },
+    "structure.tex": {
+      "display_math_blocks": 8,
+      "displays_unchanged": true,
+      "labels_unchanged": true,
+      "citations_unchanged": true,
+      "before_sha256": "b77774fb96827b8e3d9fa5358123e3d386a95278e202a891693baed53929d92f",
+      "after_sha256": "04504b74eda39ab0dfe0f0927e403ad4b1340752da288f3d96248788f1d745f9"
+    }
+  },
+  "unchanged_tracked_files": {
+    "Code": 7,
+    "Evidence/multidim": 29,
+    "Evidence/v19": 5
+  },
+  "english_tex_unchanged": true,
+  "scanner_before": {
+    "score": 97,
+    "band": "чисто",
+    "penalties": [
+      {
+        "reason": "номинальность (сущ./глаг.=2.97, цель ≤2.5)",
+        "points": -3
+      }
+    ],
+    "notes": [
+      "стерильно: ни одного маркера. Так пишет 15% людей на тексте в 5523 слов, остальные 85% что-нибудь да используют. Цель не ноль, а типичная для жанра частота: вычищать дальше незачем"
+    ],
+    "genre": "academic",
+    "words": 5523,
+    "hard_bans": [],
+    "hard_ban_count": 0,
+    "markers": [],
+    "marker_count": 0,
+    "muted_by_genre": {
+      "hard_bans": 3,
+      "markers": 6
+    },
+    "rhythm": {
+      "sentences": 325,
+      "words": 5523,
+      "mean_len": 17.0,
+      "stdev_len": 12.9,
+      "cv_len": 0.761,
+      "min_len": 2,
+      "max_len": 126,
+      "short_share": 0.046,
+      "long_share": 0.157,
+      "em_dash": 0,
+      "ellipsis": 0,
+      "parentheses": 277,
+      "questions": 0,
+      "staccato_runs": 0,
+      "staccato_max": 0
+    },
+    "morph": {
+      "nouns": 1130,
+      "verbs": 381,
+      "noun_verb_ratio": 2.97,
+      "nominalizations": 205,
+      "tokens": 2982
+    },
+    "structure": {
+      "paragraphs": 54,
+      "para_mean_sent": 6.2,
+      "para_cv": 0.595,
+      "list_items": 0,
+      "listicle_share": 0.0,
+      "title_case_headings": 0,
+      "truncated_ending": false
+    },
+    "lexical": {
+      "tokens": 2982,
+      "mattr": 0.8975155279503105
+    },
+    "repeats": {
+      "tokens": 600,
+      "phrases": [
+        "метод франк-вульф при гладкости через зазор"
+      ]
+    }
+  },
+  "scanner_after": {
+    "score": 96,
+    "band": "чисто",
+    "penalties": [
+      {
+        "reason": "номинальность (сущ./глаг.=3.12, цель ≤2.5)",
+        "points": -4
+      }
+    ],
+    "notes": [
+      "стерильно: ни одного маркера. Так пишет 15% людей на тексте в 5898 слов, остальные 85% что-нибудь да используют. Цель не ноль, а типичная для жанра частота: вычищать дальше незачем"
+    ],
+    "genre": "academic",
+    "words": 5898,
+    "hard_bans": [],
+    "hard_ban_count": 0,
+    "markers": [],
+    "marker_count": 0,
+    "muted_by_genre": {
+      "hard_bans": 3,
+      "markers": 5
+    },
+    "rhythm": {
+      "sentences": 338,
+      "words": 5898,
+      "mean_len": 17.4,
+      "stdev_len": 12.8,
+      "cv_len": 0.732,
+      "min_len": 2,
+      "max_len": 134,
+      "short_share": 0.033,
+      "long_share": 0.166,
+      "em_dash": 0,
+      "ellipsis": 0,
+      "parentheses": 279,
+      "questions": 0,
+      "staccato_runs": 0,
+      "staccato_max": 0
+    },
+    "morph": {
+      "nouns": 1338,
+      "verbs": 429,
+      "noun_verb_ratio": 3.12,
+      "nominalizations": 269,
+      "tokens": 3356
+    },
+    "structure": {
+      "paragraphs": 54,
+      "para_mean_sent": 6.5,
+      "para_cv": 0.598,
+      "list_items": 0,
+      "listicle_share": 0.0,
+      "title_case_headings": 0,
+      "truncated_ending": false
+    },
+    "lexical": {
+      "tokens": 3365,
+      "mattr": 0.887111801242236
+    },
+    "repeats": {
+      "tokens": 600,
+      "phrases": [
+        "метод франка вульфа при условии гладкости зависящем от зазора"
+      ]
+    },
+    "before": {
+      "score": 97,
+      "band": "чисто"
+    },
+    "facts": {
+      "ok": false,
+      "lost": [
+        "имя:ac",
+        "имя:воспроизводить",
+        "имя:дать",
+        "имя:зарегистрировать",
+        "имя:место",
+        "имя:многомерный",
+        "имя:обновление",
+        "имя:перенос",
+        "имя:протокол",
+        "имя:сертифицированный",
+        "имя:сохранить",
+        "имя:существенный",
+        "имя:франк-вульф",
+        "месяц:ноябр",
+        "число:14"
+      ],
+      "added": [
+        "имя:верхний",
+        "имя:вульф",
+        "имя:исследуться",
+        "имя:лейбниц",
+        "имя:медианный",
+        "имя:ньютон",
+        "имя:обсуждение",
+        "имя:особенность",
+        "имя:оценка",
+        "имя:постановка",
+        "имя:проверка",
+        "имя:пуассоновский",
+        "имя:сопоставление",
+        "имя:условие",
+        "имя:франк",
+        "имя:численный",
+        "имя:число",
+        "имя:экспоненциальный",
+        "месяц:декабр",
+        "число:10000"
+      ],
+      "kept": 172,
+      "soft_added": [],
+      "claims_added": [],
+      "emphasis_lost": [],
+      "swapped": [],
+      "status": "review_required",
+      "semantic_verified": false,
+      "scope": "Сопоставление извлечённых элементов; смысл и связь чисел с утверждениями не проверены."
+    }
+  },
+  "scanner_after_exit_code": 2,
+  "scanner_review_note": "Score and token-diff flags are diagnostics on concatenated TeX, not semantic proof. Editorial changes were checked by reading.",
+  "formal_verification": false,
+  "full_benchmark_rerun": false
+}

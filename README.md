@@ -2,6 +2,7 @@
 
 Текущая статья — **Frank-Wolfe under gap-dependent smoothness**, редакция v20
 от 14 ноября 2026 года. Авторы: Yaroslav P. Lyakhov и Stepan A. Suvorov.
+Русский текст отредактирован 1 декабря 2026 года.
 
 - [Статья на русском](PART3/Submission/2026-11-14-v20/paper_ru_v20.pdf).
 - [English paper](PART3/Submission/2026-11-14-v20/paper_en_v20.pdf).
