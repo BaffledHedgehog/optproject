@@ -4,7 +4,7 @@
   "languages": {
     "en": {
       "archive": "arxiv_source.zip",
-      "archive_sha256": "e9b0c1c14a26c9c2b2015212e75545c486d491287349d4b02b4d74180fef8f40",
+      "archive_sha256": "f73dc93244170e180f36f0f8dd04fe378c04f3fb57196b99fb0947dbf3c80054",
       "engine": "pdflatex",
       "exit_codes": [
         0,
@@ -19,7 +19,7 @@
     },
     "ru": {
       "archive": "arxiv_source_ru.zip",
-      "archive_sha256": "39d3e9cb51901168c17054c8fff225ec4eacb25052f0c393ad10e4d2158858e2",
+      "archive_sha256": "d816ecb0620466c6e11b2ce5b30a9e304fcd93366a5da9cab979e0600f2c1266",
       "engine": "xelatex",
       "exit_codes": [
         0,

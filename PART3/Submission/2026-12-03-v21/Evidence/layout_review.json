@@ -4,7 +4,7 @@
   "languages": {
     "en": {
       "pages": 11,
-      "pdf_sha256": "f95c5451b6ea87a15014cef5b2d5b9023647c8f75fa4536b298811eeb5e444a3",
+      "pdf_sha256": "4cd3a562618cb88d6f8219f3a13fba3f18f1722bd2df20c13486dca4761a15aa",
       "contact_sheet_all_pages_inspected": true,
       "details": [
         "Main stopping display fits without clipping",
@@ -16,7 +16,7 @@
     },
     "ru": {
       "pages": 12,
-      "pdf_sha256": "31e95add493b6a6a541b639821ad62497b312b0cfb00bee629152cbe36e43763",
+      "pdf_sha256": "ed77183e86becdf3473095ba69000a93d14d82bc5f3aea380d01c79e48330180",
       "contact_sheet_all_pages_inspected": true,
       "details": [
         "Main stopping display fits without clipping",

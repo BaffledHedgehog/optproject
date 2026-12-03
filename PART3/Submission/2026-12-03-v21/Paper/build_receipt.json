@@ -5,17 +5,17 @@
     {
       "pass": 1,
       "exit": 0,
-      "seconds": 1.1038650000700727
+      "seconds": 17.16279830003623
     },
     {
       "pass": 2,
       "exit": 0,
-      "seconds": 1.1074101999402046
+      "seconds": 0.8658031999366358
     },
     {
       "pass": 3,
       "exit": 0,
-      "seconds": 0.960186899988912
+      "seconds": 0.8625110000139102
     }
   ],
   "warning_lines": [],
@@ -26,10 +26,10 @@
     "experiments.tex": "5a45cef52f8db36ad683a1fa2778a27c7ed1a527ec4c0cd639ef591baf82a814",
     "extensions.tex": "492d7d4b0d2ee1725ceb845ec9be52a15e05afeb8f0d3287ead73a5d8b7558ab",
     "gap_extension.tex": "fb943dad28df49062c11d4753551484ff2e56f63c9f0d1797725395c84198c67",
-    "l1.tex": "39e68752995be45d34f1c03227e276e2c66f65f64fca7f18eec413d3c81a60bb",
+    "l1.tex": "51f572e6c7cdd6ec9dee91c3bb0479ae3848a8e1074508be37816c6b497d6d22",
     "l1_results.tex": "489aa39645c2e76df4bed4dddac042ca9c06b2c947500fd2254128c8507de72c",
     "l1_table.tex": "4b396ebc26581e2675091131d529fbdf26f2c4af4e7ad78b3bf3c1ca4641151e",
-    "model.tex": "a1f922b875d738bb051eb74fee624d080593ef08c1f3430f1d41719c2c7bb965",
+    "model.tex": "d3eaee52c2f240d6cb5f0998e6e1c5c3fe67c779534aeaea92252408a11a4d50",
     "normal_gradient.tex": "9d0c1683ce281a88cfa61734d504e66732d3eba8bf69e001c04eb87a538805a8",
     "references.tex": "09eac8a3a7b154c9c988f8af289ea761f299bfb93fa976fb98458a1d25590d12",
     "stopping.tex": "d83f1b082b1263192661ef63f8501b9084c5e09c0bcfdf82970df2c9f81af590"
