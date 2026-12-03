@@ -1,0 +1,38 @@
+{
+  "release": "v21",
+  "language": "ru",
+  "passes": [
+    {
+      "pass": 1,
+      "exit": 0,
+      "seconds": 5.023796100053005
+    },
+    {
+      "pass": 2,
+      "exit": 0,
+      "seconds": 4.520008399966173
+    },
+    {
+      "pass": 3,
+      "exit": 0,
+      "seconds": 5.225249300012365
+    }
+  ],
+  "warning_lines": [],
+  "source_changed_during_build": false,
+  "source_hashes": {
+    "article.tex": "034b14c9e573b1684aac210ffc46eca45b72325f8713d08982abe196b1a7c34f",
+    "discussion.tex": "6efc63f0bf4a2fe31fb31cde083ff388120405ade8950b404898984490849d7e",
+    "experiments.tex": "d6450482e6103b9b413f3568025220ac05be6bcfdde3c41ee89642a17a24deb7",
+    "extensions.tex": "3f70d52c0616924e50f69eeea4c7e03706ae0851079f38787efe11bd159b6616",
+    "gap_extension.tex": "2e1e598ba84d88f9b3717b2de9920df985a7d88c932629292b051e57cb3c266d",
+    "l1.tex": "89326e6a6992fdce8d71ae92f5200e5e08f4451fcff79ea0f3a27d7ab9c7cb25",
+    "l1_results.tex": "8aeef3923f060fd92a52a5f68cc92d8671b2d060295d6e317a3f16c5a2617441",
+    "l1_table.tex": "4b396ebc26581e2675091131d529fbdf26f2c4af4e7ad78b3bf3c1ca4641151e",
+    "model.tex": "f96a780e5bc48d5d7c53bdcf59227280a8d9c4ccc348db50a95e0eb1cca9ba93",
+    "normal_gradient.tex": "ad601ec969fdd6a489ae2885be009c1fcc05a8247a3f747bda65559a21d55a6f",
+    "references.tex": "45382112237412533f7601397df329ba278c9c5bd1d1a4713c7f47e75465a9dd",
+    "stopping.tex": "ed92f15294b7f7c72136b9b380f737f09c4ed60b1cc681e95719e398a33c4866"
+  },
+  "scientific_calls": 0
+}

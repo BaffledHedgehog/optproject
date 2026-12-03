@@ -1,0 +1,75 @@
+\section{A bounded \texorpdfstring{$\ell_1$}{l1}-penalized application}\label{sec:l1}
+Let $R>0$ and $\tau>0$. Consider the genuinely penalized problem
+\begin{equation}\label{eq:penalized}
+ \min_{\|x\|_1\le R}\{P(x):=f(x)+\tau\|x\|_1\}.
+\end{equation}
+The radius remains part of the problem. Equivalence with an unrestricted penalized
+problem requires that this ball contain a minimizer of that penalized problem.
+Introduce the epigraph variable, a standard convex-modeling device~\cite{boyd}:
+\begin{equation}\label{eq:lift}
+ Q_R=\{(x,t):\|x\|_1\le t\le R\},\qquad F(x,t)=f(x)+\tau t.
+\end{equation}
+The lifted objective is smooth although $P$ need not be differentiable.
+
+\begin{proposition}[Equivalence, geometry, and the oracle]\label{prop:lift}
+The two problems have the same minimum; every lifted minimizer satisfies
+$t=\|x\|_1$. In the Euclidean product norm, $\operatorname{diam}Q_R=2R$.
+For a linear objective $(p,q)$, its minimum over $Q_R$ is
+\begin{equation}\label{eq:lift_lmo}
+ \min\{0,R(q-\|p\|_\infty)\}.
+\end{equation}
+If $q\ge\|p\|_\infty$, choose $(0,0)$; otherwise choose
+$(-R\operatorname{sign}(p_j)e_j,R)$ with $j$ attaining $\|p\|_\infty$.
+When $p=0$, any coordinate sign is valid in the latter case.
+If $f$ satisfies \eqref{eq:gradient_smoothness} on the ball, $F$ satisfies it
+with the same constants on $Q_R$. For convex $f$, the exact and inexact stopping
+theorems apply with $\gamma=1$, and their certificate bounds $P(x)-\min P$.
+\end{proposition}
+\begin{proof}
+At fixed $x$, positivity of $\tau$ minimizes the $t$ term at $\|x\|_1$.
+The vertices are $(0,0)$ and $(\pm Re_j,R)$; their largest pairwise distance is $2R$.
+Minimizing over these vertices gives \eqref{eq:lift_lmo}.
+The Hessian has blocks $\nabla^2f$ and zero, whereas
+$\|\nabla F\|^2=\|\nabla f\|^2+\tau^2$.
+Convexity is preserved, and $P(x)\le F(x,t)$ at every feasible point,
+with equality of the optimal values.
+\end{proof}
+
+For nonconvex $f$, its original quasar inequality does not automatically transfer
+to $F$ at a penalized minimizer. An explicit counterexample is
+$f(x)=1-e^{-(x-1)^2}$ on $[-2,2]$, $R=2$, $\tau=4/5$.
+This function is quasar-convex about $1$ with $\gamma=18/(e^9-1)>0$:
+the required ratio is $2u/(e^u-1)$ for $u=(x-1)^2\in[0,9]$, whose minimum is at nine.
+At $(0,0)$ the lifted gradient is $(-2/e,4/5)$, so its FW gap is zero, yet
+$F(1/2,1/2)=1-e^{-1/4}+2/5<F(0,0)=1-e^{-1}$.
+Nonconvex use therefore requires a separate quasar guarantee for the lifted objective.
+
+\subsection{Poisson regression with a penalty}
+Let $a_i\in\mathbb R^n$, $y_i\ge0$, $m\ge1$, and take
+\begin{equation}\label{eq:poisson}
+ f(x)=\frac1m\sum_{i=1}^m(e^{a_i^Tx}-y_i a_i^Tx),\quad
+ B_A=\max_i\|a_i\|>0,\quad
+ C=B_A^2\left(1+\frac1{2m}\sum_i y_i^2\right).
+\end{equation}
+This objective and its lift are convex. Valid, generally conservative parameters are
+\begin{equation}\label{eq:poisson_constants}
+ L_0=C,\quad L_1=RB_A^2,\qquad
+ K_Q=e^{B_AR}\|A\|_2^2/m,
+\end{equation}
+where $A$ has rows $a_i^T$.
+Indeed, $e^u\le1+y^2/2+u(e^u-y)$ follows because
+$1+(u-1)e^u\ge u^2/2$ for $u\ge0$ and is nonnegative for $u<0$;
+minimizing $y^2/2-uy$ over $y\ge0$ proves the assertion.
+Consequently, using positivity of the Hessian,
+\[
+ \|\nabla^2f(x)\|\le B_A^2m^{-1}\sum_i e^{a_i^Tx}
+ \le C+B_A^2\langle\nabla f(x),x\rangle
+ \le C+RB_A^2\|\nabla f(x)\|.
+\]
+The last bound transfers to the lift by Proposition~\ref{prop:lift}.
+The uniform $K_Q$ follows from $|a_i^Tx|\le B_AR$.
+Since $(0,0)\in Q_R$ and $\tau t\ge0$, the lifted gap also obeys
+$G_F(x,t)\ge\langle\nabla f(x),x\rangle$.
+Thus the additional gap-dependent model in Section~\ref{sec:gap_extension}
+has valid parameters $A_0=C$, $A_1=B_A^2$ for this example.
+The two parameter pairs belong to different smoothness assumptions and are not interchanged.

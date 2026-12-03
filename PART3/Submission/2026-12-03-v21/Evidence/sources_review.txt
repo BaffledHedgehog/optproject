@@ -1,0 +1,70 @@
+Source and scope check, 2026-12-03
+
+The article separates established methods from the present explicit accounting
+and examples. No exhaustive priority search or guarantee of novelty is claimed.
+The v20 bibliography was retained with its checked publication metadata;
+v21 adds primary sources needed by the restored model and professor's directions.
+
+Gradient-norm-dependent FW:
+https://arxiv.org/abs/2510.16468v5
+https://doi.org/10.23952/jnva.10.2026.3.05
+ArXiv v5 has Vyguzov and Stonyakin; the journal article also has Gasnikov.
+The comparison formula is the displayed fixed Algorithm 1, not their adaptive rule.
+
+Constrained quasar FW and accumulated convex certificates:
+https://proceedings.mlr.press/v300/martinez-rubio26a.html
+https://doi.org/10.1007/s10589-026-00817-w
+No claim of introducing constrained quasar FW or the best convex primal-dual gap.
+
+Quadratic backtracking:
+https://proceedings.mlr.press/v108/pedregosa20a.html
+The method itself is established. Here the theorem explicitly charges failures
+and the terminal certificate query. The uniform K conversion is conservative.
+
+Recent compared algorithm:
+https://arxiv.org/abs/2605.15512v2
+AC-FW is an independent implementation of Algorithms 1--2, damping (6), delta=1.
+Its required first atom move and rejected attempts are charged.
+The synthetic grid is not a result about the cited authors' implementation.
+
+Related, not implemented, methods:
+https://arxiv.org/abs/2504.04330
+https://arxiv.org/abs/2509.14670
+The article states explicitly that these are not additional numerical baselines.
+
+Regularity and quasar definitions:
+https://arxiv.org/abs/1303.4645
+https://arxiv.org/html/1710.06910v2
+RSI terminology has variants. The article explicitly uses a fixed global
+minimizer and an inequality valid over Q; local/directional neural-network
+regularity does not establish that hypothesis automatically.
+https://proceedings.mlr.press/v125/hinder20a.html
+https://arxiv.org/html/2604.26735v1
+Acceleration and strong-quasar results in these works are not imported as a
+general accelerated FW theorem. The elementary implication is proved locally.
+
+Original warm-up direction:
+https://arxiv.org/html/2510.03164v2
+The source treats curvature depending on function suboptimality and learning-rate
+warm-up. Our conditional H0,H1 reduction specifies the constrained minimum;
+our restart accounting does not claim their warm-up acceleration.
+
+Epigraph construction:
+https://web.stanford.edu/~boyd/cvxbook/
+Standard convex modeling; the bounded l1 lift itself is not claimed as new.
+
+Other professor links:
+https://arxiv.org/abs/2506.15632
+https://doi.org/10.1007/s00245-026-10406-2
+This is strongly quasiconvex optimization, distinct from strong quasar-convexity.
+It is not a premise or numerical baseline of the paper.
+https://hal.science/hal-04589853v3/document
+Direct HAL access was denied by Anubis during this check. We do not cite or
+apply a theorem from this inaccessible version. Its identity was cross-checked
+against the above primary journal reference list; no full-text claim is made.
+
+Name and Russian declension:
+https://mathshistory.st-andrews.ac.uk/Extras/Frank-Wolfe_algorithm/
+https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-sklonyat-familii-obshchie-rekomendatsii
+Marguerite Frank is female, Philip Wolfe is male. Correct Russian construction:
+«метод Франк–Вульфа».

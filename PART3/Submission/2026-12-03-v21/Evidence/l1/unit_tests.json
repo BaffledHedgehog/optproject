@@ -1,0 +1,27 @@
+{
+  "model_id": null,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "Code",
+    "-p",
+    "test_l1.py",
+    "-v"
+  ],
+  "exit_status": 0,
+  "tests": 6,
+  "runtime_seconds": 0.338,
+  "result": "OK",
+  "checks": [
+    "actual counter invocation",
+    "finite-difference derivatives",
+    "exact LMO versus 104 independent linear programs including ties",
+    "feasibility and certificates for every method at both starts",
+    "initial optimum for every method",
+    "L1 penalty equivalence at 50 deterministic samples"
+  ],
+  "scope": "Numerical implementation checks, not theorem proof"
+}

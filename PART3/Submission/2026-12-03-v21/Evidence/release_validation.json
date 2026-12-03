@@ -1,0 +1,22 @@
+{
+  "release": "v21",
+  "passed": true,
+  "distributed_checksums": 107,
+  "recorded_l1_runs": 384,
+  "recorded_states": 1972624,
+  "statuses": {
+    "converged": 320,
+    "budget_exhausted": 64
+  },
+  "distributed_manifest_outputs_checked": 51,
+  "intentionally_optional_local_outputs": [],
+  "local_full_trace_rechecked": false,
+  "unit_tests_passed": 13,
+  "directional_cases_replayed": 8,
+  "replay": {},
+  "limits": [
+    "Binary64 numerical checks are not theorem proofs.",
+    "Default verification checks distributed files and recorded trace audit; --traces rechecks the generated full trace.",
+    "--replay compares controls and eight smoke records, not all 384 benchmark runs."
+  ]
+}

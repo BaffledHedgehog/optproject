@@ -1,0 +1,92 @@
+\section{Backtracking, stopping, and the cost of a warm start}\label{sec:stopping}
+Fix $\varepsilon>0$, $M_{\rm init}>0$, and $\gamma$ as in \eqref{eq:quasar}.
+At every visited point evaluate $f$, its gradient and the full linear oracle.
+Maintain
+\begin{equation}\label{eq:retained}
+ \ell_k=\max\left\{\ell_{\rm hist},\max_{0\le j\le k}
+       (f(x_j)-G(x_j)/\gamma)\right\},\qquad
+ \text{stop if }f(x_k)-\ell_k\le\varepsilon.
+\end{equation}
+Normally $\ell_{\rm hist}=-\infty$. For a warm start it can be any valid
+retained lower bound from earlier queries for the same objective, set and certificate parameter.
+It is obtained from observed values, not from evaluating the unknown minimum.
+If stopping fails, set $d_k=s_k-x_k$, start at half the previous accepted
+curvature (initially half $M_{\rm init}$), and double $M$ until
+\begin{equation}\label{eq:stopping_bt}
+ \alpha=\min\{1,G(x_k)/(M\|d_k\|^2)\},\qquad
+ f(x_k+\alpha d_k)\le f(x_k)-\alpha G(x_k)+M\alpha^2\|d_k\|^2/2.
+\end{equation}
+Accept the point and cache its function value. This is the ordinary quadratic
+FW backtracking rule, not a new update formula~\cite{pedregosa}.
+
+\begin{theorem}[Finite stopping and complete counts]\label{thm:finite_stopping}
+Under \eqref{eq:gradient_smoothness} and \eqref{eq:quasar}, every search terminates
+and the final error is at most $\varepsilon$. Put
+\[
+ H=\left\lceil\log_2\max\{1,M_{\rm init}/(2K_Q)\}\right\rceil.
+\]
+If $U_0:=f(x_0)-\ell_0>\varepsilon$, let $J=\lceil\log_2(U_0/\varepsilon)\rceil$.
+The number of accepted updates obeys
+\begin{equation}\label{eq:bt_bound}
+ N\le H+\left\lceil\frac{4J}{\gamma}
+             +\frac{32K_QD^2}{\gamma^2\varepsilon}\right\rceil.
+\end{equation}
+There are exactly $N+1$ gradient and full LMO calls, including the terminal query,
+and the number of objective evaluations obeys
+\begin{equation}\label{eq:f_bound}
+ N_f\le1+2N+\left\lceil\log_2\max\{1,2K_Q/M_{\rm init}\}\right\rceil.
+\end{equation}
+If $U_0\le\varepsilon$, the initial test stops the method without an update.
+These counts concern a run which recomputes its initial three oracle values.
+\end{theorem}
+\begin{proof}
+Every term defining $\ell_k$ is at most $f(x^*)$. Hence
+\begin{equation}\label{eq:retained_bound}
+ 0\le f(x_k)-f(x^*)\le f(x_k)-\ell_k\le G(x_k)/\gamma.
+\end{equation}
+At a nonterminal point $G>0$ and $d\ne0$. Taylor's inequality ensures that
+every $M\ge K_Q$ passes. The accepted values satisfy
+\[
+ \begin{gathered}
+ M_k\le\max\{M_{k-1}/2,2K_Q\},\quad M_{-1}=M_{\rm init},\\
+ f(x_k)-f(x_{k+1})\ge\min\{G(x_k)/2,G(x_k)^2/(2M_kD^2)\}.
+ \end{gathered}
+\]
+An accepted $M_k>2K_Q$ must be the first trial; otherwise the preceding
+rejected value $M_k/2>K_Q$ would have passed. Such an iteration halves
+the inherited curvature. There are at most $H$ such iterations, and after
+entering $M_k\le2K_Q$ the sequence remains below this threshold.
+
+The objective and $f(x_k)-\ell_k$ do not increase. Set $b_j=U_0/2^j$ for
+$0\le j<J$ and assign every remaining update to
+$b_j/2<f(x_k)-\ell_k\le b_j$. In that phase $G(x_k)>\gamma b_j/2$, so
+the decrease is at least
+\[
+ \min\{\gamma b_j/4,\gamma^2b_j^2/(16K_QD^2)\}.
+\]
+All decreases from updates starting in a phase sum to at most the true error
+at entry, hence to at most $b_j$. The last step leaving it is included because
+its endpoint remains feasible. The phase has at most
+$\max\{4/\gamma,16K_QD^2/(\gamma^2b_j)\}$ such updates.
+Sum over phases and use $\sum_{j<J}b_j^{-1}<2/\varepsilon$ to obtain
+\eqref{eq:bt_bound}. The same bound on finite prefixes excludes an infinite nonterminal run.
+
+If iteration $k$ rejects $q_k$ trials, then $M_k=2^{q_k-1}M_{k-1}$.
+For $N\ge1$,
+\[
+ \sum_{k<N}(q_k+1)=2N+\log_2(M_{N-1}/M_{\rm init}),\qquad
+ M_{N-1}\le\max\{M_{\rm init}/2^N,2K_Q\}.
+\]
+This gives \eqref{eq:f_bound}, including the initial objective query.
+Every visited point has one gradient and one LMO query.
+\end{proof}
+
+\paragraph{What a warm start guarantees.}
+An earlier valid lower bound can only reduce $U_0$ after the current query.
+The theorem therefore applies to a restart from an observed point with inherited
+curvature and retained information. It does not assert that a smaller objective
+automatically gives a smaller FW gap. If the preceding run used $P$ objective
+queries, the total paid objective cost is $P+N_f$ when the restart recomputes its
+initial value; analogous addition applies to gradient and LMO counts.
+Earlier work is not free. The term $H$ explicitly accounts for an overlarge
+initial curvature. This is a restart/accounting statement, not an accelerated warm-up method.

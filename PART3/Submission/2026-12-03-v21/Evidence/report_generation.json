@@ -1,0 +1,18 @@
+{
+  "generator_sha256": "f719c559921b4baf363111e7b64f5326972631f7ce7bdb83b120ea3426aa9993",
+  "inputs": {
+    "aggregate.json": "a49f06d235e74e4f6209ce48bbf385ee317cbc3b41921f457bf4b021953f6fc5",
+    "summary.json": "cbcbcdc792d970c3f93e7195b9d37a5adc98d4674f74caee0c0aee5c0ecb8449",
+    "references.json": "9d1b006c62d2de13215e6936dc042c4999c8bd7db8f31acbb70d1ff23892a114",
+    "audit.json": "96d4d93e9950bb821e3f4ce25eabf5de91c183b73a0dcd4def6b2e3bf97a06d7"
+  },
+  "counts": {
+    "converged": 320,
+    "capped": 64,
+    "initially_solved_records": 48,
+    "audited_states": 1972624,
+    "reference_max_width": 2.1255635012859542e-07,
+    "reference_active": 9
+  },
+  "scientific_solver_calls": 0
+}

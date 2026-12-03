@@ -1,0 +1,56 @@
+\section{Model and an observable accuracy bound}\label{sec:model}
+Let $Q\subset\mathbb R^n$ be nonempty, compact and convex, with
+$\operatorname{diam}Q\le D$, $D>0$. Let $f$ be $C^2$ on a neighbourhood of $Q$ and assume
+\begin{equation}\label{eq:gradient_smoothness}
+ \|\nabla^2 f(x)\|\le L_0+L_1\|\nabla f(x)\|\quad(x\in Q),\qquad L_0,L_1\ge0.
+\end{equation}
+All norms are Euclidean or spectral. The main setting is convex minimization;
+neither strong convexity nor a condition involving an unknown optimizer is required in that setting.
+We also state precisely which nonconvex extensions are justified.
+
+For a fixed minimizer $x^*\in Q$, assume, when convexity is relaxed, that a known $0<\gamma\le1$ satisfies
+\begin{equation}\label{eq:quasar}
+ \gamma(f(x)-f(x^*))\le\langle\nabla f(x),x-x^*\rangle\quad(x\in Q).
+\end{equation}
+For convex $f$ take $\gamma=1$. The point $x^*$ and its objective value are used in statements, not supplied to the algorithm.
+For $x\in Q$ define the exact linear minimizer and full gap
+\begin{equation}\label{eq:gap}
+ s\in\arg\min_{v\in Q}\langle\nabla f(x),v\rangle,\quad
+ d=s-x,\quad G(x)=\langle\nabla f(x),x-s\rangle.
+\end{equation}
+Then $G(x)\ge0$ and
+\begin{equation}\label{eq:gap_certificate}
+ f(x)-f(x^*)\le G(x)/\gamma.
+\end{equation}
+At a constrained minimizer $G(x^*)=0$, whereas $\nabla f(x^*)$ can be nonzero.
+For instance, $Ax+x^2/2$ on $[0,1]$, $A>0$, has derivative $A$ at its minimum and Hessian one.
+The gap and its convex accuracy interpretation are standard~\cite{jaggi}.
+
+\begin{lemma}[A uniform bound used only in the analysis]\label{lem:global_curvature}
+For every $z\in Q$,
+\begin{equation}\label{eq:global_curvature}
+ \|\nabla^2 f(z)\|\le (L_0+L_1\|\nabla f(x_0)\|)e^{L_1D}.
+\end{equation}
+In what follows $K_Q>0$ denotes any valid uniform Hessian bound, including any sharper bound available for the problem.
+If the right-hand side is zero, enlarge it to an arbitrary positive number.
+\end{lemma}
+\begin{proof}
+Integrate the Hessian along the segment from $x_0$ to $z$.
+At arclength $t$, the gradient norm is bounded by its initial value plus
+the integral of $L_0+L_1\|\nabla f\|$ over $[0,t]$.
+Gronwall's inequality gives the exponential bound for $L_1>0$, since $t\le D$.
+For $L_1=0$ the assumed bound is already uniform.
+\end{proof}
+The algorithm below uses none of $K_Q,L_0,L_1$. The exponential conversion in
+\eqref{eq:global_curvature} is a conservative way to express a finite guarantee;
+we do not claim a sharp dependence on these parameters under \eqref{eq:gradient_smoothness} alone.
+
+\paragraph{Position relative to existing work.}
+Gradient-norm-dependent FW is studied in~\cite{vyguzov,vyguzovjournal};
+ordinary quadratic backtracking is established in~\cite{pedregosa}.
+Constrained quasar-convex FW and its ordinary-smooth rate are treated in~\cite{quasar}.
+For $\gamma=1$, the accumulated bound used below is the known best primal-dual gap~\cite{wirth}.
+Our focus is their explicit stopping and query accounting, a bounded
+$\ell_1$-penalized application, and the precise limits of regularity and clipping extensions.
+These ingredients are not claimed as new algorithms or new convex certificates.
+The separate gap-dependent assumption in Section~\ref{sec:gap_extension} is an additional model, not a replacement for \eqref{eq:gradient_smoothness}.

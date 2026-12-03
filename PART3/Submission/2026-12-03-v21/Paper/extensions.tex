@@ -1,0 +1,100 @@
+\section{Certified inexact gradients and regularity}\label{sec:extensions}
+\subsection{An accuracy-controlled oracle}
+Assume a backend can return $\widetilde g$ with a certified error
+$\|\widetilde g-\nabla f(x)\|\le\delta$ at any requested $\delta>0$.
+The cost of meeting this request is backend-dependent and is not one arithmetic operation.
+Use the exact LMO for $\widetilde g$ and define
+\[
+ s\in\arg\min_{v\in Q}\langle\widetilde g,v\rangle,\quad
+ h=\langle\widetilde g,x-s\rangle\ge0,\quad d=s-x.
+\]
+For a scheduled $\eta>0$, request $\delta=\eta/D$ and set
+\begin{equation}\label{eq:inexact_bounds}
+ B=h+\eta,\qquad a=h-\eta,\qquad
+ G(x)\le B,\quad -\langle\nabla f(x),d\rangle\ge a.
+\end{equation}
+Indeed, maximize the gradient-error inner product over $x-v$, whose norm is at most $D$.
+The same estimate with $v=s$ gives the directional bound.
+Consequently $f(x)-B/\gamma$ is a valid lower bound, even before a relative-accuracy test passes.
+
+Fix $0<\theta<1$ and an initial envelope $\eta_0>0$.
+Replace $G$ by $B$ in \eqref{eq:retained}. First test stopping.
+If it fails and $\eta>\theta h$, halve $\eta$ and query again at the same point,
+keeping its function value and every lower bound already obtained.
+Carry this scheduled envelope between points, even when the actual error is smaller.
+Otherwise use $a$ instead of $G$ in both parts of \eqref{eq:stopping_bt}.
+This gives a strictly positive step because $a\ge(1-\theta)h>0$.
+
+\begin{theorem}[Accuracy refinement and counts]\label{thm:inexact}
+Under the assumptions of Theorem~\ref{thm:finite_stopping} and the stated oracle contract,
+the inexact method stops with error at most $\varepsilon$.
+Let $\kappa=(1-\theta)/(1+\theta)$, and define $U_0,J,H$ as in that theorem,
+using the first inexact lower bound. If $U_0>\varepsilon$, then
+\[
+ N\le H+\left\lceil\frac{4J}{\kappa\gamma}
+       +\frac{32K_QD^2}{\kappa^2\gamma^2\varepsilon}\right\rceil,
+ \qquad
+ R\le\left\lceil\log_2\max\left\{1,
+       \frac{(1+\theta)\eta_0}{\theta\gamma\varepsilon}\right\}\right\rceil.
+\]
+Here $R$ counts accuracy halvings. There are exactly $N+R+1$ approximate-gradient
+and LMO queries, while objective evaluations satisfy \eqref{eq:f_bound}.
+\end{theorem}
+\begin{proof}
+At a nonterminal accepted-accuracy query,
+$a\ge\kappa B\ge\kappa\gamma(f(x)-\ell)$.
+Taylor's bound ensures termination of backtracking with $a$ because
+the true directional derivative is at most $-a$.
+The phase and trial-count proofs of Theorem~\ref{thm:finite_stopping} therefore apply
+with $\gamma$ replaced by $\kappa\gamma$ in the descent estimate.
+At every halving the failed stopping and relative-accuracy tests give
+\[
+ \gamma\varepsilon<B=h+\eta<(1+\theta)\eta/\theta.
+\]
+After the displayed number of halvings this is impossible, proving the bound on $R$.
+Each refinement adds one gradient and one LMO call, with no function query.
+\end{proof}
+
+\paragraph{What clipping permits.}
+If a radial clipping routine returns $g_c=c\nabla f(x)$ together with its exact
+factor $c>0$, division by $c$ restores the exact oracle and all preceding guarantees.
+This observation is not a new clipping algorithm or a numerical-stability guarantee.
+If the factor or an adequate error bound is unavailable, the clipped gap cannot
+certify arbitrary accuracy. For $f(x)=10x$ on $[0,1]$ at $x=0.1$, clipping the
+gradient to one gives gap $0.1$, although the actual error is one.
+Using tolerance $0.2$ would give a false stopping decision.
+
+\subsection{Which regularity assumption suffices}
+We use the following fixed-minimizer restricted secant inequality (RSI): for a
+fixed global minimizer $x^*$ and a known $\mu>0$,
+\begin{equation}\label{eq:rsi}
+ \langle\nabla f(x),x-x^*\rangle\ge\mu\|x-x^*\|^2\quad(x\in Q).
+\end{equation}
+RSI terminology is used in related convergence analyses~\cite{rsi}; our definition
+is stated explicitly because projection onto a minimizer set is a different convention.
+With a uniform spectral Hessian bound $K_Q$, Taylor expansion towards $x^*$ gives
+\[
+ f(x)-f(x^*)\le\langle\nabla f(x),x-x^*\rangle
+                 +\tfrac12K_Q\|x-x^*\|^2
+ \le\left(1+\frac{K_Q}{2\mu}\right)\langle\nabla f(x),x-x^*\rangle.
+\]
+Thus \eqref{eq:quasar} holds with $\gamma=2\mu/(2\mu+K_Q)$.
+This is a sufficient condition for the certificate, not an implication from
+an arbitrary gradient lower bound or from the Polyak--\L{}ojasiewicz inequality.
+The solver needs the resulting valid $\gamma$, not the point $x^*$.
+For example, the nonconvex function $f(x)=\int_0^x e^{-2t^2}\,dt$ on $[0,1]$
+has minimizer zero and satisfies \eqref{eq:rsi} with $\mu=e^{-2}$;
+one may take $K_Q=4$. This supplies a nonconvex example for the certified method.
+
+The strong-quasar inequality
+\[
+ \gamma(f(x)-f(x^*))\le\langle\nabla f(x),x-x^*\rangle
+                        -\tfrac12\gamma\mu\|x-x^*\|^2,\qquad\mu\ge0,
+\]
+also implies \eqref{eq:quasar} directly. We do not infer an accelerated or linear
+FW rate on every compact convex set from this implication.
+Quasar acceleration and strong-quasar properties are treated separately
+in~\cite{hinder,strongquasar}; their stronger algorithmic conclusions are not imported here.
+The neural-network regularity results in~\cite{zhou} are local or directional.
+They justify using \eqref{eq:rsi} here only if this inequality holds throughout
+the feasible set (or an established invariant region containing the full execution).

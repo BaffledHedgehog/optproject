@@ -1,0 +1,84 @@
+{
+  "scope": "Russian editorial pass after mathematical review; display line breaks normalized, no claim of formal proof verification",
+  "files": {
+    "article.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "034b14c9e573b1684aac210ffc46eca45b72325f8713d08982abe196b1a7c34f",
+      "after_sha256": "034b14c9e573b1684aac210ffc46eca45b72325f8713d08982abe196b1a7c34f"
+    },
+    "discussion.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "f1b690171fd0d56b39a503f5776d7cbe433ef62302dee9a66ea9314ed1bcd973",
+      "after_sha256": "6efc63f0bf4a2fe31fb31cde083ff388120405ade8950b404898984490849d7e"
+    },
+    "experiments.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "030ca0a688d6eed8a90b50d081ecd6b91e99337ac0f96b5e4ce5b1aa14a9b13f",
+      "after_sha256": "d6450482e6103b9b413f3568025220ac05be6bcfdde3c41ee89642a17a24deb7"
+    },
+    "extensions.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "3f70d52c0616924e50f69eeea4c7e03706ae0851079f38787efe11bd159b6616",
+      "after_sha256": "3f70d52c0616924e50f69eeea4c7e03706ae0851079f38787efe11bd159b6616"
+    },
+    "gap_extension.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "2e1e598ba84d88f9b3717b2de9920df985a7d88c932629292b051e57cb3c266d",
+      "after_sha256": "2e1e598ba84d88f9b3717b2de9920df985a7d88c932629292b051e57cb3c266d"
+    },
+    "l1.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "6d0173fe970d8b4dc143e3f6bd662226aa3e4c2e442b7d742aea2c79fd2200d1",
+      "after_sha256": "89326e6a6992fdce8d71ae92f5200e5e08f4451fcff79ea0f3a27d7ab9c7cb25"
+    },
+    "l1_results.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "8aeef3923f060fd92a52a5f68cc92d8671b2d060295d6e317a3f16c5a2617441",
+      "after_sha256": "8aeef3923f060fd92a52a5f68cc92d8671b2d060295d6e317a3f16c5a2617441"
+    },
+    "l1_table.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "4b396ebc26581e2675091131d529fbdf26f2c4af4e7ad78b3bf3c1ca4641151e",
+      "after_sha256": "4b396ebc26581e2675091131d529fbdf26f2c4af4e7ad78b3bf3c1ca4641151e"
+    },
+    "model.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "51c77b2362360ac54b946209a987e1cccbd87d219fd66dab21230780512f5c3d",
+      "after_sha256": "f96a780e5bc48d5d7c53bdcf59227280a8d9c4ccc348db50a95e0eb1cca9ba93"
+    },
+    "normal_gradient.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "5460a9f7e2962067cfa0e2c5e1772e7a68d6b80be05339b860c1b3046f849a62",
+      "after_sha256": "ad601ec969fdd6a489ae2885be009c1fcc05a8247a3f747bda65559a21d55a6f"
+    },
+    "references.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "45382112237412533f7601397df329ba278c9c5bd1d1a4713c7f47e75465a9dd",
+      "after_sha256": "45382112237412533f7601397df329ba278c9c5bd1d1a4713c7f47e75465a9dd"
+    },
+    "stopping.tex": {
+      "math_unchanged_after_layout_normalization": true,
+      "references_unchanged": true,
+      "before_sha256": "80a1342b3cab062a18af8133c7b9b70be4963be73362bcdbd1bd07d0bd5a674e",
+      "after_sha256": "ed92f15294b7f7c72136b9b380f737f09c4ed60b1cc681e95719e398a33c4866"
+    }
+  },
+  "scanner_genre": "academic",
+  "scanner_before": 97,
+  "scanner_after": 97,
+  "protected_terms": [
+    "gap",
+    "certificate"
+  ]
+}

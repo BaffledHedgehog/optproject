@@ -1,0 +1,27 @@
+{
+  "model_id": null,
+  "command": [
+    "python",
+    "Evidence/l1/plot_final.py"
+  ],
+  "input": {
+    "path": "Evidence/l1/aggregate.json",
+    "sha256": "a49f06d235e74e4f6209ce48bbf385ee317cbc3b41921f457bf4b021953f6fc5"
+  },
+  "source_sha256": "7b54e389b3784ff469a6fb14dc2805693d227731181bcef5bd1bef2a90a26ad4",
+  "scope": "All 384 records, including capped and initial-optimum cases; runtime is effort spent, not time-to-epsilon on failed runs.",
+  "outputs": [
+    {
+      "path": "Paper/figures/l1_comparison.pdf",
+      "sha256": "efc2beda0f410ff351d9e837ff7b301bdd70a11b2b309f7da7fb0f516c5b00cc"
+    },
+    {
+      "path": "Paper/figures/l1_comparison.png",
+      "sha256": "5d98b9af9215f353141e4e6c555c6fa1e48865508c13675f975c99bf5173cf65"
+    }
+  ],
+  "dependency": {
+    "path": "Evidence/l1/plot_results.py",
+    "sha256": "e8101c1e8ab8367b738e3615ec1f459e5115585458bc7bd40620654773ccc316"
+  }
+}

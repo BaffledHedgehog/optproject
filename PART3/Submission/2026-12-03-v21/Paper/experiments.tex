@@ -1,0 +1,108 @@
+\section{Reproducible checks and comparisons}\label{sec:experiments}
+\subsection{Normal-gradient and oracle controls}
+For the family in Theorem~\ref{thm:normal_separation}, start at $(0.7,0)$,
+use $\varepsilon=10^{-6}$ and initial backtracking memory one.
+The deterministic control gives the following exact recorded counts.
+\begin{table}[ht]
+\centering
+\caption{Normal-gradient control. Every backtracking run has three gradient
+and three LMO calls, including the terminal query.}\label{tab:normal}
+\begin{tabular}{rrrr}
+\toprule
+$A$ & Fixed-rule updates & Backtracking updates & Backtracking function calls\\
+\midrule
+0 & 11 & 2 & 5\\
+1 & 14 & 2 & 5\\
+10 & 66 & 2 & 5\\
+100 & 610 & 2 & 5\\
+1000 & 6045 & 2 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+The recorded backtracking trajectories and trials coincide for all five coefficients.
+This example does not establish superiority over FW methods generally:
+the LMO already returns the minimizer, so Open-loop with its first full step
+and endpoint line search both solve it in one update.
+
+Seven executable contract tests include exact and approximate runs with small and
+overlarge initial curvature, a nonconvex RSI example, a paid warm restart,
+corrected clipping and the two invalid certificate transfers described above.
+The detailed certificate and count checks cover 14 fixed configurations.
+Eight retained checks also exercise a directed inexact oracle on $e^x+100y$,
+including an initially optimal point. These are finite floating-point checks,
+not replacements for the proofs.
+
+\subsection{Penalized Poisson protocol}
+We use \eqref{eq:poisson}--\eqref{eq:lift}, not just a constraint without a penalty.
+For $n\in\{4,12\}$ and seeds $11,29,47$, generate $m=12n$ independent
+Gaussian rows and normalize each to Euclidean norm one. Normalize a further
+Gaussian vector $b$ to norm $1.2$ and draw
+$y_i\sim\operatorname{Poisson}(e^{a_i^Tb})$.
+The six datasets are saved. Radii $R\in\{1,4\}$ and penalties
+$\tau\in\{0.02,0.1\}$ give 24 penalized problems.
+Each starts at $(0,0)$ and $(Re_1,R)$, giving 48 starting configurations.
+These are dependent configurations sharing data, not 48 independent datasets.
+All eight rules use the same accumulated certificate, $\gamma=1$,
+$\varepsilon=10^{-4}$ and a cap of 20,000 outer attempts.
+The protocol is fixed before the complete run; no capped or initially solved case is filtered.
+All curvature parameters are the analytical values in Section~\ref{sec:l1}.
+
+Gap-log uses \eqref{eq:gap_log}, and Global-$L$ uses
+$\min\{1,G/(K_Q\|d\|^2)\}$. Open-loop uses $2/(k+2)$.
+Armijo starts at one and halves until the objective decrease is at least $\alpha G/2$.
+Backtracking is the method of Section~\ref{sec:stopping} with $M_{\rm init}=1$.
+Norm-based uses \eqref{eq:vyguzov_step}.
+Line bisection checks the endpoint derivative and otherwise bisects a sign-changing
+derivative bracket to width $10^{-12}$, approximating exact line search.
+AC-FW implements Algorithms~1--2 and damping (6) of~\cite{acfw} with $\delta=1$;
+its compulsory initial atom move is charged even if the objective increases.
+The implementations are independent of the cited authors' software.
+Recent Bregman and other linesearch-free methods~\cite{bregman,yagishita}
+are related work, not additional implemented baselines.
+
+Counters register actual function, full-gradient and LMO invocations, including
+rejected trials and bisection gradients. Accepted function values are cached;
+an unchanged gradient and atom are reused after an AC-FW rejection.
+Diagnostic SLSQP computations use auxiliary absolute-value variables and are
+outside the solver and timing. Their feasible-point intervals $[F(z)-G_F(z),F(z)]$
+are floating-point diagnostics; no solver receives a minimum.
+The reported objective is the smooth lifted $F(x,t)$, which can exceed
+$P(x)$ at an intermediate point with $t>\|x\|_1$.
+
+\subsection{Results and reproducibility}
+\input{l1_results}
+\begin{table}[ht]
+\centering\small
+\caption{Medians over all 48 starting configurations, including capped endpoints:
+successful certificates, accepted updates $N$, function $F$, gradient $H$, LMO $V$
+calls, and milliseconds. Each time is first the median of three sequential
+untraced repetitions. Audits and file output are excluded.}\label{tab:l1}
+\begin{tabular}{lrrrrrr}
+\toprule
+Rule & Success & $N$ & $F$ & $H$ & $V$ & ms\\
+\midrule
+\csname @@input\endcsname l1_table.tex
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/l1_comparison.pdf}
+\caption{Certificates reached within the cap and median measured effort,
+using the same 48 configurations for every rule. A capped run's runtime is
+effort spent, not time to the requested accuracy.}\label{fig:l1}
+\end{figure}
+
+\texttt{Code/benchmark\_l1.py} records the data, full iterates, counters,
+statuses and three repeated timings. It reuses the unchanged solver engine
+\texttt{fw\_baselines\_v20.py}; the domain and penalty are supplied by the new wrapper.
+Six separate tests check the lifted oracle against linear programming,
+finite-difference derivatives, epigraph equivalence, actual interface counts,
+initial stopping and feasible certified runs.
+The trace audit recomputes objectives, gaps and lower bounds at every recorded state,
+checks feasibility and applicable descent, and samples each Hessian bound at up to 25
+states per run. A separate serialization check verifies the complete Cartesian grid,
+terminal counters and saved feasibility. Analytical bounds, not these samples,
+justify the global smoothness assumptions.
+Commands, environment, hashes and the detailed audit are distributed with the paper.
+The large full trace is generated locally rather than duplicated in Git.

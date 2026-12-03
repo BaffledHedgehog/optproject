@@ -1,0 +1,27 @@
+{
+  "model_id": null,
+  "records": 384,
+  "problems": 24,
+  "serialized_states": 1972624,
+  "max_serialized_feasibility_violation": 3.8191672047105385e-14,
+  "statuses": {
+    "converged": 320,
+    "budget_exhausted": 64
+  },
+  "checks": [
+    "Full frozen Cartesian grid exactly once",
+    "Every compressed trajectory has attempts+1 states",
+    "Terminal serialized counters/objectives/certificates equal summary",
+    "All serialized lifted points feasible",
+    "All expected timing repetitions retained",
+    "Pinned execution inputs unchanged"
+  ],
+  "source_sha256": "b38e45618ea45211e4485baf71f86d37e9cfd6fba84d74b602a4d5e4761148b3",
+  "input_hashes": {
+    "summary.json": "cbcbcdc792d970c3f93e7195b9d37a5adc98d4674f74caee0c0aee5c0ecb8449",
+    "traces.csv.gz": "10282896bb3e1fb4590c8fa8f38ad4c51bc21f0afdb75bdcaa72c78f4ab5d1bf",
+    "protocol.json": "08ff4320e3194e6006cc6ae9dc6bcb5b9fe0e2814df91d45a2735f297b30b8da",
+    "manifest.json": "b0b59e9091d57afdf0463f0dbc84d548ad695c615a2d74674c21d8a18c436a4b"
+  },
+  "passed": true
+}

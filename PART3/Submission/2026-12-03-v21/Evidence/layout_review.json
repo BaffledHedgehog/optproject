@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "scope": "Human rendered-page inspection, not proof verification",
+  "languages": {
+    "en": {
+      "pages": 12,
+      "pdf_sha256": "47fc1636a1b3ada4f987873dda2a7c1f535837fe0c6678110b41eac650b9b308",
+      "contact_sheet_all_pages_inspected": true,
+      "details": [
+        "Main stopping display fits without clipping",
+        "L1 geometry/Poisson displays readable",
+        "Tables and figure labels visible",
+        "No unresolved references or overfull boxes in final logs"
+      ],
+      "local_previews": {
+        "en_contact.png": "6000a9f64681ec15bb9918355f5a49b59c79f049b220d98c532e9f1e58000c1e",
+        "en_3.png": "d29a0c6fe235dfc51ee0c27f95915bec8ba0082ec7b5bfaf0e91045ee69fdcad",
+        "en_7.png": "76415501adb080e2ce7f2b03a3ae70dc972d0b4b8c65a1752a56eb608ccb5861",
+        "en_10.png": "0b0f3bb52c47a963775918ed51a537a32826516d169a78bb522529b9f66832e7",
+        "en_12.png": "9b90d85dae8edb1e959b05ba5dbc81d50d93d9f9b795cb6147dcb4e87dbf697f"
+      }
+    },
+    "ru": {
+      "pages": 12,
+      "pdf_sha256": "67989cce456733e6d9b36502bb2845a539f444f2a05f831d0f78369fbac92a0c",
+      "contact_sheet_all_pages_inspected": true,
+      "details": [
+        "Main stopping display fits without clipping",
+        "L1 geometry/Poisson displays readable",
+        "Tables and figure labels visible",
+        "No unresolved references or overfull boxes in final logs"
+      ],
+      "local_previews": {
+        "ru_contact.png": "c3cf0d3aa56604ddeeb5bbcbe446e6125e15582fa450af20c659e6d319c659a6",
+        "ru_3.png": "94e2a1a3cfb8793eaf7f859e3cd08ca26632ea5ff76b718ee979788ff32f448c",
+        "ru_7.png": "e463580e0fd6ff8542f755caa9744552eabe0b10df14c77702f3a5e6cdda3bbe",
+        "ru_10.png": "3710c5925460dcdace112ae06c47259e6e8df534fd252759a7d76b8b0eda6cfd",
+        "ru_11.png": "e53e895642c81eaa0f194d7206d7cb1b5d7a6c76375cb311e81735697948e0f0"
+      }
+    }
+  }
+}

@@ -79,3 +79,16 @@ venv/
 /PART3/Submission/2026-11-14-v20/Evidence/layout/
 /PART3/Submission/2026-11-14-v20/Evidence/smoke/
 /PART3/Submission/2026-11-14-v20/Evidence/reproduced_*/
+
+# v21: distribute sources, data and compact audits; regenerate large traces/bundles.
+!/PART3/Submission/2026-12-03-v21/arxiv_source_v21.zip
+!/PART3/Submission/2026-12-03-v21/arxiv_source_ru_v21.zip
+/PART3/Submission/2026-12-03-v21/Paper/paper.pdf
+/PART3/Submission/2026-12-03-v21/Paper/ru/paper_ru.pdf
+/PART3/Submission/2026-12-03-v21/Evidence/l1/traces.csv.gz
+/PART3/Submission/2026-12-03-v21/Evidence/l1/smoke/
+/PART3/Submission/2026-12-03-v21/Evidence/layout/
+/PART3/Submission/2026-12-03-v21/Evidence/editorial/work/
+/PART3/Submission/2026-12-03-v21/Evidence/reproduced_*/
+/PART3/Submission/2026-12-03-v21/Evidence/controls/boundary_trace.csv
+/PART3/Submission/2026-12-03-v21/Paper/figures/boundary_normal_benchmark.*

@@ -1,0 +1,437 @@
+{
+  "schema_version": 2,
+  "model_id": null,
+  "claim_id": "v21-l1-finite-benchmark",
+  "repository": {
+    "commit": "98680106a5ab7f4235b1e7a1b2fec045e174ef90",
+    "dirty": true
+  },
+  "command": [
+    "C:\\Users\\yarik_temp\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "Code/benchmark_l1.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.13.5"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.3.5"
+      },
+      {
+        "name": "SciPy",
+        "version": "1.16.3"
+      }
+    ],
+    "hardware": "Windows-10-10.0.19045-SP0; AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD"
+  },
+  "mathematics": {
+    "assertion_tested": "Numerical implementation, feasibility, accounting, conditional descent, sampled Hessian and certificate checks on this finite grid",
+    "coefficient_domain": "IEEE float64",
+    "conventions": "Q_R={(x,t): ||x||_1 <= t <= R}; mean(exp(Ax)-y*Ax)+tau*t",
+    "inputs": [
+      "Code/benchmark_l1.py",
+      "Code/fw_baselines_v20.py",
+      "Code/test_l1.py",
+      "Evidence/l1/protocol.json"
+    ],
+    "bounds": {
+      "model_id": null,
+      "version": "v21-l1",
+      "dimensions": [
+        4,
+        12
+      ],
+      "rows_per_dimension": 12,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "radii": [
+        1.0,
+        4.0
+      ],
+      "taus": [
+        0.02,
+        0.1
+      ],
+      "starts": [
+        "zero",
+        "plus_axis"
+      ],
+      "epsilon": 0.0001,
+      "max_attempts": 20000,
+      "timing_repetitions": 3,
+      "methods": [
+        "gap_log",
+        "global_L",
+        "open_loop",
+        "armijo",
+        "backtracking",
+        "norm_smooth",
+        "line_bisection",
+        "auto_conditioned"
+      ],
+      "latent_norm": 1.2,
+      "expected_problems": 24,
+      "expected_records": 384,
+      "armijo_beta": 0.5,
+      "armijo_sigma": 0.5,
+      "backtracking_initial_M": 1.0,
+      "backtracking_eta": 0.5,
+      "backtracking_tau": 2.0,
+      "line_bisection_width": 1e-12,
+      "ac_delta": 1.0,
+      "gamma": 1.0,
+      "domain": "Q_R={(x,t): ||x||_1 <= t <= R}",
+      "objective": "mean(exp(Ax)-y*Ax)+tau*t",
+      "lmo": "zero if q>=max(abs(p)); otherwise (-R*sign(p_j)*e_j,R), smallest j tie",
+      "diameter": "2R in lifted Euclidean norm",
+      "gap_constants": "L0=B^2*(1+mean(y^2)/2), L1=B^2",
+      "norm_constants": "norm_L0=L0, norm_L1=R*B^2",
+      "global_bound": "exp(BR)*||A||_2^2/m",
+      "retention": "All initial-optimum and capped cases retained; no tuning/filtering.",
+      "declared_results": [
+        "summary.json",
+        "traces.csv.gz"
+      ],
+      "timing": "3 sequential untraced repetitions per record; median; deterministic work checked against traced run",
+      "assertion_tested": "Numerical implementation, feasibility, accounting, conditional descent, sampled Hessian and certificate checks on this finite grid",
+      "non_claims": [
+        "Numerical checks do not prove theorems",
+        "Synthetic data do not establish application performance",
+        "Timing repetitions are not independent problem instances"
+      ]
+    },
+    "non_claims": [
+      "Numerical checks do not prove theorems",
+      "Synthetic data do not establish application performance",
+      "Timing repetitions are not independent problem instances"
+    ]
+  },
+  "randomness": {
+    "used": true,
+    "generator": "numpy.random.default_rng / PCG64",
+    "seed": [
+      11,
+      29,
+      47
+    ]
+  },
+  "run": {
+    "started_at": "2026-12-03T13:46:13.629336+00:00",
+    "runtime_seconds": 908.6934647000162,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "Evidence/l1/aggregate.csv",
+      "sha256": "670335ddb7cf84b7530dbfe633d03d9c7d5f32dd744386f697e2bf9e0ccbca06",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/aggregate.json",
+      "sha256": "a49f06d235e74e4f6209ce48bbf385ee317cbc3b41921f457bf4b021953f6fc5",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/audit.json",
+      "sha256": "96d4d93e9950bb821e3f4ce25eabf5de91c183b73a0dcd4def6b2e3bf97a06d7",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s11_R1_tau0.02.json",
+      "sha256": "f9fd0d263a3944bfcff0d76ed611f6abd50af865be619140abd1c2810e12021f",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s11_R1_tau0.1.json",
+      "sha256": "2744095e748b434a19d4cf429ceed3e2ddc36467f078cc7dec5158a034e73829",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s11_R4_tau0.02.json",
+      "sha256": "4166eba55888d8caadbad64f60ee7feb12480a231350714aeff99b8d4f669c52",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s11_R4_tau0.1.json",
+      "sha256": "0ce804783fbafa15f2b00f1a4d26e2f946d74f8f0081550f62ea112e5697bc5d",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s29_R1_tau0.02.json",
+      "sha256": "ca0aa5d7d30987df34dcf3283f35b798159b5f1b1fe34ca93d48c7b9316e88fa",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s29_R1_tau0.1.json",
+      "sha256": "9f78d6c476a78ee9875de5f7afbc38139746c6eaa42f2b177de6a875424b2a13",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s29_R4_tau0.02.json",
+      "sha256": "01ef1f24785026a9664b6e1531b683a4369b9845982db863c7d04fa9470846e8",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s29_R4_tau0.1.json",
+      "sha256": "9f7876e3b2ffab98aa8dcd5f64b56c16135d7005b7f2dfd300924349d469667c",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s47_R1_tau0.02.json",
+      "sha256": "e165c446bbfae0912ebf510a46c05b2310e3a386e66a42d97eb3967009098f27",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s47_R1_tau0.1.json",
+      "sha256": "fc8647bf854edc3b2c082f2b1e9a7822cf81e839679f08ddd6c208475cd4d47c",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s47_R4_tau0.02.json",
+      "sha256": "6f2da631d19d5ec8d94d41f423f2afe395d19cfa4e7f77d64976c5b78a0069ba",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n12_s47_R4_tau0.1.json",
+      "sha256": "6659b470d4e4494796d6a197a8dff0c9dd7b0362ef4037f46a6157338db69d12",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s11_R1_tau0.02.json",
+      "sha256": "a79d41878ed044b7e6cdf5eb4352ec4ad700a32aa4d1785bb890321c922a1798",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s11_R1_tau0.1.json",
+      "sha256": "aeabc9ad98659766619ae0f495590e2e4d427d9d41b3ea579d08ac956f100063",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s11_R4_tau0.02.json",
+      "sha256": "ed089b318b3d24c73b4e02877206ce1c5c5b17903f9e67a7eb2e69c9d312ef5f",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s11_R4_tau0.1.json",
+      "sha256": "040fcc0e95736b6ab45ffcc0b128b436e6b0d9c4d5ce2f573e932c302a0d287d",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s29_R1_tau0.02.json",
+      "sha256": "e1da52ccc6be1adc17407e65283e91545dd95b9ecad5feca297186049791d53f",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s29_R1_tau0.1.json",
+      "sha256": "cb8dad19671d67e8accc5c15ce86fc3c36959fb195daeb1e517a66330b8768cc",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s29_R4_tau0.02.json",
+      "sha256": "e4becb3ff1f89331442c20d0446a45c775ab8e6d7984e850fcb9e730fae8c20b",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s29_R4_tau0.1.json",
+      "sha256": "305a05b44f9d5e063dac87357c065b5d49ba184a8c3562435f4f9c50e0701956",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s47_R1_tau0.02.json",
+      "sha256": "05a9b53fb92a26f977ec0919cc398554ba0272eabeeb554861f84178d7d1c3a9",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s47_R1_tau0.1.json",
+      "sha256": "0f41909a75a930f96f90713e564aa49d2aff3547886d8d6bbe815ed045cf55b6",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s47_R4_tau0.02.json",
+      "sha256": "b67d39d1e102e0c3499b7cc924981cc3a6932156e0876059461eb83f4b254a19",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data/l1_n4_s47_R4_tau0.1.json",
+      "sha256": "ff472ce4557cfc17d8ebdf55f3e41d4a37d8586622db49d6cdd6bbd7aa65d7b0",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/data_hashes.json",
+      "sha256": "eaea5f4effb26a47665cc3dea35c6cacb6678f8c2254a89f1480877eb2de66b2",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/environment.json",
+      "sha256": "49f8d3ca6e16a375b0d7f14de26b8ae8a28ea52e604cacc91dc5d52783cf0596",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/plot_results.py",
+      "sha256": "e8101c1e8ab8367b738e3615ec1f459e5115585458bc7bd40620654773ccc316",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/problems.json",
+      "sha256": "74bde3709f86a5cab3047c7a760bd4736d959f1de7a40ed68dbf8468389b8640",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/protocol.json",
+      "sha256": "08ff4320e3194e6006cc6ae9dc6bcb5b9fe0e2814df91d45a2735f297b30b8da",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/references.json",
+      "sha256": "9d1b006c62d2de13215e6936dc042c4999c8bd7db8f31acbb70d1ff23892a114",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/restart_record.json",
+      "sha256": "1ed1e7ec58338f0ddf32f42b10e10fca412ac3b5d3283d56631abbe475333e28",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/aggregate.csv",
+      "sha256": "4f31bb14cca5ac709f77d691479aac71da08b92bd064cb7b3b4627aca730e589",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/aggregate.json",
+      "sha256": "185cef39f0ca8f9c2afd0d026786caaa3c50def0b1356c564a98d599d9505265",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/audit.json",
+      "sha256": "10dbdad047251a18bf454489af74024b1f2545b9a94e2f952de80ce87e106a2f",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/data/l1_n4_s11_R1_tau0.1.json",
+      "sha256": "aeabc9ad98659766619ae0f495590e2e4d427d9d41b3ea579d08ac956f100063",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/data_hashes.json",
+      "sha256": "bc7ffd82283dab7129b23863ea5e612eec211806211c51a19caeb97b81e8e9a3",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/environment.json",
+      "sha256": "edcb6bbd6d99e1f139065e5892e4440b711a7ddab913b5853532b5275cb1b8d7",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/problems.json",
+      "sha256": "b17bba7be7c9389a2e5cfca8e0649aaaac664b12b8896d0096e46be72835ed10",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/protocol.json",
+      "sha256": "7b85fc97be0f5728530f40568aee3953a21cd26b770469c748238757f9080d71",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/references.json",
+      "sha256": "53931444070a06b1375b67ad53c09936e2a564c1f2e39c4b50d547b3a374a4b4",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/summary.csv",
+      "sha256": "ee0c4c7dda5815a353a9822b8c52aee6200706221f430a8df7e9c1e65a016493",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/summary.json",
+      "sha256": "dc9c9bcc3e3159042c9cdf3cc3c2f813fb23d6dbd012fc13ac2a1cd50f84eb8d",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/smoke/traces.csv.gz",
+      "sha256": "2bf4cbe859100c42ab110bd7666477bdafd20eab1a8d03522d2bf4617146f68f",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/summary.csv",
+      "sha256": "e30f72343f66075f0a3c1fa22761517aabd0ae58609d850debae2c036de10be6",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/summary.json",
+      "sha256": "cbcbcdc792d970c3f93e7195b9d37a5adc98d4674f74caee0c0aee5c0ecb8449",
+      "kind": "result"
+    },
+    {
+      "path": "Evidence/l1/traces.csv.gz",
+      "sha256": "10282896bb3e1fb4590c8fa8f38ad4c51bc21f0afdb75bdcaa72c78f4ab5d1bf",
+      "kind": "result"
+    },
+    {
+      "path": "Evidence/l1/unit_tests.json",
+      "sha256": "1f9cbaddc145eab64012a5f3f1f854402663fed442649fea24d4796c31ca9a74",
+      "kind": "log"
+    },
+    {
+      "path": "Evidence/l1/verify_outputs.py",
+      "sha256": "b38e45618ea45211e4485baf71f86d37e9cfd6fba84d74b602a4d5e4761148b3",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "unit tests run separately before grid",
+    "actual invocation counter",
+    "L1 lift feasibility at all iterates and trials",
+    "conditional descent",
+    "all-state objective and certificate recomputation",
+    "25-point sampled Hessian bounds per trace",
+    "reference interval containment",
+    "three deterministic timing repetitions",
+    "full expected grid count"
+  ],
+  "result": "384 records; 320 converged; 1972624 audited states",
+  "residual_risks": [
+    "Floating-point checks use absolute tolerances up to 1e-9",
+    "Hessian verification sampled, at most 25 states per trace",
+    "SLSQP diagnostic is not an exact solution; its interval uses a feasible point and convex FW bound",
+    "Wall-clock timing is machine-dependent"
+  ],
+  "input_artifacts": [
+    {
+      "path": "Code/benchmark_l1.py",
+      "sha256": "10d066eab83a954262f0e1326713abad4da018db83f6c0c64718d883304001f9",
+      "sha256_after": "10d066eab83a954262f0e1326713abad4da018db83f6c0c64718d883304001f9"
+    },
+    {
+      "path": "Code/fw_baselines_v20.py",
+      "sha256": "d24098f370a8d06e5cc8a0c9af28b035524bd05f935e2ffe2dd2b370c6a738d3",
+      "sha256_after": "d24098f370a8d06e5cc8a0c9af28b035524bd05f935e2ffe2dd2b370c6a738d3"
+    },
+    {
+      "path": "Code/test_l1.py",
+      "sha256": "1f82ca59ca273fa2c67e6bd8adde08459aa3a4b6828c2d841c489b46f2f93da6",
+      "sha256_after": "1f82ca59ca273fa2c67e6bd8adde08459aa3a4b6828c2d841c489b46f2f93da6"
+    },
+    {
+      "path": "Evidence/l1/protocol.json",
+      "sha256": "08ff4320e3194e6006cc6ae9dc6bcb5b9fe0e2814df91d45a2735f297b30b8da",
+      "sha256_after": "08ff4320e3194e6006cc6ae9dc6bcb5b9fe0e2814df91d45a2735f297b30b8da"
+    }
+  ],
+  "declared_results": [
+    "Evidence/l1/summary.json",
+    "Evidence/l1/traces.csv.gz"
+  ]
+}

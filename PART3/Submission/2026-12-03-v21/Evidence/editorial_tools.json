@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "tools": [
+    {
+      "name": "humanizer-ru",
+      "repository": "https://github.com/ilyautov/humanizer-ru",
+      "revision": "737413363841b8b95058d051e0ffac2e01e6c0fd",
+      "path": "skills/humanizer-ru",
+      "version": "3.32.2",
+      "skill_sha256": "abf249c9ba6a1a65ab6bc74c68ae40f4f94c4ff109001e1cd6b017a524855341"
+    },
+    {
+      "name": "latex-math-writing",
+      "repository": "https://github.com/amelieloher/math-paper-skills",
+      "revision": "bffb564cd72c109232fa34154b9d0fcba02b328f",
+      "path": "skills/latex-math-writing",
+      "version": null,
+      "skill_sha256": "6ae9fc808e11f39cfe8953774adbb556121f1e540601dd4cfd986ed44c26292e"
+    },
+    {
+      "name": "math-paper-campaign",
+      "repository": "https://github.com/amelieloher/math-paper-skills",
+      "revision": "bffb564cd72c109232fa34154b9d0fcba02b328f",
+      "path": "skills/math-paper-campaign",
+      "version": null,
+      "skill_sha256": "22fd83c084ed68e3fd72e64c3f30b7d2bde359d77b65f40ce2b4fef315e06f50"
+    },
+    {
+      "name": "proof-audit",
+      "repository": "https://github.com/nidrissi/mathbox",
+      "revision": "22bf08657759c1449449652507727fafd6341f0f",
+      "path": "skills/proof-audit",
+      "version": null,
+      "skill_sha256": "30a12c2ae507f4b5b6676613a29f3a4e5e4f15d804009cbae2b8b5eefbff3140"
+    },
+    {
+      "name": "computation-audit",
+      "repository": "https://github.com/nidrissi/mathbox",
+      "revision": "22bf08657759c1449449652507727fafd6341f0f",
+      "path": "skills/computation-audit",
+      "version": null,
+      "skill_sha256": "e3f9e16a6198ed3f7b56c5bc6418021f1dd6996275805e1d4a9027e453e4d96f"
+    }
+  ],
+  "scanner_packages": [
+    "DAWG2-Python==0.9.0",
+    "pymorphy3==2.0.6",
+    "pymorphy3-dicts-ru==2.4.417150.4580142",
+    "razdel==0.5.0",
+    "setuptools==84.2.1"
+  ],
+  "scanner_genre": "academic",
+  "scope": "Whole v21 campaign: new mathematical content independently reviewed, then Russian editorial pass with formula preservation checks."
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "canonical_release": "v21",
+  "authoritative_editor": "root",
+  "request": "Fix the article against the recorded professor directions, mathematical and Russian-language review.",
+  "route": "math-paper-campaign Route A rewrite, followed by final editorial review",
+  "style_authority": "Existing project A4/11pt/25mm layout and EDITORIAL_POLICY_RU.txt; author mathematical contracts override generic skill word bans.",
+  "source_draft": "v18 gradient-norm model plus separately preserved v20 gap-dependent results",
+  "statement_packets": [
+    {"id": "model", "file": "Paper/model.tex", "mathematics": "checked", "manuscript": "final", "contract": "C2 near compact convex Q, spectral/Euclidean norms, known quasar gamma only for nonconvex certificate; positive uniform K used in analysis only"},
+    {"id": "exact-stopping", "file": "Paper/stopping.tex", "mathematics": "checked", "manuscript": "final", "contract": "Retained valid lower bound, half-memory quadratic trials, all objective failures and terminal gradient/LMO charged; paid warm restart"},
+    {"id": "inexact-regularity", "file": "Paper/extensions.tex", "mathematics": "checked", "manuscript": "final", "contract": "Certified arbitrary requested accuracy, scheduled envelope, stopping before refinement; global fixed-minimizer RSI; clipping needs known scale or error"},
+    {"id": "normal-component", "file": "Paper/normal_gradient.tex", "mathematics": "checked", "manuscript": "final", "contract": "Consistent LMO ties on product domain; comparison restricted to explicitly displayed fixed rule; endpoint competitors acknowledged"},
+    {"id": "l1-application", "file": "Paper/l1.tex", "mathematics": "checked", "manuscript": "final", "contract": "R,tau positive; bounded penalized equivalence, exact LMO, inherited gradient model and derived Poisson constants; nonconvex transfer explicitly disproved"},
+    {"id": "gap-extension", "file": "Paper/gap_extension.tex", "mathematics": "checked", "manuscript": "final", "contract": "Additional known nonnegative A0,A1; logarithmic step, descent and count; H0,H1 reduction refers to constrained minimum and known gamma"},
+    {"id": "experiment-report", "file": "Paper/experiments.tex", "mathematics": "finite numerical evidence", "manuscript": "final", "contract": "384 records on 48 dependent starts; all caps and initial optima retained; lifted F reported; timings are machine-dependent and not guarantees"}
+  ],
+  "independent_reviews": ["reviews/theory_actual.md", "reviews/russian_actual.md"],
+  "editorial_controls": "editorial/checks.json; all RU math and references preserved after layout normalization",
+  "computed_evidence": "l1/manifest.json, l1/serialization_audit.json, extensions_checks.json, directional_checks.json",
+  "prior_result_disposition": {
+    "v18 exact and inexact stopping": "Restored and restated with explicit nonconvex certificate; general directional-oracle history retained separately.",
+    "v18 normal invariance and fixed-rule lower bound": "Retained and independently rechecked; controls rerun.",
+    "v20 gap logarithmic step": "Retained as an optional additional-model result with separate A notation.",
+    "v20 strongly convex domain and extra Armijo rates": "Not silently generalized; remain in related v20 release with distinct assumptions and 432 ball experiments."
+  },
+  "not_established": ["A new general accelerated FW algorithm", "Unbiased stochastic clipping or confidence guarantees", "Acceleration from learning-rate warm-up", "Sharp dependence under gradient-norm smoothness alone", "Publication priority or journal acceptance"],
+  "publication_status": "Reviewed research manuscript for author/supervisor assessment, not submitted."
+}

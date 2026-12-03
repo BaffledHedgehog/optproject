@@ -1,0 +1,19 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "cpu_count": 16,
+  "blas_threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "repository_commit": "98680106a5ab7f4235b1e7a1b2fec045e174ef90",
+  "repository_dirty": true,
+  "argv": [
+    "Code/benchmark_l1.py"
+  ],
+  "timing_note": "3 sequential untraced repetitions per record; median; deterministic work checked against traced run"
+}

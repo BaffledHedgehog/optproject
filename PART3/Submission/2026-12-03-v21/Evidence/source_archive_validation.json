@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "source_sha256": "af63444feceb75fe0628822fbe53fb8d2cbfe5794f9005fd6f4ec2418ab0904a",
+  "languages": {
+    "en": {
+      "archive": "arxiv_source_v21.zip",
+      "archive_sha256": "c909afc641360154e89f62ffb60e760a563fb2eb65652ebf4a382527fb0803e3",
+      "engine": "pdflatex",
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "pages": 12,
+      "warnings": [],
+      "text_per_page_matches_distributed_pdf": true,
+      "pdf_byte_identity_required": false,
+      "figure_paths_resolved": true
+    },
+    "ru": {
+      "archive": "arxiv_source_ru_v21.zip",
+      "archive_sha256": "5128c269e18e60f008156c8ca57f6c4156808028e91a57a32e4ca8990bf52635",
+      "engine": "xelatex",
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "pages": 12,
+      "warnings": [],
+      "text_per_page_matches_distributed_pdf": true,
+      "pdf_byte_identity_required": false,
+      "figure_paths_resolved": true
+    }
+  },
+  "scientific_solver_calls": 0,
+  "scope": "Fresh archive builds, warning check, exact per-page extracted-text comparison in this environment. Rendered-page inspection is recorded separately."
+}

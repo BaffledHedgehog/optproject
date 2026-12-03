@@ -1,0 +1,47 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,float}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\hypersetup{pdftitle={Certified Frank-Wolfe stopping under gradient-dependent smoothness},pdfauthor={Yaroslav P. Lyakhov and Stepan A. Suvorov}}
+\title{Certified Frank--Wolfe stopping under gradient-dependent smoothness}
+\author{Yaroslav P. Lyakhov \and Stepan A. Suvorov}
+\date{3 December 2026 (revision v21)}
+\begin{document}
+\maketitle
+\begin{abstract}
+At a constrained minimum the gradient need not vanish, so its norm cannot
+serve as a general stopping criterion. We study computable accuracy bounds
+for Frank--Wolfe under a Hessian bound affine in the gradient norm.
+For convex objectives, ordinary quadratic backtracking combined with accumulated
+lower bounds gives finite stopping without the optimal value or smoothness parameters
+as algorithm inputs. We give explicit counts including rejected function trials
+and the terminal gradient and linear-oracle queries.
+The analysis extends to certified inexact gradients and to nonconvex objectives
+with a known quasar certificate; a fixed-minimizer restricted secant inequality
+is one sufficient condition. We state what can be recovered from radial clipping
+and how to charge the cost of a warm restart.
+An epigraph formulation applies these results to bounded $\ell_1$-penalized
+Poisson regression, with an explicit linear oracle and data-derived curvature bounds.
+A separate gap-dependent assumption permits a logarithmic explicit step;
+its improved parameter dependence is not asserted for the gradient-norm model alone.
+A normal-gradient example separates backtracking from one specified fixed-parameter
+rule. Reproducible comparisons retain initial solutions and budget-limited runs.
+The work provides stopping and accounting results for established methods, rather
+than a claim of a new accelerated algorithm.
+\end{abstract}
+\input{model}
+\input{stopping}
+\input{extensions}
+\input{normal_gradient}
+\input{l1}
+\input{gap_extension}
+\input{experiments}
+\input{discussion}
+\input{references}
+\end{document}

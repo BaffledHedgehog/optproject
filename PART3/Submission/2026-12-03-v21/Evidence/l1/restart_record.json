@@ -1,0 +1,7 @@
+{
+  "model_id": null,
+  "reason": "Pre-completion static review found manifest result classification inconsistent with declared_results; packaging corrected before full grid restart. No solver, grid values, tolerances or parameter changes.",
+  "aborted_partial_run": true,
+  "excluded_from_final_results": true,
+  "final_run_restarts_entire_grid": true
+}

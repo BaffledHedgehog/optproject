@@ -1,0 +1,12 @@
+The complete grid contains 384 runs: 320 reach the certificate and 64 exhaust the budget.
+Six of the 48 starting configurations already satisfy the tolerance, giving 48 initially solved
+method records; they remain in every summary. Open-loop and Line bisection stop in all 48
+configurations. Armijo and Backtracking stop in 45 each; Gap-log in 38, Global-$L$ in 37,
+AC-FW in 36 and Norm-based in 23. Thus no general practical advantage of the logarithmic
+or backtracking rule is supported by this penalized collection.
+AC-FW has a small median cost but twelve capped runs; its median is not a guarantee of success.
+Line bisection pays for many gradients, while Armijo pays for function trials.
+The conservative analytical norm and uniform curvature bounds also affect the comparison.
+The largest diagnostic reference width is $2.13\cdot10^{-7}$; 9 of the 24
+reference solutions meet the recorded boundary tolerance. All 1,972,624 saved states pass
+the trace checks. These are finite observations with machine-dependent timings.
