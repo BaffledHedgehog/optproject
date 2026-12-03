@@ -8,6 +8,6 @@ test_poisson_oracle_endpoint_is_not_the_solution (test_revision.RevisionChecks.t
 test_poisson_scalar_inequality_on_both_half_lines (test_revision.RevisionChecks.test_poisson_scalar_inequality_on_both_half_lines) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.117s
+Ran 8 tests in 0.048s
 
 OK

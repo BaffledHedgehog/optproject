@@ -5,28 +5,28 @@
     {
       "pass": 1,
       "exit": 0,
-      "seconds": 16.66597539995564
+      "seconds": 11.969185899943113
     },
     {
       "pass": 2,
       "exit": 0,
-      "seconds": 11.26239109999733
+      "seconds": 4.343742800061591
     },
     {
       "pass": 3,
       "exit": 0,
-      "seconds": 7.700149200041778
+      "seconds": 5.322392500005662
     }
   ],
   "warning_lines": [],
   "source_changed_during_build": false,
   "source_hashes": {
     "armijo.tex": "6dae1482690f76e9b4c75d5dc34b08f3d6e311db087d60483d2cd60d1cd28e3c",
-    "article.tex": "346228525a90a7b0bf8c080f9b2f30bb9097c5c44432b3fa7de1274795463ad5",
+    "article.tex": "5493666491916ca8fc122098f49e6720fc18d1cc1801477347a2ad54783cbaee",
     "discussion.tex": "77b2e9d41a6963da94b70f705e4ec85edcd0a90ed4bbca568453c2943de6f379",
-    "examples.tex": "be6cf705d507209561afb3bcc3f2afc8213b17861f6dbad943da758d98305fcc",
+    "examples.tex": "38986cd658caa21ae84f5a1a383753f4190e549972fd652b17d3b6001a4c021d",
     "experiments.tex": "7d1b31f75c75428717b708f424219f6b177ff6e8ab60694fc9ba804acd356ee8",
-    "model.tex": "4d334fe31b27c916cd8899c61dc32ad528fe3757923b26cf02cbee7f64e2c472",
+    "model.tex": "8acc3ec049c2b319c56c6c12dd8b2f6ef0de54a5149b9dd21c0a5fcd33aaae20",
     "multidim_table.tex": "0dd265f816f88d0fd36c3e867824309dc01f74aac5dfe1e3baf3d7de968577ec",
     "radius_table.tex": "764f1624c1bee0f227d443c5e750f204cc8a54968df717b7bf4326806869d4a8",
     "rates.tex": "09aef4aeef98b4bc9dbf69a010fd57c34c3881aa3f5d747628d0c0e6f8f71b18",

@@ -4,19 +4,19 @@
     "sha256": "e0ea2b028e77f72b943ef8fe7eb2b1bab08b15bccf2d99501b9ba9498750add5"
   },
   "paper_ru_v20.pdf": {
-    "bytes": 266251,
-    "sha256": "4f8fa0c78ad9525a8eb6f6cfa162bf0de0129416f55643a53affaa006299266f"
+    "bytes": 266233,
+    "sha256": "9f854d5563c5bbd6e88c66df01d2075a3ecd99b860230cb4fb6dae95693e1991"
   },
   "arxiv_source_v20.zip": {
     "bytes": 57548,
     "sha256": "5ab6055a4a5e89868f24ab8366c016022d439cadeaacf829210aded5559c818b"
   },
   "arxiv_source_ru_v20.zip": {
-    "bytes": 70247,
-    "sha256": "0aad9f714470c235f643f84978d592a98f5c556f3971086c16a30d99ded15045"
+    "bytes": 70243,
+    "sha256": "825ed115ab2e0a4653cec08f2de0118fee563c1940dd1d26b4f4a7cc4916d424"
   },
   "reading_packet_v20.zip": {
-    "bytes": 45900589,
-    "sha256": "899d86086c108bb1a8cab621128945649829222be6796557ea954611a5f10072"
+    "bytes": 45903821,
+    "sha256": "edd6f6d15b434fde224d352d3726a69934d0d78d8e94184dd6467a24523c8176"
   }
 }
