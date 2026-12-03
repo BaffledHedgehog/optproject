@@ -2,23 +2,33 @@
   "date": "2026-12-03",
   "directory": "2026-12-03-v21",
   "title": "Certified Frank-Wolfe stopping under gradient-dependent smoothness",
-  "paper": "2026-12-03-v21/paper_en_v21.pdf",
-  "paper_ru": "2026-12-03-v21/paper_ru_v21.pdf",
-  "arxiv_source": "2026-12-03-v21/arxiv_source_v21.zip",
-  "arxiv_source_ru": "2026-12-03-v21/arxiv_source_ru_v21.zip",
+  "paper": "2026-12-03-v21/paper_en.pdf",
+  "paper_ru": "2026-12-03-v21/paper_ru.pdf",
+  "arxiv_source": "2026-12-03-v21/arxiv_source.zip",
+  "arxiv_source_ru": "2026-12-03-v21/arxiv_source_ru.zip",
   "status": "research manuscript; not submitted",
-  "authors": ["Yaroslav P. Lyakhov", "Stepan A. Suvorov"],
-  "revision_tag": "v21",
-  "pages": {"en": 12, "ru": 12},
+  "authors": [
+    "Yaroslav P. Lyakhov",
+    "Stepan A. Suvorov"
+  ],
+  "pages": {
+    "en": 11,
+    "ru": 12
+  },
   "reproducibility": "2026-12-03-v21/README_RU.txt",
   "professor_response": "2026-12-03-v21/RESPONSE_PROFESSOR.txt",
   "validation": "2026-12-03-v21/Evidence/release_validation.json",
   "package": {
-    "generated_path": "2026-12-03-v21/reading_packet_v21.zip",
+    "generated_path": "2026-12-03-v21/reading_packet.zip",
     "working_directory": "2026-12-03-v21",
     "command": "python package_release.py",
     "tracked": false
   },
-  "related_releases": ["2026-11-14-v20", "2026-11-12-v18", "2026-11-12-v17", "2026-11-01"],
+  "related_releases": [
+    "2026-11-14-v20",
+    "2026-11-12-v18",
+    "2026-11-12-v17",
+    "2026-11-01"
+  ],
   "russian_editorial_revision": "2026-12-03"
 }

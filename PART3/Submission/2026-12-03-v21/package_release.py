@@ -60,7 +60,7 @@ def distributed_files():
         if 'boundary_normal_benchmark.' in rel:
             continue
         if path.suffix=='.zip':
-            if path.name not in {'arxiv_source_v21.zip','arxiv_source_ru_v21.zip'}:
+            if path.name not in {'arxiv_source.zip','arxiv_source_ru.zip'}:
                 continue
         files.append(path)
     return files
@@ -80,20 +80,25 @@ def main():
         current={p.name:sha(p) for p in sorted(folder.glob('*.tex'))}
         assert current==receipt['source_hashes'],'Rebuild after editing TeX'
         pdf=folder/('paper_ru.pdf' if lang=='ru' else 'paper.pdf')
-        final_pdf=ROOT/f'paper_{lang}_v21.pdf'
+        final_pdf=ROOT/f'paper_{lang}.pdf'
         if pdf.exists():
             shutil.copyfile(pdf,final_pdf)
         else:
             # A clean checkout contains the reviewed final PDF, not intermediates.
             layout=json.loads((ROOT/'Evidence/layout_review.json').read_text(encoding='utf-8'))
             assert sha(final_pdf)==layout['languages'][lang]['pdf_sha256']
-        archive=ROOT/('arxiv_source_ru_v21.zip' if lang=='ru' else 'arxiv_source_v21.zip')
+        archive=ROOT/('arxiv_source_ru.zip' if lang=='ru' else 'arxiv_source.zip')
         zip_bytes(archive,source_items(lang))
         receipts[lang]=dict(pdf=final_pdf.name,sha256=sha(final_pdf),archive=archive.name)
     files=distributed_files()
     (ROOT/'SHA256SUMS').write_bytes((''.join(f'{sha(p)}  {p.relative_to(ROOT).as_posix()}\n' for p in files)).encode())
-    bundle_items=[(p.relative_to(ROOT).as_posix(),p.read_bytes()) for p in files]
-    bundle_items.append(('SHA256SUMS',(ROOT/'SHA256SUMS').read_bytes()))
+    reader_files=[p for p in files if not p.relative_to(ROOT).as_posix().startswith(
+        ('Evidence/editorial/','Evidence/reviews/')) and p.relative_to(ROOT).as_posix() not in
+        {'EDITORIAL_POLICY_RU.txt','Evidence/editorial_tools.json','Evidence/campaign_ledger.json',
+         'Evidence/sources_review.txt'}]
+    bundle_items=[(p.relative_to(ROOT).as_posix(),p.read_bytes()) for p in reader_files]
+    reader_sums=''.join(f'{sha(p)}  {p.relative_to(ROOT).as_posix()}\n' for p in reader_files)
+    bundle_items.append(('SHA256SUMS',reader_sums.encode()))
     validation=ROOT/'Evidence/release_validation.json'
     if validation.exists():
         bundle_items.append(('Evidence/release_validation.json',validation.read_bytes()))
@@ -103,7 +108,7 @@ def main():
             if not path.exists():
                 raise FileNotFoundError('Regenerate requested raw trace: '+name)
             bundle_items.append((name,path.read_bytes()))
-    bundle=ROOT/'reading_packet_v21.zip'
+    bundle=ROOT/'reading_packet.zip'
     zip_bytes(bundle,bundle_items)
     report=dict(release='v21',source_archives=receipts,distributed_files=len(files),
                 bundle=dict(path=bundle.name,sha256=sha(bundle),bytes=bundle.stat().st_size,includes_raw_traces=args.with_traces),

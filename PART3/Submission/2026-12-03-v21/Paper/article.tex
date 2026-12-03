@@ -11,29 +11,24 @@
 \hypersetup{pdftitle={Certified Frank-Wolfe stopping under gradient-dependent smoothness},pdfauthor={Yaroslav P. Lyakhov and Stepan A. Suvorov}}
 \title{Certified Frank--Wolfe stopping under gradient-dependent smoothness}
 \author{Yaroslav P. Lyakhov \and Stepan A. Suvorov}
-\date{3 December 2026 (revision v21)}
+\date{3 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
 At a constrained minimum the gradient need not vanish, so its norm cannot
 serve as a general stopping criterion. We study computable accuracy bounds
 for Frank--Wolfe under a Hessian bound affine in the gradient norm.
-For convex objectives, ordinary quadratic backtracking combined with accumulated
-lower bounds gives finite stopping without the optimal value or smoothness parameters
-as algorithm inputs. We give explicit counts including rejected function trials
-and the terminal gradient and linear-oracle queries.
-The analysis extends to certified inexact gradients and to nonconvex objectives
-with a known quasar certificate; a fixed-minimizer restricted secant inequality
-is one sufficient condition. We state what can be recovered from radial clipping
-and how to charge the cost of a warm restart.
-An epigraph formulation applies these results to bounded $\ell_1$-penalized
-Poisson regression, with an explicit linear oracle and data-derived curvature bounds.
-A separate gap-dependent assumption permits a logarithmic explicit step;
-its improved parameter dependence is not asserted for the gradient-norm model alone.
-A normal-gradient example separates backtracking from one specified fixed-parameter
-rule. Reproducible comparisons retain initial solutions and budget-limited runs.
-The work provides stopping and accounting results for established methods, rather
-than a claim of a new accelerated algorithm.
+Quadratic backtracking with accumulated lower bounds gives finite stopping
+for convex objectives without knowing the optimal value or smoothness parameters.
+The query bounds include rejected function trials and terminal oracle calls.
+We extend the analysis to certified inexact gradients and quasar-convex objectives,
+derive a sufficient restricted secant condition, and account for warm-restart costs.
+An epigraph formulation gives an explicit linear oracle and curvature bounds for
+bounded $\ell_1$-penalized Poisson regression.
+Under an additional gap-dependent smoothness condition, we obtain an explicit
+logarithmic step. A normal-gradient example separates backtracking from a specified
+fixed-parameter rule. Comparisons of eight methods retain all 384 runs, including
+64 that exhaust the iteration budget.
 \end{abstract}
 \input{model}
 \input{stopping}

@@ -1,25 +1,25 @@
 {
   "passed": true,
-  "source_sha256": "af63444feceb75fe0628822fbe53fb8d2cbfe5794f9005fd6f4ec2418ab0904a",
+  "source_sha256": "58deccb68158d9eb68de459a1bd76e4b54dff224f26ab5e971abb93626b49759",
   "languages": {
     "en": {
-      "archive": "arxiv_source_v21.zip",
-      "archive_sha256": "c909afc641360154e89f62ffb60e760a563fb2eb65652ebf4a382527fb0803e3",
+      "archive": "arxiv_source.zip",
+      "archive_sha256": "e9b0c1c14a26c9c2b2015212e75545c486d491287349d4b02b4d74180fef8f40",
       "engine": "pdflatex",
       "exit_codes": [
         0,
         0,
         0
       ],
-      "pages": 12,
+      "pages": 11,
       "warnings": [],
       "text_per_page_matches_distributed_pdf": true,
       "pdf_byte_identity_required": false,
       "figure_paths_resolved": true
     },
     "ru": {
-      "archive": "arxiv_source_ru_v21.zip",
-      "archive_sha256": "5128c269e18e60f008156c8ca57f6c4156808028e91a57a32e4ca8990bf52635",
+      "archive": "arxiv_source_ru.zip",
+      "archive_sha256": "39d3e9cb51901168c17054c8fff225ec4eacb25052f0c393ad10e4d2158858e2",
       "engine": "xelatex",
       "exit_codes": [
         0,

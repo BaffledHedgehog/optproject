@@ -24,8 +24,8 @@ def main():
     assert fresh.is_relative_to((ROOT/'Evidence').resolve())
     records={}
     for language,archive_name,engine in (
-            ('en','arxiv_source_v21.zip','pdflatex'),
-            ('ru','arxiv_source_ru_v21.zip','xelatex')):
+            ('en','arxiv_source.zip','pdflatex'),
+            ('ru','arxiv_source_ru.zip','xelatex')):
         folder=fresh/language
         folder.mkdir()
         archive_path=ROOT/archive_name
@@ -47,7 +47,7 @@ def main():
             ('Overfull','Missing character','undefined','multiply defined','Rerun to get','Warning:'))]
         assert not warnings,(language,warnings)
         compiled=pymupdf.open(folder/'article.pdf')
-        distributed=pymupdf.open(ROOT/f'paper_{language}_v21.pdf')
+        distributed=pymupdf.open(ROOT/f'paper_{language}.pdf')
         assert len(compiled)==len(distributed)
         assert [p.get_text() for p in compiled]==[p.get_text() for p in distributed]
         records[language]=dict(archive=archive_name,archive_sha256=sha(archive_path),

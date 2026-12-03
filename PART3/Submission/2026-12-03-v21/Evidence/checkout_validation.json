@@ -1,26 +1,15 @@
 {
   "passed": true,
-  "files_exported_from_git_index": 108,
-  "exported_path": "Evidence/reproduced_checkout (local, ignored)",
   "commands": [
-    {
-      "command": "python verify_release.py",
-      "exit_status": 0
-    },
-    {
-      "command": "python package_release.py",
-      "exit_status": 0
-    }
+    "python verify_release.py",
+    "python package_release.py"
   ],
-  "full_trace_present": false,
-  "intermediate_pdfs_present": false,
   "source_hashes": {
-    "verify_release.py": "cc161373df8ab1505551ceb27cbb0a42a20d9d7ee496644391791df0ccf36df4",
-    "package_release.py": "49c5fc0d223a1bae937d54f01cd49ec778b27a2346486fcd4653b7ac313a0890",
-    "Code/benchmark_l1.py": "10d066eab83a954262f0e1326713abad4da018db83f6c0c64718d883304001f9",
-    "Code/fw_baselines_v20.py": "d24098f370a8d06e5cc8a0c9af28b035524bd05f935e2ffe2dd2b370c6a738d3",
-    "Code/test_l1.py": "1f82ca59ca273fa2c67e6bd8adde08459aa3a4b6828c2d841c489b46f2f93da6",
-    "Code/check_extensions.py": "a0d89843e1a07c7b0a433a72aec35f26abfca8a7c4e34caa9476a34c54ded6d4"
+    "verify_release.py": "4b9452cddc413d7ed05643c3f2f7b708d6fd227e70c5e1d3a0ea7b647a1dfa5e",
+    "package_release.py": "34d2200a23bc433b3a69e168df30a2f1ba3bdecc71d15480aeafca97497c8c08"
   },
-  "scope": "Exact staged file bytes exported and checked without untracked local raw traces or intermediate PDFs. Default distributed checks and packaging passed; this did not rerun all 384 experiments."
+  "extracted_reader_files": 99,
+  "full_trace_present": false,
+  "editorial_working_files_included": false,
+  "scope": "Updated reader bundle extracted into a fresh directory, verified and repackaged without intermediate PDFs or raw traces."
 }

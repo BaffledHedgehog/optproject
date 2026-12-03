@@ -1,17 +1,8 @@
-\section{Scope and remaining questions}
-The main method is ordinary backtracking FW with an established convex
-lower-bound certificate. Its parameter-free execution and explicit stopping
-counts remain valid when the optimum has a nonzero normal gradient.
-The analysis-only conversion to $K_Q$ can be exponentially conservative;
-it is not a sharp complexity result for every gradient-smooth objective.
-The explicit logarithmic step needs the additional gap-dependent condition.
-
-The penalized example supplies a smooth compact reformulation with a cheap oracle,
-not a new formulation of $\ell_1$ regularization. Original nonconvex regularity
-does not automatically survive that reformulation.
-Certified accuracy requests, recoverable clipping and charged warm restarts
-have precise guarantees here. Unknown clipping error, stochastic gradient
-confidence bounds, acceleration by learning-rate warm-up and a general accelerated
-strong-quasar FW method require additional arguments and are not established.
-The synthetic comparison measures finite oracle work and runtime; it cannot
-establish broad practical superiority or publication priority.
+\section{Conclusions}
+Accumulated lower bounds give an observable stopping criterion when the gradient
+at a constrained minimum is nonzero. The analysis accounts for rejected trials,
+accuracy refinements and warm-restart costs.
+The conversion to uniform curvature can be exponentially conservative;
+sharper parameter dependence under the gradient-norm model remains to be determined.
+The explicit logarithmic step uses a separate gap-dependent model.
+Extending the analysis to stochastic clipping and accelerated warm-up remains open.

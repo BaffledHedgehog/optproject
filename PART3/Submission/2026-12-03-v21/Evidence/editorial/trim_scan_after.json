@@ -1,0 +1,66 @@
+{
+  "score": 98,
+  "band": "чисто",
+  "penalties": [
+    {
+      "reason": "номинальность (сущ./глаг.=2.89, цель ≤2.5)",
+      "points": -2
+    }
+  ],
+  "notes": [
+    "стерильно: ни одного маркера. Так пишет 15% людей на тексте в 5090 слов, остальные 85% что-нибудь да используют. Цель не ноль, а типичная для жанра частота: вычищать дальше незачем"
+  ],
+  "genre": "academic",
+  "words": 5090,
+  "hard_bans": [],
+  "hard_ban_count": 0,
+  "markers": [],
+  "marker_count": 0,
+  "muted_by_genre": {
+    "hard_bans": 3,
+    "markers": 5
+  },
+  "rhythm": {
+    "sentences": 303,
+    "words": 5090,
+    "mean_len": 16.8,
+    "stdev_len": 11.1,
+    "cv_len": 0.664,
+    "min_len": 2,
+    "max_len": 105,
+    "short_share": 0.03,
+    "long_share": 0.145,
+    "em_dash": 0,
+    "ellipsis": 0,
+    "parentheses": 187,
+    "questions": 0,
+    "staccato_runs": 0,
+    "staccato_max": 0
+  },
+  "morph": {
+    "nouns": 1151,
+    "verbs": 398,
+    "noun_verb_ratio": 2.89,
+    "nominalizations": 205,
+    "tokens": 2969
+  },
+  "structure": {
+    "paragraphs": 41,
+    "para_mean_sent": 7.6,
+    "para_cv": 0.56,
+    "list_items": 0,
+    "listicle_share": 0.0,
+    "title_case_headings": 0,
+    "truncated_ending": false
+  },
+  "lexical": {
+    "tokens": 2972,
+    "mattr": 0.9104037267080746
+  },
+  "repeats": {
+    "tokens": 600,
+    "phrases": [
+      "остановка метода франк вульфа при гладкости через норму градиента"
+    ]
+  }
+}

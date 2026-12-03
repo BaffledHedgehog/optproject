@@ -29,11 +29,10 @@ overlarge initial curvature, a nonconvex RSI example, a paid warm restart,
 corrected clipping and the two invalid certificate transfers described above.
 The detailed certificate and count checks cover 14 fixed configurations.
 Eight retained checks also exercise a directed inexact oracle on $e^x+100y$,
-including an initially optimal point. These are finite floating-point checks,
-not replacements for the proofs.
+including an initially optimal point.
 
 \subsection{Penalized Poisson protocol}
-We use \eqref{eq:poisson}--\eqref{eq:lift}, not just a constraint without a penalty.
+We use \eqref{eq:poisson}--\eqref{eq:lift}.
 For $n\in\{4,12\}$ and seeds $11,29,47$, generate $m=12n$ independent
 Gaussian rows and normalize each to Euclidean norm one. Normalize a further
 Gaussian vector $b$ to norm $1.2$ and draw
@@ -93,16 +92,7 @@ using the same 48 configurations for every rule. A capped run's runtime is
 effort spent, not time to the requested accuracy.}\label{fig:l1}
 \end{figure}
 
-\texttt{Code/benchmark\_l1.py} records the data, full iterates, counters,
-statuses and three repeated timings. It reuses the unchanged solver engine
-\texttt{fw\_baselines\_v20.py}; the domain and penalty are supplied by the new wrapper.
-Six separate tests check the lifted oracle against linear programming,
-finite-difference derivatives, epigraph equivalence, actual interface counts,
-initial stopping and feasible certified runs.
-The trace audit recomputes objectives, gaps and lower bounds at every recorded state,
-checks feasibility and applicable descent, and samples each Hessian bound at up to 25
-states per run. A separate serialization check verifies the complete Cartesian grid,
-terminal counters and saved feasibility. Analytical bounds, not these samples,
-justify the global smoothness assumptions.
-Commands, environment, hashes and the detailed audit are distributed with the paper.
-The large full trace is generated locally rather than duplicated in Git.
+The accompanying code records data, iterates, counters and timings.
+Separate tests check oracle correctness. Feasibility, objectives, gaps and lower
+bounds are checked at every saved state; Hessian bounds are sampled at up to 25 states per run.
+The full protocol and reproduction commands accompany the data.

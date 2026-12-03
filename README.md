@@ -1,11 +1,11 @@
 # Проект по оптимизации
 
 Текущая статья — **Certified Frank-Wolfe stopping under gradient-dependent
-smoothness**, редакция v21 от 3 декабря 2026 года.
+smoothness** от 3 декабря 2026 года.
 Авторы: Yaroslav P. Lyakhov и Stepan A. Suvorov.
 
-- [Статья на русском](PART3/Submission/2026-12-03-v21/paper_ru_v21.pdf).
-- [English paper](PART3/Submission/2026-12-03-v21/paper_en_v21.pdf).
+- [Статья на русском](PART3/Submission/2026-12-03-v21/paper_ru.pdf).
+- [English paper](PART3/Submission/2026-12-03-v21/paper_en.pdf).
 - [Ответ по рекомендациям профессора](PART3/Submission/2026-12-03-v21/RESPONSE_PROFESSOR.txt).
 - [Исходники, данные и воспроизведение](PART3/Submission/2026-12-03-v21/README_RU.txt).
 

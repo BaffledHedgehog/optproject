@@ -80,7 +80,7 @@ def main():
     assert saved['serialized_states']==sum(r['attempts']+1 for r in summary)
     for name in ('summary.json','protocol.json','manifest.json'):
         assert sha(ROOT/'Evidence/l1'/name)==saved['input_hashes'][name]
-    for archive_name,lang in (('arxiv_source_v21.zip','en'),('arxiv_source_ru_v21.zip','ru')):
+    for archive_name,lang in (('arxiv_source.zip','en'),('arxiv_source_ru.zip','ru')):
         package=importlib.import_module('package_release')
         expected_items=dict(package.source_items(lang))
         with zipfile.ZipFile(ROOT/archive_name) as archive:
@@ -90,7 +90,7 @@ def main():
         receipt=json.loads((folder/'build_receipt.json').read_text(encoding='utf-8'))
         assert receipt['source_hashes']=={p.name:sha(p) for p in sorted(folder.glob('*.tex'))}
         assert not receipt['warning_lines'] and not receipt['source_changed_during_build']
-        final=ROOT/f'paper_{lang}_v21.pdf'
+        final=ROOT/f'paper_{lang}.pdf'
         intermediate=folder/('paper_ru.pdf' if lang=='ru' else 'paper.pdf')
         if intermediate.exists():
             assert sha(final)==sha(intermediate)

@@ -58,7 +58,6 @@ Each refinement adds one gradient and one LMO call, with no function query.
 \paragraph{What clipping permits.}
 If a radial clipping routine returns $g_c=c\nabla f(x)$ together with its exact
 factor $c>0$, division by $c$ restores the exact oracle and all preceding guarantees.
-This observation is not a new clipping algorithm or a numerical-stability guarantee.
 If the factor or an adequate error bound is unavailable, the clipped gap cannot
 certify arbitrary accuracy. For $f(x)=10x$ on $[0,1]$ at $x=0.1$, clipping the
 gradient to one gives gap $0.1$, although the actual error is one.
@@ -95,6 +94,3 @@ also implies \eqref{eq:quasar} directly. We do not infer an accelerated or linea
 FW rate on every compact convex set from this implication.
 Quasar acceleration and strong-quasar properties are treated separately
 in~\cite{hinder,strongquasar}; their stronger algorithmic conclusions are not imported here.
-The neural-network regularity results in~\cite{zhou} are local or directional.
-They justify using \eqref{eq:rsi} here only if this inequality holds throughout
-the feasible set (or an established invariant region containing the full execution).

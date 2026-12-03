@@ -1,15 +1,13 @@
 # PART3: методы Франк–Вульфа
 
-Основная статья — **v21 от 3 декабря 2026 года**, гладкость через норму
+Основная статья от **3 декабря 2026 года**: гладкость через норму
 градиента, гарантированная остановка и ℓ₁-регуляризация.
 Авторы: Yaroslav P. Lyakhov и Stepan A. Suvorov.
 
-- [Русский PDF](Submission/2026-12-03-v21/paper_ru_v21.pdf), 12 страниц.
-- [English PDF](Submission/2026-12-03-v21/paper_en_v21.pdf), 12 pages.
+- [Русский PDF](Submission/2026-12-03-v21/paper_ru.pdf), 12 страниц.
+- [English PDF](Submission/2026-12-03-v21/paper_en.pdf), 11 pages.
 - [Исходники, данные, команды](Submission/2026-12-03-v21/README_RU.txt).
 - [Ответ по рекомендациям профессора](Submission/2026-12-03-v21/RESPONSE_PROFESSOR.txt).
-- [Независимая проверка доказательств](Submission/2026-12-03-v21/Evidence/reviews/theory_actual.md).
-- [Вычитка русского текста](Submission/2026-12-03-v21/Evidence/reviews/russian_actual.md).
 - [Проверка комплекта](Submission/2026-12-03-v21/Evidence/release_validation.json).
 
 Новые опыты используют шесть наборов данных, 24 задачи со штрафом,
@@ -28,7 +26,7 @@ python package_release.py
 
 `--replay` повторяет контроли и небольшой восьмиметодный опыт.
 Команда полного повторения 384 запусков приведена в инструкции.
-Полный журнал около 251 MiB и `reading_packet_v21.zip` создаются локально;
+Полный журнал около 251 MiB и `reading_packet.zip` создаются локально;
 в Git нет дублирующих больших архивов и промежуточных PDF.
 Сборка статьи `python build_papers.py` не запускает научные опыты.
 Машинный указатель: [Submission/latest.json](Submission/latest.json).
