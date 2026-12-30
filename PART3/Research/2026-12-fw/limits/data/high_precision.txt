@@ -1,0 +1,65 @@
+edge FW at 1e-4, k = 23137 G/gamma pre-min -> hit 0.0001000029121512 9.999860015169e-5
+verified edge FW N_G 23137 231931 None None None max |direct-weighted| 0
+edge BLOCK at 1e-4, k = 33 G/gamma pre-min -> hit 0.0001056439503599 8.287403535783e-5
+verified edge BLOCK N_G 33 42 52 71 90 max |direct-weighted| 2.891e-58
+edge MASS at 1e-4, k = 38 G/gamma pre-min -> hit 0.0001143800807046 8.972689077626e-5
+verified edge MASS N_G 38 48 57 76 95 max |direct-weighted| 7.779e-62
+edge AWAY at 1e-4, k = 28 G/gamma pre-min -> hit 0.0001250984043694 9.813456151066e-5
+verified edge AWAY N_G 28 38 47 66 85 max |direct-weighted| 0
+vertex FW at 1e-4, k = 5 G/gamma pre-min -> hit 0.1544539830454 0.0
+verified vertex FW N_G 5 5 5 5 5 max |direct-weighted| 0
+vertex BLOCK at 1e-4, k = 5 G/gamma pre-min -> hit 0.1544539830454 0.0
+verified vertex BLOCK N_G 5 5 5 5 5 max |direct-weighted| 2.334e-61
+vertex MASS at 1e-4, k = 5 G/gamma pre-min -> hit 0.1544539830454 0.0
+verified vertex MASS N_G 5 5 5 5 5 max |direct-weighted| 1.556e-61
+vertex AWAY at 1e-4, k = 7 G/gamma pre-min -> hit 0.07474942918158 0.0
+verified vertex AWAY N_G 7 7 7 7 7 max |direct-weighted| 0
+center FW at 1e-4, k = 95 G/gamma pre-min -> hit 0.0001023515070878 9.578244528899e-5
+verified center FW N_G 95 130 164 234 303 max |direct-weighted| 0
+center BLOCK at 1e-4, k = 95 G/gamma pre-min -> hit 0.0001023515070878 9.578244528899e-5
+verified center BLOCK N_G 95 130 164 234 303 max |direct-weighted| 3.578e-57
+center MASS at 1e-4, k = 95 G/gamma pre-min -> hit 0.0001023515070878 9.578244528899e-5
+verified center MASS N_G 95 130 164 234 303 max |direct-weighted| 0
+center AWAY at 1e-4, k = 36 G/gamma pre-min -> hit 0.0001158036522754 8.879160848385e-5
+verified center AWAY N_G 36 48 59 82 105 max |direct-weighted| 0
+cycle1 FW at 1e-4, k = 361 G/gamma pre-min -> hit 0.0001000104756559 9.996272861028e-5
+verified cycle1 FW N_G 361 113431 None None None max |direct-weighted| 0
+cycle1 BLOCK at 1e-4, k = 271 G/gamma pre-min -> hit 0.0001008292115397 7.548021135653e-5
+verified cycle1 BLOCK N_G 271 281 291 311 331 max |direct-weighted| 3.746e-58
+cycle1 MASS at 1e-4, k = 361 G/gamma pre-min -> hit 0.0001000104756559 9.996272861028e-5
+verified cycle1 MASS N_G 361 12214 12317 13517 14717 max |direct-weighted| 2.022e-60
+cycle1 AWAY at 1e-4, k = 1 G/gamma pre-min -> hit 0.0001086976313596 5.356741863827e-5
+verified cycle1 AWAY N_G 1 7 17 38 58 max |direct-weighted| 0
+cycle2 FW at 1e-4, k = 663 G/gamma pre-min -> hit 0.0001000245746626 9.997780568456e-5
+verified cycle2 FW N_G 663 116133 None None None max |direct-weighted| 0
+cycle2 BLOCK at 1e-4, k = 82 G/gamma pre-min -> hit 0.0001049336858201 8.625451249162e-5
+verified cycle2 BLOCK N_G 82 92 102 122 142 max |direct-weighted| 1.502e-57
+cycle2 MASS at 1e-4, k = 663 G/gamma pre-min -> hit 0.0001000245746626 9.997780568456e-5
+verified cycle2 MASS N_G 663 12177 12183 12201 12221 max |direct-weighted| 3.112e-60
+cycle2 AWAY at 1e-4, k = 1 G/gamma pre-min -> hit 0.0001084344748538 5.330384977216e-5
+verified cycle2 AWAY N_G 1 6 16 36 56 max |direct-weighted| 0
+relu FW at 1e-4, k = 6215 G/gamma pre-min -> hit 0.0001000035313206 9.998868449521e-5
+verified relu FW N_G 6215 70248 None None None max |direct-weighted| 0
+relu BLOCK at 1e-4, k = 131 G/gamma pre-min -> hit 0.0001357276638034 8.909188233301e-5
+verified relu BLOCK N_G 131 137 142 153 164 max |direct-weighted| 4.667e-61
+relu MASS at 1e-4, k = 300 G/gamma pre-min -> hit 0.0001097043990189 7.201044879473e-5
+verified relu MASS N_G 300 305 311 322 333 max |direct-weighted| 3.5e-61
+relu AWAY at 1e-4, k = 20 G/gamma pre-min -> hit 0.0001219221559245 8.003008927095e-5
+verified relu AWAY N_G 20 25 31 42 53 max |direct-weighted| 0
+exp FW at 1e-4, k = 102630 G/gamma pre-min -> hit 0.000100222454812 9.998443735683e-5
+verified exp FW N_G 102630 None None None None max |direct-weighted| 0
+exp BLOCK at 1e-4, k = 656 G/gamma pre-min -> hit 0.0001003798844795 9.957042046431e-5
+verified exp BLOCK N_G 656 1080 1505 2360 3209 max |direct-weighted| 7.129e-58
+exp MASS at 1e-4, k = 629 G/gamma pre-min -> hit 0.0001005850579516 9.890861555584e-5
+verified exp MASS N_G 629 1053 1475 2328 3180 max |direct-weighted| 1.74e-61
+exp AWAY at 1e-4, k = 216 G/gamma pre-min -> hit 0.0001035981023067 9.864952798252e-5
+verified exp AWAY N_G 216 284 351 486 620 max |direct-weighted| 0
+concave FW at 1e-4, k = 107981 G/gamma pre-min -> hit 0.0001000140494297 9.996681371876e-5
+verified concave FW N_G 107981 None None None None max |direct-weighted| 0
+concave BLOCK at 1e-4, k = 145 G/gamma pre-min -> hit 0.0001066964046011 9.549929375492e-5
+verified concave BLOCK N_G 145 188 231 316 403 max |direct-weighted| 5.517e-58
+concave MASS at 1e-4, k = 338 G/gamma pre-min -> hit 0.0001031303874984 9.930997171772e-5
+verified concave MASS N_G 338 473 605 875 1144 max |direct-weighted| 7.779e-62
+concave AWAY at 1e-4, k = 84 G/gamma pre-min -> hit 0.0001006151397511 9.256610037007e-5
+verified concave AWAY N_G 84 105 127 168 210 max |direct-weighted| 0
+Matched 160 sets of counters.
