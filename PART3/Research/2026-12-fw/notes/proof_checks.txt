@@ -1,0 +1,2 @@
+OK first visit to face, subsequent escape
+OK period <= 9: admissible (word, rho), tests, tests with ties: 108 324 216

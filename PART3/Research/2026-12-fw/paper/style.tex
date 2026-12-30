@@ -1,0 +1,44 @@
+\usepackage[margin=22mm,top=23mm,bottom=23mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amsthm,mathtools,unicode-math,booktabs,xcolor,graphicx}
+\setmainfont{Noto Serif}[Scale=0.93]
+\setsansfont{Open Sans}[Scale=MatchLowercase]
+\setmathfont{Latin Modern Math}
+\definecolor{navy}{HTML}{143C50}
+\definecolor{accent}{HTML}{086766}
+\definecolor{ink}{HTML}{131D24}
+\usepackage{titlesec,fancyhdr}
+\setcounter{tocdepth}{3}
+\usepackage[unicode=true,colorlinks,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{navy}Метод Франк-Вульфа}
+\fancyhead[R]{\sffamily\small\color{navy}Кривизна вдоль шагов и геометрия грани}
+\fancyfoot[R]{\sffamily\color{navy}\thepage}
+\fancyfoot[L]{\small\sffamily\color{navy}PART3\quad /\quad Декабрь 2026}
+\renewcommand{\headrulewidth}{0.25pt}
+\titleformat{\section}{\sffamily\color{navy}\large\bfseries}{\thesection.}{.65em}{}
+\titleformat{\subsection}{\sffamily\color{accent}\bfseries}{\thesubsection}{.7em}{}
+\titleformat{\paragraph}[runin]{\bfseries\color{navy}}{}{0pt}{}[\hspace{0.25em}]
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex}{1.05ex plus .25ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .6ex}{.85ex plus .2ex}
+\titlespacing*{\paragraph}{0pt}{1.15ex plus .3ex}{0.3em}
+\newtheoremstyle{research}{7pt}{6pt}{\normalfont}{}{\bfseries\color{navy}}{.}{.5em}{}
+\theoremstyle{research}
+\newtheorem{theorem}{Теорема}
+\newtheorem{lemma}{Лемма}
+\newtheorem{proposition}{Предложение}
+\newtheorem{corollary}{Следствие}
+\renewcommand{\proofname}{Доказательство}
+\renewcommand{\refname}{Литература}
+\renewcommand{\figurename}{Рис.}
+\renewcommand{\tablename}{Таблица}
+\makeatletter
+\long\def\@makecaption#1#2{\vskip\abovecaptionskip
+{\sffamily\small\color{navy}\noindent\textbf{#1.}\enskip#2\par}
+\vskip 6pt}
+\makeatother
+\newcommand{\eps}{\varepsilon}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{1.4em}
+\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000

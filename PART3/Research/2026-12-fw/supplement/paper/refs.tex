@@ -1,0 +1,21 @@
+\begin{thebibliography}{9}
+\bibitem{paper}
+Я. П. Ляхов, С. А. Суворов.
+\textit{Метод Франк-Вульфа для квазар-выпуклых функций при гладкости, зависящей от нормы градиента}.
+Рукопись от 11 декабря 2026 г., формулы (5), (11), §\,3.1 и приложение A. Сопутствующие материалы
+\href{https://github.com/BaffledHedgehog/optproject/tree/6b63f06c8654a423294668bfc5c7eea196f2ae05}{BaffledHedgehog/optproject}, папки \texttt{PART3} и \texttt{new}.
+\bibitem{kdp}
+T. Kerdreux, A. d'Aspremont, S. Pokutta.
+\href{https://proceedings.mlr.press/v130/kerdreux21a/kerdreux21a.pdf}{Projection-Free Optimization on Uniformly Convex Sets}.
+AISTATS, PMLR 130, 19--27, 2021. См. условие (3), теорему 2.5 и замечание 2.6.
+\bibitem{vs}
+A. A. Vyguzov, F. S. Stonyakin.
+\href{https://arxiv.org/abs/2510.16468}{Frank-Wolfe Algorithms for $(L_0,L_1)$-smooth functions}.
+arXiv:2510.16468.
+\bibitem{lds}
+S. Pokutta.
+\href{https://arxiv.org/abs/2604.28006}{Frank-Wolfe Beyond $1/t$ Convergence}.
+arXiv:2604.28006. Смежная постановка с условием на линейный оракул.
+\end{thebibliography}
+\paragraph{Границы литературного сопоставления.}
+Условие~\eqref{eq:support} соответствует (3) из~\cite{kdp} при $\sigma=\alpha\|p\|_*/2$. При нетривиальном $Q$ нижняя граница $\min_Q\|\nabla f\|_*>0$ из теоремы 2.5 работы~\cite{kdp} следует из компактности, $p\ne0$, условия~\eqref{eq:quasar} и единственности решения. Оценка для короткого шага отвечает на явно сформулированный там вопрос в этой постановке. В~\cite{lds} рассматривается другое геометрическое условие. Доказательства выше независимы от предположений о приоритете. Полнота поиска совпадающих результатов в новых препринтах не гарантируется.

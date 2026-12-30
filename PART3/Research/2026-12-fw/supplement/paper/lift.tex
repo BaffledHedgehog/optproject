@@ -1,0 +1,96 @@
+\section{Перенос на случай \texorpdfstring{$0<\gamma<1$}{0 < γ < 1}}\label{sec:lift}
+Нужно одновременно увеличить высоту над опорной плоскостью и сохранить малое значение функции в начале каждой серии. Для этого введём одну дополнительную координату. Вблизи решения множитель у линейной формы будет равен единице в самой точке решения, а на траектории станет постоянным и малым.
+
+\subsection{Радиальный множитель}
+Пусть $a_0=1-\gamma$, $0<\lambda\ll1$, $c_*=4\lambda^{a_0}$,
+$u(z)=(1+\|z\|^2)^{-a_0/2}$. Определим
+\[
+ P_{c_*}(u)=\int_{1/2}^{3/2}\max\{u,c_*s\}\,6(s-1/2)(3/2-s)\,ds,
+ \qquad \psi_\lambda(z)=P_{c_*}(u(z)).
+\]
+Плотность под интегралом имеет массу и среднее, равные 1. При $u\ge3c_*/2$ функция $P_{c_*}$ тождественна $u$, при $u\le c_*/2$ она равна $c_*$. При достаточно малых $\lambda$
+\begin{equation}
+ \psi_\lambda(0)=1,\qquad
+ \psi_\lambda(z)\ge4\lambda^{a_0},\qquad
+ \psi_\lambda(z)=4\lambda^{a_0}\quad\text{при }\|z\|\ge1/(2\lambda).
+ \label{eq:flat}
+\end{equation}
+Последнее следует из $u(z)\le(2\lambda)^{a_0}\le2\lambda^{a_0}$.
+Функция $P_{c_*}$ имеет две непрерывные производные с
+$0\le P'\le1$, $0\le P''\le3/(2c_*)$, причём $P''$ обращается в нуль вне переходного интервала. Имеем
+\begin{equation}
+ \langle\nabla\psi_\lambda(z),z\rangle\ge-a_0\psi_\lambda(z),\qquad
+ \|\nabla\psi_\lambda(z)\|+\|z\|\|\nabla^2\psi_\lambda(z)\|\le4 .
+ \label{eq:cut}
+\end{equation}
+Действительно, $uP'(u)\le P(u)$, а $\langle\nabla u,z\rangle\ge-a_0u$. При $r=\|z\|$ справедливы
+$\|\nabla u\|\le ur/(1+r^2)$ и $\|\nabla^2 u\|\le2u/(1+r^2)$. На переходном интервале $P''u\le9/4$, так что суммарная оценка следует из $r/(1+r^2)\le1/2$.
+
+Для линейной формы $L(Y)\ge0$ и линейного отображения $A$ функция $L(Y)\psi_\lambda(AY)$ удовлетворяет~\eqref{eq:quasar} относительно нуля по правилу произведения. Также
+\begin{equation}
+ \|\nabla^2(\langle d,z\rangle\psi_\lambda(z))\|\le 8\|d\|.
+ \label{eq:cut-hess}
+\end{equation}
+Эти свойства позволяют изменять величину функции вдоль луча при контроле кривизны.
+
+\subsection{Шестимерное семейство}
+Пусть $q>2$, $0<\gamma<1$. Используем параметры
+\begin{equation}
+ \begin{gathered}
+ \delta_0=R^{(q-2)/2},\qquad \rho=\delta_0^{1-\gamma},
+ \qquad b=R^P=R^q\rho^2,\qquad \tau=b/R^2,\\
+ H=\delta_0^{-1/(q-1)},\qquad B=H^q/(100\rho),\qquad \Lambda=1/b .
+ \end{gathered}
+ \label{eq:lift-param}
+\end{equation}
+Здесь $R\downarrow0$ выбирается так, чтобы $B$ было целым. Тогда
+$\tau/H^2=10^{-4}/B^2$, $B\tau\to0$, $100\sqrt b B=RH\to0$.
+Возьмём точки~\eqref{cyc-atoms} и допишем координату $U$, равную 1 в $R_j,A_i$ и 0 в остальных точках. Обозначим полученную выпуклую оболочку через $\widehat{\mathcal Q}$. Пусть
+\[
+ c_1=1/256,\quad \xi=4c_1,\qquad
+ \mathcal L(Y)=y-\xi U-\xi(U-t).
+\]
+На всей оболочке формы $\mathcal L$, $U$, $U-t$ неотрицательны. Достаточно проверить это в порождающих точках. Зададим обратимое линейное преобразование
+\begin{equation}
+ \begin{aligned}
+ X_y&=b\mathcal L(Y)+c_1 R^q[U+\rho(U-t)],\\
+ X_t&=100\sqrt b\,t,\qquad X_v=Rv,\qquad X_w=Rw,\qquad X_U=RU .
+ \end{aligned}
+ \label{eq:lift-map}
+\end{equation}
+На образе $Q=\mathcal S\widehat{\mathcal Q}$ при $X=\mathcal S Y$ положим
+\begin{equation}
+ \begin{aligned}
+ f(X)={}&b(\mathcal L(Y)+F(Y)-y)
+ +c_1 R^q U\psi_{\delta_0^2}(U/\delta_0^2)\\
+ &+c_1 R^q\rho(U-t)\psi_{\delta_0}(U/\delta_0,\rho t).
+ \end{aligned}
+ \label{eq:lift-f}
+\end{equation}
+Здесь $F$ игнорирует $U$. Выпуклая неотрицательная часть $F-y$ обращается в нуль в начале координат. Из~\eqref{eq:cut} получаем~\eqref{eq:quasar} для суммы. По~\eqref{eq:flat} выполнены $f(0)=0$, $p=e_y$, $\partial f/\partial X_y=1$ и
+\begin{equation}
+ f(\mathcal S Y)\ge bF(Y)\quad(Y\in\widehat{\mathcal Q}),\qquad
+ f(\mathcal S Y)=bF(Y)\quad(U>1/2).
+ \label{eq:lift-dom}
+\end{equation}
+В самом деле, постоянные значения двух множителей равны $4\rho^2$ и $4\rho$. Соответствующие линейные члены в точности компенсируют вычитания в $\mathcal L$.
+
+\paragraph{Локальное масштабирование.}
+В образах $A_i,R_j$ первая координата не меньше $c_1R^q$, норма не больше $3R$ для малых $R$. В образах $Z_\pm$ имеем
+$X_y\ge c_1R^q\rho B=c_1(RH)^q/100$, а норма не превосходит $3RH$. Образ $T$ равен $e_y$. Достаточно взять $\sigma=c_1/(100\cdot3^q)$ и воспользоваться выпуклостью $\|X\|^q$.
+
+\paragraph{Гессиан.}
+Для $b(F-y)$ сохраняются оценки предложения~\ref{cyc-lower}. В первом члене с $\psi$ положим $s=R\delta_0^2$ и $z=X_U/s$. Тогда $R^q U=s^2z$. Во втором члене положим $s=R^{q/2}$ и $z=(X_U,X_t/100)/s$. Тогда $R^q\rho(U-t)=s^2(\delta_0\rho z_1-z_2)$. По~\eqref{eq:cut-hess}
+\[
+ \|\nabla^2 f\|\le1+\tau/B^2+8c_1(1+\sqrt2)<1.1 .
+\]
+В частности, в исходных условиях можно положить $L_0=L_1=1$.
+
+\paragraph{Сохранение траектории.}
+В начале каждой серии $U=1$, при переходах к $Z_\pm$ величина $U$ умножается на $1-\alpha$. Их суммарный коэффициент не больше $0.9/B$, а переходы к $A_i,R_{j+1}$ увеличивают $U$ либо сохраняют её. Поэтому все точки леммы~\ref{cyc-lemma} имеют $U>1/2$. В открытой области $U>1/2$ по~\eqref{eq:lift-dom} имеем $\mathcal S^\top\nabla f(\mathcal S Y)=b\nabla_Y F(Y)$, где производная $F$ по $U$ равна нулю. Поэтому все линейные стоимости умножаются на $b$. На всём пробном отрезке функция не меньше $bF$, а в точке его единственного минимума достигается равенство. Это гарантирует сохранение глобального минимума, даже если на части отрезка формулы функций различаются.
+
+Число переходов при $h\ge0.945b$ не меньше $B^2/20$, причём
+\[
+ B^2=10^{-4} R^{-P+q/(q-1)} .
+\]
+Выбирая наибольшее целое $B$, при котором $b\ge2\varepsilon$, получаем вторую нижнюю оценку~\eqref{eq:rates} и завершаем доказательство теоремы~\ref{th:main}.

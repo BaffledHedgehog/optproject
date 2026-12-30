@@ -1,0 +1,55 @@
+OK Table 1, all VS first hits and two edge starts
+OK Table 1, open loop
+OK right cut leaves recorded data unchanged
+OK edge starts, tolerance 1e-8
+OK historical product and bound with fixed lambda
+OK Tables 2 and 3, hitting times
+OK 6 symmetric runs, relative errors below 0.2% at step 100000
+OK asymmetric edge, three starts at step 1000000
+OK ReLU, first hits and integer interval certificate
+OK Appendix D, Poisson and Diabetes
+OK 60-digit Poisson threshold checks
+Running cuts
+Running simplex
+Running edge
+Running relu
+Running relu_interval
+Running penalty
+OK Table 1, all VS first hits and two edge starts
+OK Table 1, open loop
+OK right cut leaves recorded data unchanged
+OK edge starts, tolerance 1e-8
+OK historical product and bound with fixed lambda
+OK Tables 2 and 3, hitting times
+OK 6 symmetric runs, relative errors below 0.2% at step 100000
+OK asymmetric edge, three starts at step 1000000
+OK ReLU, first hits and integer interval certificate
+OK Appendix D, Poisson and Diabetes
+OK 60-digit Poisson threshold checks
+identical asymmetric.csv
+identical cuts.csv
+identical cuts_trace.csv
+identical edge.csv
+identical penalty.csv
+identical penalty.json
+identical relu_certificate.txt
+identical relu_hits.csv
+identical relu_paths.csv
+identical simplex_summary.csv
+identical simplex_trace.csv
+
+OK first visit to face, subsequent escape
+OK period <= 9: admissible (word, rho), tests, tests with ties: 108 324 216
+Matched supplement chord.txt
+Matched supplement counts.txt
+Matched supplement edge_plus.txt
+Matched supplement fixed_check.txt
+Matched supplement holder_check.txt
+Matched supplement triangle.txt
+Matched supplement wedge.txt
+FW_brief_checked_ru.pdf    2 pp.    bookmarks 0    distinct URLs 2
+FW_checked_ru.pdf    38 pp.    bookmarks 32    distinct URLs 30
+FW_proof_audit_ru.pdf    5 pp.    bookmarks 5    distinct URLs 11
+FW_rates_checked_ru.pdf    32 pp.    bookmarks 29    distinct URLs 4
+PDFs typeset twice. No overfull boxes, missing characters, or unresolved references.
+Finite tests and reproduction logs do not constitute a formal verification of proofs.

@@ -1,0 +1,13 @@
+Exact rational checks: 639
+On the chord, exponents 4,6,8: [57, 95, 134]
+b=1.25 x0=(2,0.4) kappa=-0.6420708347 K(1000)=-0.357214 forecast=[18572, 185661, 1856538] measured=[18572, 185661, 1856538]
+b=1.25 x0=(2.6,-0.25) kappa=-0.6420708347 K(1000)=-6.735930 forecast=[18579, 185668, 1856545] measured=[18579, 185668, 1856545]
+b=1 x0=(2,0.4) kappa=-1.8194313000 K(1000)=5.996053 forecast=[45319, 453065, 4530492] measured=[45319, 453065, 4530492]
+b=1 x0=(2.6,-0.25) kappa=-1.8194313000 K(1000)=-1.607495 forecast=[45326, 453073, 4530500] measured=[45326, 453073, 4530500]
+Grid mismatch 1.4 2.0 0.8 [26306] [26307]
+Grid size 54 absolute error totals, log and linear [1, 157]
+m=1 cubic=0 n=800000 K+ minus K- 30.28695302 theory=30.28604861 rises=50/100
+m=-1 cubic=0 n=800000 K+ minus K- -30.28695302 theory=-30.28604861 rises=50/100
+m=0.01 cubic=0 n=800000 K+ minus K- 0.30286953 theory=0.30286049 rises=0/100
+m=0 cubic=0.25 n=800000 K+ minus K- 0.00000023 theory=0.00000000 rises=0/100
+All checks passed.

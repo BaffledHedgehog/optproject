@@ -1,5 +1,10 @@
 # Проект по оптимизации
 
+**Исследование от 28 декабря 2026 г.** Геометрия грани и шаг по зазору Франк-Вульфа.
+[Краткое изложение](PART3/Research/2026-12-fw/paper/FW_brief_checked_ru.pdf), [русская рукопись](PART3/Research/2026-12-fw/paper/FW_checked_ru.pdf),
+[проверка доказательств](PART3/Research/2026-12-fw/paper/FW_proof_audit_ru.pdf), [данные и исходники](PART3/Research/2026-12-fw/README_RU.md).
+Это отдельная рабочая редакция для обсуждения.
+
 Текущая статья — **Certified Frank-Wolfe stopping under gradient-dependent
 smoothness** от 3 декабря 2026 года.
 Авторы: Yaroslav P. Lyakhov и Stepan A. Suvorov.
