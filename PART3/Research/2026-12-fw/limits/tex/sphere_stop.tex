@@ -1,0 +1,16 @@
+\begin{corollary}[Накопленная оценка]\label{cor:sphere-stop}
+В условиях теоремы~\ref{th:flat-sphere} с $B_-=B_+=B$ положим $L=M_*B$. Тогда
+\[
+ \lim_{k\to\infty}kU_k
+ =\lim_{\varepsilon\downarrow0}\varepsilon N_U(\varepsilon)
+ =\begin{cases}
+ L,&G_i=\gamma h_i\text{ хотя бы в одной точке},\\
+ L/\gamma,&G_i>\gamma h_i\text{ при всех }i .
+ \end{cases}
+\]
+В частности, для $\gamma=1$ оба ответа совпадают.
+\end{corollary}
+
+\begin{proof}
+При равенстве в одном из сравнений (13) даёт $U_k=h_k$ на всём последующем хвосте. В остальных случаях положим $D_i=G_i/\gamma-h_i>0$, $d=L(1/\gamma-1)$. Из $iG_i\ge L-o(1)$ и $ih_i\to L$ следует $\liminf k\min_{i\le k}D_i\ge d$, поскольку любой фиксированный начальный отрезок имеет положительный минимум. Для любого $\delta\in(0,1)$ на отрезке $[(1-\delta)k,k]$ при больших $k$ найдётся индекс с $iD_i\le d+\delta$ по среднеквадратичной сходимости. Значит, верхний предел не превосходит $(d+\delta)/(1-\delta)$. Устремляя $\delta$ к нулю, получаем $kU_k\to L+d$. Для времени остановки достаточно сравнить положительные $U_k$ на хвосте с $(L+d\pm\delta)/k$ или с $(L\pm\delta)/k$ в первом случае.
+\end{proof}

@@ -1,0 +1,115 @@
+\subsection{Скорость сближения зазора и невязки при нулевом гессиане на грани}
+\label{sec:flat-rate}
+
+\begin{proposition}\label{pr:flat-rate}
+В условиях теоремы~\ref{th:flat-convex} положим
+\[
+ r_n=\max_{\lfloor n/2\rfloor\le k\le n}\|x_k-x^*\|,\qquad
+ \omega(r)=\sup_{\|x-x^*\|\le r}\|\nabla^2 f(x)-H\|.
+\]
+Тогда
+\[
+ \frac{\|g_{n,T}\|}{z_n}
+   +\left|\frac{G_n}{h_n}-1\right|=O\big(r_n+\omega(r_n)\big).
+\]
+Если вблизи решения $\omega(r)=O(r^\beta)$ при $0<\beta\le1$ и
+$\varphi(t)-\varphi(0)\ge\mu\|t\|^s$ при $\mu>0$, $s>2$, то
+правая часть равна $O(n^{-\tau})$, где $\tau=\beta/(s-1)$.
+При дополнительном условии сферы
+\[
+ nh_n=M_* B+O(n^{-\tau}),\qquad
+ nG_n=M_* B+O(n^{-\tau}),\qquad
+ \varepsilon N_G(\varepsilon)=M_*B/\gamma+O(\varepsilon^\tau).
+\]
+\end{proposition}
+
+\begin{proof}
+Сохраним обозначения $R_k,\sigma,b$ из доказательства теоремы~\ref{th:flat-convex}.
+Уже известно, что $R_k\to0$ и $\alpha_k=\Theta(1/k)$.
+Пусть $\delta_n=r_n+\omega(r_n)$. Предположим на подпоследовательности
+$R_n/\delta_n\to\infty$. Для $N=\lfloor n/2\rfloor$ выберем
+$j\in[N,n]$, максимизирующий $(j-N)R_j$. Тогда $R_j\ge R_n$ и
+$j-N\ge c_0 nR_n$ с некоторым $c_0>0$ по ограниченности $R_j$.
+
+Рассмотрим последние $L=\lfloor n\sqrt{\delta_n R_n}\rfloor$ шагов перед $j$.
+Имеем $n\delta_n=o(L)$ и $L=o(nR_n)$, так как $n\delta_n$ отделено от нуля
+по оценке для $z_n$. При $j-L\le k\le j$ отсюда и из выбора $j$ следуют
+\[
+ R_k\le2R_j,\qquad z_k/Z=1+O(L/n)=1+o(R_j),\qquad Z=z_j.
+\]
+Введём выпуклую функцию
+$\Phi(t)=(\varphi(t)/Z+\langle b,t\rangle)/R_j$.
+Разложение градиента вдоль нормали с остатком $O(z_k\omega(r_n))$ даёт
+\[
+ u_k=\nabla\Phi(t_k)=g_{k,T}/(z_kR_j)+o(1).
+\]
+Векторы $u_k$ ограничены, их приращения равны
+$O(\omega(r_n)\alpha_k/(Z R_j))=o(1)$.
+Как в теореме~\ref{th:flat-convex}, равномерно на этом промежутке
+\[
+ \sigma(u_k)=R_k/R_j+o(1),\qquad
+ \Phi(t_k)-\Phi(t_{k+1})=\alpha_k\big(R_k/R_j+o(1)\big).
+\]
+По выпуклости в начальной точке
+$\Phi(t_{j-L})-\Phi(t_j)\le2r_n\|u_{j-L}\|=O(r_n)$.
+Поскольку $\sum_{k=j-L}^{j-1}\alpha_k\asymp L/n$, среднее $R_k/R_j$
+с весами $\alpha_k$ стремится к нулю. Значит, есть подъём от $o(1)$ до
+единицы. Применяя к $R_k/R_j$ рассуждение о двух уровнях с одной
+и той же гранью, получаем противоречие. Это доказывает $R_n=O(\delta_n)$.
+
+Далее $\nabla\varphi(t_n)=O(z_n)$. По выпуклости
+\[
+ 0\le \varphi(t_n)-\varphi(0)
+ \le\langle\nabla\varphi(t_n),t_n\rangle=O(z_n\|t_n\|).
+\]
+Поэтому $h_n=cz_n+O(z_n r_n)$ по формуле Тейлора вдоль нормали,
+а $G_n=cz_n+O(z_n\delta_n)$ по формуле зазора.
+При указанном росте $\|t_n\|=O(n^{-1/(s-1)})$, что даёт
+$\delta_n=O(n^{-\tau})$.
+
+При условии сферы запишем $b_i=B+\langle a,v_i\rangle$.
+Из рекурсии для $t_k/z_k$ и (5) имеем
+\[
+ \frac{B+\langle a,t_{k+1}\rangle}{z_{k+1}}-
+ \frac{B+\langle a,t_k\rangle}{z_k}
+ =b_{i_k}\left(\frac1{z_{k+1}}-\frac1{z_k}\right)
+ =\frac c{M_*}+O(k^{-\tau}).
+\]
+Суммируя и учитывая $0<\tau<1$, получаем
+$nz_n=M_*B/c+O(n^{-\tau})$. Для времени остановки при
+$k=N_G(\varepsilon)$ осталось применить
+$G_k\le\gamma\varepsilon<G_{k-1}$ и $k\asymp1/\varepsilon$.
+\end{proof}
+
+\paragraph{Точность показателя на ребре.}
+Для каждого $0<\beta\le1$ при $s=2+\beta$ порядок $O(k^{-\tau})$
+для $|G_k/h_k-1|$ нельзя заменить на $o(k^{-\tau})$.
+Действительно, на $[-1,1]\times[0,1]$ положим
+\[
+ f(t,z)=(1-\eta t)z+|t|^s/s,\qquad \eta=1/10,\qquad
+ L_0=3,\quad L_1=1,\quad \gamma=1/2.
+\]
+Гессиан гёльдеров с показателем $\beta$, его норма не выше $2+\eta$.
+Условие (2) следует из
+$(1-\gamma/s)|t|^s+z(1-\gamma-(2-\gamma)\eta t)\ge0$.
+Решение $(0,0)$ единственно. При $z>0$ выбор правого конца возможен
+только при $t\le\eta^{1/(s-1)}<1/2$, а левого только при $t\ge0$.
+Поэтому $\|d_k\|\ge1/2$ и $\|g_k\|<2$ исключают полный шаг.
+
+Пусть $z_0>0$, $u_k=|t_k|^{s-2}t_k-\eta z_k$.
+По теореме~\ref{th:flat-convex} имеем
+$u_k=o(z_k)$, $t_k\sim(\eta z_k)^{1/(s-1)}$ и
+$|t_{k+1}-t_k|\sim z_k/M_*$, где $M_*=4e$.
+Из $z_{k+1}-z_k=O(z_k^2)$ и теоремы о среднем получаем
+\[
+ |u_{k+1}-u_k|\sim\frac{(s-1)\eta^\tau}{M_*}z_k^{1+\tau}.
+\]
+Так как $z_{k+1}/z_k\to1$, верхний предел
+$|u_k|/z_k^{1+\tau}$ не меньше половины указанного коэффициента.
+Наконец, $G_k-h_k=|u_k|+t_k u_k-|t_k|^s/s$.
+При $\beta<1$ последнее слагаемое есть $o(z_k^{1+\tau})$.
+При $\beta=1$ его модуль после деления на $z_k^{1+\tau}$ стремится к
+$\eta^{3/2}/3<\sqrt\eta/M_*$.
+В обоих случаях $\limsup k^\tau(G_k/h_k-1)>0$.
+Следовательно, обе оценки для $kh_k$ и $kG_k$ одновременно
+улучшить до $o(k^{-\tau})$ также нельзя.

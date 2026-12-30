@@ -1,0 +1,92 @@
+\subsection{Нулевой гессиан вдоль грани и условие сферы}
+\label{sec:flat-sphere}
+
+Рассмотрим внешний режим при единственном решении, строгой дополнительности и (1), (2). Сохраним вершинный оракул и шаг (5). Пусть квадратичная форма гессиана равна нулю на всём $T$, то есть
+\[
+ \langle Ht,t\rangle=0\qquad (t\in T).
+\]
+Воспользуемся разложением $x_k-x^*=t_k+z_kw$ и уже установленными свойствами
+\[
+ z_{k+1}=(1-\alpha_k)z_k,\qquad
+ h_k\sim c z_k,\qquad z_k=\Theta(1/k),\qquad c=\langle p,w\rangle>0 .
+\]
+Пусть $v_1,\ldots,v_m$ есть вершины $F$, из которых вычтено $x^*$, $b_i=\|v_i\|^2>0$. С некоторого номера $K$ имеем $s_k=x^*+v_{i_k}$. Обозначим
+\[
+ \mathcal P=\left\{\pi\in\mathbb R^m:\ \pi_i\ge0,\quad
+                \sum_i\pi_i=1,\quad \sum_i\pi_i v_i=0\right\},
+ \qquad B(\pi)=\sum_i\pi_i b_i.
+\]
+Положим $B_-=\min_{\mathcal P}B$, $B_+=\max_{\mathcal P}B$. Эти величины положительны. Символ $\operatorname{av}_n a_k$ далее означает $(n-K)^{-1}\sum_{k=K}^{n-1}a_k$.
+
+\begin{theorem}[Геометрия предельного коэффициента]\label{th:flat-sphere}
+Имеем
+\[
+ nh_n=\frac{M_*}{\operatorname{av}_n (1/b_{i_k})}+o(1),\qquad
+ M_* B_-\le\liminf kh_k\le\limsup kh_k\le M_* B_+ .
+\]
+Равенство $B_-=B_+=B$ равносильно тому, что все вершины грани лежат на одной сфере в её аффинной оболочке. Тогда
+\[
+ kh_k\longrightarrow M_* B,\quad
+ \operatorname{av}_n(kG_k-M_* B)^2\longrightarrow0,\quad
+ \liminf kG_k=M_* B,\quad
+ \varepsilon N_G(\varepsilon)\longrightarrow M_* B/\gamma ,
+\]
+где $N_G(\varepsilon)=\min\{k:G_k\le\gamma\varepsilon\}$ и последний предел берётся при $\varepsilon\downarrow0$. Если $F$ есть симплекс, то условие сферы выполнено автоматически, $\pi\in\mathcal P$ единственна, а частота выбора вершины $i$ равна $\pi_i b_i/B$.
+\end{theorem}
+
+\begin{proof}
+\textit{Среднеквадратичная оценка.}
+Пусть $g_{k,T}$ есть проекция градиента на $T$ и $e_k=h_k-cz_k=o(z_k)$. Имеем $\alpha_k\to0$, $\sum_{k\ge n}\alpha_k^2=O(h_n)$ по (5), (6), так как $\|d_k\|$ отделена от нуля. По формуле Тейлора
+\[
+ \begin{aligned}
+ G_k&=\langle g_{k,T},t_k-v_{i_k}\rangle+(c+o(1))z_k,\\
+ e_k-e_{k+1}
+ &=\alpha_k\langle g_{k,T},t_k-v_{i_k}\rangle
+    +o(\alpha_kz_k)+o(\alpha_k^2).
+ \end{aligned}
+\]
+Вторая формула использует $\langle Hd_k,d_k\rangle\to0$, поскольку $d_k=v_{i_k}+o(1)$ и $v_{i_k}\in T$. Относительная внутренность решения и правило оракула дают $\langle g_{k,T},t_k-v_{i_k}\rangle\ge r\|g_{k,T}\|$ с некоторым $r>0$ на хвосте. Таким образом, $\alpha_k\ge C_0\|g_{k,T}\|$ с $C_0>0$. Так как $\sum_{k\ge n}\alpha_k z_k=z_n$ и $\sum_{k\ge n}z_k^2=O(1/n)$, суммирование второй формулы от $n$ до бесконечности даёт
+\[
+ \sum_{k\ge n}\|g_{k,T}\|^2=o(1/n).
+\]
+На каждом блоке $n\le k<2n$ среднее величины $\|g_{k,T}\|^2/z_k^2$ стремится к нулю. Разбивая префикс на такие блоки и оценивая последний неполный блок полным, получаем $\operatorname{av}_n\|g_{k,T}/z_k\|^2\to0$. Из первой формулы и правила (5) теперь следуют
+\[
+ \operatorname{av}_n\left(\frac{G_k}{z_k}-c\right)^2\to0,\qquad
+ \operatorname{av}_n\left(\frac{\alpha_k}{z_k}-\frac{c}{M_*b_{i_k}}\right)^2\to0.
+\]
+Во втором пределе использованы $M_k\to M_*$ и $\|d_k\|^2=b_{i_k}+o(1)$ при $\min b_i>0$.
+
+\textit{Средние перемещения.}
+Из $\alpha_k\to0$ и ограниченности средних $\alpha_k/z_k$ получаем
+\[
+ \frac1{nz_n}=\frac{c}{M_*}\operatorname{av}_n(1/b_{i_k})+o(1)
+\]
+суммированием $1/z_{k+1}-1/z_k=\alpha_k/((1-\alpha_k)z_k)$. Кроме того,
+\[
+ \operatorname{av}_n\frac{t_{k+1}-t_k}{z_k}
+ =\frac{c}{M_*}\operatorname{av}_n\frac{v_{i_k}}{b_{i_k}}+o(1),
+\]
+так как $t_{k+1}-t_k=\alpha_k(v_{i_k}-t_k)$ и $t_k\to0$. Левая часть стремится к нулю. Действительно, суммирование по частям даёт
+\[
+ \sum_{k=K}^{n-1}\frac{t_{k+1}-t_k}{z_k}
+ =\frac{t_n}{z_{n-1}}-\frac{t_K}{z_K}
+    -\sum_{k=K+1}^{n-1}t_k\left(\frac1{z_k}-\frac1{z_{k-1}}\right)=o(n).
+\]
+Здесь достаточно монотонности $1/z_k$, оценки $1/z_n=O(n)$ и сходимости $t_k\to0$. Поточечная ограниченность приращений $1/z_k$ не требуется.
+
+Пусть $q_{n,i}$ есть доля выборов вершины $i$ среди шагов от $K$ до $n-1$. Положим
+\[
+ \pi_{n,i}=\frac{q_{n,i}/b_i}{\sum_j q_{n,j}/b_j}.
+\]
+По доказанному выше все предельные точки $\pi_n$ принадлежат $\mathcal P$. При этом $B(\pi_n)=1/\operatorname{av}_n(1/b_{i_k})$, где формулу $B$ применяем к любому вектору весов. Так как $h_n\sim cz_n$, первая часть теоремы доказана. Если $\mathcal P$ одноточечно, то $\pi_n\to\pi$ и $q_{n,i}\to\pi_i b_i/B(\pi)$.
+
+\textit{Критерий сферы.}
+Существует $\pi\in\mathcal P$ с $\pi_i>0$ для всех $i$. Для каждой вершины $v_i$ точка $-\delta v_i$ при достаточно малом $\delta>0$ принадлежит $F-x^*$. Поэтому нуль можно представить с положительным весом вершины $v_i$. Усредним такие представления. Вследствие этого постоянство $B$ на $\mathcal P$ равносильно условию $\sum_i b_i u_i=0$ для всех $u$ с $\sum_i u_i=0$ и $\sum_i u_i v_i=0$. По линейной алгебре это означает $b_i=B+\langle a,v_i\rangle$ с некоторым $a\in T$, то есть
+\[
+ \|v_i-a/2\|^2=B+\|a\|^2/4\qquad(1\le i\le m).
+\]
+Обратное следует раскрытием квадрата. В частности, для симплекса постоянство $B$ следует из единственности барицентрических координат.
+
+\textit{Время остановки.}
+Пусть $B_-=B_+=B$. Тогда $kz_k\to M_*B/c$ и среднеквадратичная оценка для $G_k/z_k$ даёт такую же сходимость $kG_k$ к $L=M_*B$. Первое разложение зазора даёт $kG_k\ge L-o(1)$. Для любой $\delta>0$ индексы с $kG_k\le L+\delta$ имеют плотность единица. Поэтому при любом фиксированном $\epsilon>0$ они пересекают каждый достаточно поздний отрезок $[n,(1+\epsilon)n]$. Отсюда $\liminf kG_k=L$. Беря $n=\lceil(L+\delta)/(\gamma\varepsilon)\rceil$, получаем $\limsup_{\varepsilon\downarrow0}\varepsilon N_G(\varepsilon)\le(1+\epsilon)(L+\delta)/\gamma$. Нижняя оценка следует из $G_k\ge(L-\delta)/k$ на хвосте и положительности предыдущих зазоров. Остаётся устремить $\epsilon,\delta$ к нулю.
+\end{proof}

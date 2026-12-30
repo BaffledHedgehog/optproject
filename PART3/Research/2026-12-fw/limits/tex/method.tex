@@ -1,35 +1,4 @@
-\subsection{Правило шага и остановка}
-
-Сохраняем обозначения и номера базовых формул рабочей редакции от 28 декабря [1]. Все остальные формулы и утверждения имеют местную нумерацию. Пусть $Q$ есть компактный многогранник в евклидовом пространстве, $x^*\in\arg\min_Q f$, $f^*=f(x^*)$. Для $f\in C^2$ в окрестности $Q$ предполагаем при $x\in Q$
-\begin{align}
- \|\nabla^2 f(x)\|&\le L_0+L_1\|\nabla f(x)\|,\qquad L_0>0,\quad L_1\ge0,\tag{1}\label{base:L}\\
- \gamma(f(x)-f^*)&\le\langle\nabla f(x),x-x^*\rangle,\qquad 0<\gamma\le1 .\tag{2}\label{base:quasar}
-\end{align}
-Для выпуклой функции подходит $\gamma=1$. В точке $x_k$ положим $g_k=\nabla f(x_k)$, $h_k=f(x_k)-f^*$. Линейный оракул возвращает вершину $s_k$, минимизирующую $\langle g_k,s\rangle$ на $Q$. Пишем
-\[
- d_k=s_k-x_k,\qquad G_k=-\langle g_k,d_k\rangle\ge\gamma h_k,\qquad
- M_k=e(L_0+L_1\|g_k\|).
-\]
-При $G_k=0$ решение найдено. Иначе используем шаг Выгузова и Стонякина [2, алгоритм 1] и коэффициент направления из [1]
-\begin{equation}
- \alpha_k=\min\left\{1,\frac{G_k}{M_k\|d_k\|^2}\right\},\qquad
- x_{k+1}=x_k+\alpha_k d_k,\qquad
- \lambda_k=\frac{G_k}{2\|g_k\|\|d_k\|^2}.\tag{5}\label{base:step}
-\end{equation}
-При неполном шаге $\lambda_k=M_k\alpha_k/(2\|g_k\|)$. Нормировка с двойкой соответствует [1]. Вдоль отрезка на расстоянии $s$ от $x_k$ норма гессиана не больше $(L_0+L_1\|g_k\|)\exp(L_1s)$ по (1) и неравенству Гронуолла. Поскольку $L_1\alpha_k\|d_k\|\le1/e$, формула Тейлора даёт
-\begin{equation}
- h_k-h_{k+1}\ge\alpha_k G_k-\tfrac12 M_k\alpha_k^2\|d_k\|^2
- \ge \tfrac12\alpha_k G_k.\tag{6}\label{base:desc}
-\end{equation}
-В частности, $G_k\to0$, иначе на подпоследовательности оба множителя справа отделены от нуля по компактности и (5). Значит, $h_k\to0$. При единственном минимуме $x_k\to x^*$.
-
-Время остановки $N_G(\varepsilon)$ равно первому номеру $k$ с $G_k/\gamma\le\varepsilon$. Накопленная оценка даёт время $N_U(\varepsilon)$ при $U_k\le\varepsilon$, где при отсутствии начальной нижней оценки
-\begin{equation}
- U_k=f(x_k)-\max_{0\le j\le k}\big(f(x_j)-G_j/\gamma\big)
-     =h_k+\min_{0\le j\le k}(G_j/\gamma-h_j).\tag{13}\label{base:acc}
-\end{equation}
-Имеем $h_k\le U_k\le G_k/\gamma$. Обе проверки выполнимы без знания $f^*$.
-
+\input{basics}
 \subsection{Внешняя траектория}
 
 Обозначим
