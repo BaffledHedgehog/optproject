@@ -24,7 +24,7 @@ SOURCE = Path(__file__).resolve().parents[1]
 FAST = (("two_returns", "projective", "global_check", "cover", "delta_test"),
         ("quadratic", "diffuse", "halving", "probe", "critical"),
         ("prob_examples",))
-SLOW = (("blocks", "high_precision"), ("simplex_grid",),
+SLOW = (("blocks", "high_precision"), ("original_sets","simplex_grid"),
         ("check_halving", "check_probe", "block_plot", "penalty_blocks",
          "diabetes_grid", "halving_diabetes", "bt_precision", "paired_stop"))
 ARGS = {"quadratic": ("--orbits", "120000"),
@@ -32,7 +32,8 @@ ARGS = {"quadratic": ("--orbits", "120000"),
         "critical": ("--steps", "10000"), "delta_test": ("--steps", "50000"),
         "paired_stop": ("--mp",)}
 # All other scripts report their results on stdout, saved as <name>.txt.
-OUTPUTS = {"blocks": ("blocks.csv", "blocks_trace.csv"),
+OUTPUTS = {"original_sets": ("original_sets.csv",),
+           "blocks": ("blocks.csv", "blocks_trace.csv"),
            "halving": ("halving.csv",), "probe": ("probe.csv",),
            "penalty_blocks": ("penalty_blocks.csv",),
            "block_plot": ("block_plot.pdf",)}
@@ -77,8 +78,9 @@ def reproduce(work, args):
     for path in (SOURCE / "tests").glob("*.py"):
         shutil.copyfile(path, work / "tests" / path.name)
     if args.slow:
-        # Appendix D inputs only. No experiments outside limits are run.
-        for rel in ("experiments/penalty.py", "results/penalty.json"):
+        # Inputs and reusable objective functions from the working paper.
+        for rel in ("experiments/penalty.py", "results/penalty.json",
+                    "experiments/relu.py", "results/cuts.csv", "results/relu_hits.csv"):
             dst = work.parent / rel
             dst.parent.mkdir(exist_ok=True)
             shutil.copyfile(SOURCE.parent / rel, dst)
@@ -103,6 +105,8 @@ def reproduce(work, args):
                 output = run(name, options)
                 if name == "simplex_grid":
                     output = run(name, ("--summary-only",))
+                if name == "original_sets":
+                    (work / "data" / "original_sets.csv").write_bytes(output)
                 if name + ".txt" in files:
                     (work / "data" / (name + ".txt")).write_bytes(output)
                 for filename in files:

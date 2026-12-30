@@ -1,0 +1,32 @@
+\paragraph{Если $\gamma$ зависит от допуска.}
+В обоих запусках возьмём одно и то же $0<\gamma\le1$,
+постоянное во время расчёта. Положим $\Delta=a(1/\gamma-1)$.
+Первая нижняя граница из $T$ равна $-\Delta$, поэтому по (13)
+\[
+ U_{k+1}^{T}=\min\{U_k^{B},h_k^{B}+\Delta\},\qquad
+ N_U^{T}(\varepsilon)=1+\min\{N_U^{B}(\varepsilon),
+                                     N_h^{B}(\varepsilon-\Delta)\}.
+\]
+Здесь второе равенство верно при $0<\varepsilon<a/\gamma$,
+причём $N_h^{B}(s)=\infty$ при $s\le0$. В частности, если
+$\gamma\le a/(a+\varepsilon)$, то $N_U^{T}=1+N_U^{B}$.
+
+Пусть $P=\psi(\log(1/\varepsilon))$, $d=\max\{0,\varepsilon-\Delta\}$
+и $C=M_* /(M_*-1/2)$. При $\varepsilon\downarrow0$ равномерно по
+$0<\gamma\le1$ имеем
+\begin{equation}\label{eq:gamma-history}
+ \frac{N_U^{B}(\varepsilon)}{N_U^{T}(\varepsilon)}
+ \sim\max\left\{1,\frac{CPd}{\varepsilon}\right\}.
+\end{equation}
+Действительно, при $d=0$ достаточно точного равенства выше и
+$N_U^{B}(\varepsilon)\ge N_h^{B}(\varepsilon)\to\infty$.
+При $d>0$ имеем $1\le1/\gamma<1+\varepsilon/a$.
+Оценка $U_k^{B}$ лежит между своим значением при $\gamma=1$
+и $G_k^{B}/\gamma$. Поэтому $N_U^{B}(\varepsilon)\sim M_*/(\varepsilon P)$
+равномерно в этом случае. При $d_0=\varepsilon/(2CP)\le d\le\varepsilon$
+выполнено $\psi(\log(1/d))\sim P$ равномерно, поскольку
+$\log P=O(\log\log(1/\varepsilon))$ и $\psi'(s)/\psi(s)=O(1/s)$.
+Отсюда $N_h^{B}(d)\sim(M_*-1/2)/(dP^2)$, что даёт
+\eqref{eq:gamma-history} по формуле для минимума.
+При $0<d<d_0$ достаточно
+$N_h^{B}(d)\ge N_h^{B}(d_0)\sim 2N_U^{B}(\varepsilon)$.

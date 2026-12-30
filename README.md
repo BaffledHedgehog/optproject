@@ -1,6 +1,8 @@
 # Проект по оптимизации
 
-**Продолжение от 30 декабря 2026 г.** [Перезапуск по зазору](PART3/Research/2026-12-fw/limits/tex/FW_halving_ru.pdf), [предел нормированной невязки на симплексе](PART3/Research/2026-12-fw/limits/tex/FW_limits_ru.pdf), [коэффициент направления и зазор](PART3/Research/2026-12-fw/limits/tex/FW_returns_ru.pdf). [Все записки, доказательства и вычислительные проверки](PART3/Research/2026-12-fw/limits/README.md).
+**Продолжение от 30 декабря 2026 г.** [К обсуждению с научным руководителем, 4 страницы](PART3/Research/2026-12-fw/limits/tex/FW_update_ru.pdf).
+[Два времени остановки](PART3/Research/2026-12-fw/limits/tex/FW_stopping_ru.pdf), [перезапуск на квадрате и симплексе](PART3/Research/2026-12-fw/limits/tex/FW_halving_ru.pdf), [пример без предела нормированной невязки](PART3/Research/2026-12-fw/limits/tex/FW_limits_ru.pdf).
+[Все шесть записок и проверка вычислений](PART3/Research/2026-12-fw/limits/README.md).
 
 **Исследование от 28 декабря 2026 г.** Геометрия грани и шаг по зазору Франк-Вульфа.
 [Краткое изложение](PART3/Research/2026-12-fw/paper/FW_brief_checked_ru.pdf), [русская рукопись](PART3/Research/2026-12-fw/paper/FW_checked_ru.pdf),
