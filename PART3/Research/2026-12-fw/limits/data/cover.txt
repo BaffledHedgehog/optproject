@@ -1,0 +1,12 @@
+step 1 active 3 images 3 captured 0 0
+step 10 active 25 images 153 captured 0 0
+step 20 active 36 images 469 captured 1 0
+step 30 active 43 images 872 captured 2 0
+step 40 active 47 images 1343 captured 4 2
+step 50 active 37 images 1778 captured 13 11
+step 60 active 25 images 2089 captured 18 18
+step 70 active 16 images 2295 captured 22 23
+step 80 active 8 images 2417 captured 26 27
+step 90 active 1 images 2461 captured 29 31
+step 92 active 0 images 2463 captured 29 32
+All limiting paths from the core enter a strict radius-1/100 disk.

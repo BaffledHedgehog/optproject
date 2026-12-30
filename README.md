@@ -1,5 +1,7 @@
 # Проект по оптимизации
 
+**Продолжение от 30 декабря 2026 г.** [Предел нормированной невязки на симплексе](PART3/Research/2026-12-fw/limits/tex/FW_limits_ru.pdf). [Доказательства и воспроизводимые проверки](PART3/Research/2026-12-fw/limits/README.md).
+
 **Исследование от 28 декабря 2026 г.** Геометрия грани и шаг по зазору Франк-Вульфа.
 [Краткое изложение](PART3/Research/2026-12-fw/paper/FW_brief_checked_ru.pdf), [русская рукопись](PART3/Research/2026-12-fw/paper/FW_checked_ru.pdf),
 [проверка доказательств](PART3/Research/2026-12-fw/paper/FW_proof_audit_ru.pdf), [данные и исходники](PART3/Research/2026-12-fw/README_RU.md).

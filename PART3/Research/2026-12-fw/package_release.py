@@ -4,7 +4,7 @@ from pathlib import Path
 import zipfile
 
 ROOT=Path(__file__).resolve().parent
-STAMP=(2026,12,28,12,0,0)
+STAMP=(2026,12,30,12,0,0)
 TEMP_SUFFIXES={'.aux','.log','.out','.toc','.xdv','.pyc'}
 
 
