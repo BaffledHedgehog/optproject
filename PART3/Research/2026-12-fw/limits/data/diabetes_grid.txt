@@ -1,0 +1,10 @@
+1.0 off min median max 1 32.0 699 better equal worse 0 100 0 sum k 13162 median calls 65.0 sum calls 26421 worst extra steps 0 at R 0.01
+1.0 full min median max 1 20.0 142 better equal worse 27 73 0 sum k 2457 median calls 45.0 sum calls 5386 worst extra steps 0 at R 0.01
+1.0 first min median max 1 28.0 657 better equal worse 18 82 0 sum k 4740 median calls 58.0 sum calls 9677 worst extra steps 0 at R 0.01
+1.0 late min median max 1 19.5 142 better equal worse 27 73 0 sum k 2301 median calls 43.0 sum calls 4965 worst extra steps 0 at R 0.01
+1.0 screen min median max 1 20.0 142 better equal worse 27 73 0 sum k 2457 median calls 45.0 sum calls 5358 worst extra steps 0 at R 0.01
+1.26 off min median max 1 16.0 452 better equal worse 0 100 0 sum k 8420 median calls 32.0 sum calls 16840 worst extra steps 0 at R 0.01
+1.26 full min median max 1 12.0 125 better equal worse 22 78 0 sum k 1555 median calls 27.0 sum calls 3414 worst extra steps 0 at R 0.01
+1.26 first min median max 1 13.0 452 better equal worse 14 86 0 sum k 4304 median calls 27.0 sum calls 8708 worst extra steps 0 at R 0.01
+1.26 late min median max 1 12.0 125 better equal worse 22 78 0 sum k 1598 median calls 26.0 sum calls 3406 worst extra steps 0 at R 0.01
+1.26 screen min median max 1 12.0 125 better equal worse 22 78 0 sum k 1555 median calls 27.0 sum calls 3387 worst extra steps 0 at R 0.01
