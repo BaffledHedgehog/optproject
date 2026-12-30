@@ -1,0 +1,71 @@
+\subsection{Когда среднее по направлениям даёт точный критерий}\label{sec:ratio}
+
+Рассмотрим подряд обычные шаги (5) без перезапусков. Подстановка $G_k\ge\gamma h_k$ в (6) удобна для верхней оценки невязки. Чтобы понять, когда при ней теряется скорость, оставим отношение $G_k/h_k$. Получим также оценку того, насколько сильно один шаг вообще может уменьшить невязку. Для этого продолжим шаг вдоль той же хорды.
+
+\begin{proposition}[Две границы относительного спуска]\label{pr:ratio}
+Пусть выполнены (1), (2) на компактном выпуклом $Q$, оракул точен, траектория бесконечна и $\limsup_k\alpha_k<1$. Для всех достаточно больших $k$ положим
+\[
+ q_k=\frac{\alpha_k G_k}{h_k}
+     =\frac{2\|g_k\|\lambda_k}{M_k}\frac{G_k}{h_k},
+ \qquad B_k=\frac{\exp(eL_1\alpha_k\|d_k\|)}{e},\qquad
+ c_k=\min\{1/B_k,1/\alpha_k\}.
+\]
+Тогда $B_k<1$, $c_k>1$ и при $\delta_k=1-h_{k+1}/h_k$ имеем
+\begin{align}
+ (1-B_k/2)q_k\ &\le\ \delta_k\ \le\ (1+B_k/2)q_k,\label{eq:ratio-local}\\
+ q_k\ &\le\ \frac{1}{c_k-B_kc_k^2/2},\qquad
+ \delta_k\ \le\ \frac{1-B_k/2}{c_k-B_kc_k^2/2} .\label{eq:ratio-upper}
+\end{align}
+В частности, если $\limsup_k\alpha_k\le1/e$, то
+\begin{equation}\label{eq:ratio-limit}
+ \limsup_k q_k\le 2/e,\qquad
+ \liminf_k\frac{h_{k+1}}{h_k}\ge(1-1/e)^2 .
+\end{equation}
+Обе константы достигаются при ненулевом градиенте в решении.
+
+При исходном условии $\limsup_k\alpha_k<1$ равносильны три утверждения:
+\begin{enumerate}
+\item $h_k\le C\theta^k$ с некоторыми $C>0$, $0<\theta<1$.
+\item $G_k\le C'\theta'^{\,k}$ с некоторыми $C'>0$, $0<\theta'<1$.
+\item $\displaystyle\liminf_{n\to\infty}\frac1n\sum_{k<n}\frac{\alpha_k G_k}{h_k}>0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+По (6) $G_k\to0$, а на хвосте $\alpha_k^2\|d_k\|^2=\alpha_k G_k/M_k\to0$. Поэтому $B_k\to1/e$, $c_k\le e$ и $\liminf c_k>1$. Опустим индекс $k$. На отрезке $x+t\alpha d$, $0\le t\le c$, точки допустимы, так как $c\alpha\le1$. Введём
+\[
+ w(t)=-\frac{\langle\nabla f(x+t\alpha d),d\rangle}{G},\qquad
+ I(a)=\int_0^a w(t)\,dt=\frac{f(x)-f(x+a\alpha d)}{\alpha G}.
+\]
+Имеем $w(0)=1$. По оценке гессиана из §\,1 и равенству $\alpha M\|d\|^2=G$ получаем
+\[
+ |w'(t)|\le \frac{\alpha\|d\|^2}{G}\frac{M}{e}
+                  \exp(L_1t\alpha\|d\|)\le B .
+\]
+Значит, $1-B/2\le I(1)\le1+B/2$, что даёт \eqref{eq:ratio-local}. Пусть $J(a)=a-Ba^2/2$. Имеем $1/q\ge I(c)\ge J(c)>0$, так как $f(x+c\alpha d)\ge f^*$.
+
+Для второй части \eqref{eq:ratio-upper} важно сравнить обе площади одновременно. Функция $w(t)-(1-Bt)$ неотрицательна и не убывает. Её среднее на $[0,c]$ не меньше среднего на $[0,1]$. Поэтому $I(c)-J(c)\ge c(I(1)-J(1))$. Так как $J(c)\le cJ(1)$, отсюда
+\[
+ \delta=qI(1)\le I(1)/I(c)\le J(1)/J(c).
+\]
+При $\limsup\alpha_k\le1/e$ имеем $c_k\to e$, откуда следует \eqref{eq:ratio-limit}.
+
+В общем случае $J(c)-J(1)\ge(c-1)^2/(2c)$ по $B\le1/c$. Поэтому $\delta_k\le1-\eta$ при некотором $\eta>0$ на хвосте. Суммируя $\delta_k\le-\log(1-\delta_k)\le\delta_k/\eta$ и используя \eqref{eq:ratio-local}, получаем для достаточно большого $K$ и всех $n>K$
+\[
+ \tfrac12\sum_{k=K}^{n-1}q_k
+ \ \le\ \log\frac{h_K}{h_n}
+ \ \le\ \frac{3}{2\eta}\sum_{k=K}^{n-1}q_k .
+\]
+Это доказывает равносильность первого и третьего утверждений. Второе равносильно первому по $\kappa G_k^2\le h_k\le G_k/\gamma$.
+
+Для проверки точности возьмём квадрат $[1,3]\times[-1,1]$, $f(x,y)=x-1+y^2/2$, $L_0=\gamma=1$, $L_1=0$. Решение $(1,0)$ имеет градиент $(1,0)$. Начнём в $(1,y_0)$ с $0<|y_0|\le1$. Оракул выдаёт $(1,-\operatorname{sign}y)$, поэтому
+\[
+ G=|y|(1+|y|),\qquad
+ \alpha=\frac{|y|}{e(1+|y|)},\qquad y^+=(1-1/e)y.
+\]
+Следовательно, $q_k=2/e$ и $h_{k+1}/h_k=(1-1/e)^2$ при каждом $k$.
+\end{proof}
+
+\paragraph{Как читать критерий.}
+В последнем примере $\alpha_k$ и $\lambda_k$ суммируемы, а $G_k/h_k$ растёт обратно пропорционально $|y_k|$. Произведение в $q_k$ сохраняет истинную скорость. Для вычисления $q_k$ нужна невязка, поэтому это условие для анализа. Правило перезапуска из §\,1 не использует $f^*$.
+
