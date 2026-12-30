@@ -1,0 +1,44 @@
+test init method median_Q max_Q sum_Q sum_f fewer/equal/more_vs_FW R=.4(M_0 N_U Q f)
+values 1.0 first FW residual (-/0/+) 14 29 57 min nonzero |rho-M| -
+values 1.0 FW 33.0 700 13262 26421 0/100/0 1.0 653 655 1309
+values 1.0 BLOCK 21.0 143 2557 5386 27/73/0 1.0 9 10 22
+values 1.0 HALVE 31.0 244 3510 6725 29/28/43 1.0 None 11 20
+values 1.0 PROBE 22.0 82 2589 4915 47/28/25 1.0 None 11 20
+values 1.26 first FW residual (-/0/+) 100 0 0 min nonzero |rho-M| -
+values 1.26 FW 17.0 453 8520 16840 0/100/0 0.63 416 417 832
+values 1.26 BLOCK 13.0 126 1655 3414 22/78/0 0.63 4 5 10
+values 1.26 HALVE 14.0 59 1849 3345 40/26/34 0.63 None 8 13
+values 1.26 PROBE 14.0 44 1437 2551 38/26/36 0.63 None 8 13
+values both FW 29.0 700 21782 43261 0/200/0
+values both BLOCK 14.0 143 4212 8800 49/151/0
+values both HALVE 17.0 244 5359 10070 69/54/77
+values both PROBE 17.0 82 4026 7466 85/54/61
+accept 1.0 first FW residual (-/0/+) 0 100 0 min nonzero |rho-M| 0.008013157158943907
+accept 1.0 FW 29.0 691 10869 21634 0/100/0 0.5 641 642 1283
+accept 1.0 BLOCK 24.0 220 3049 6384 15/85/0 0.5 17 18 39
+accept 1.0 HALVE 28.0 135 2986 5700 31/35/34 0.5 None 15 28
+accept 1.0 PROBE 24.5 112 3033 5799 26/33/41 0.5 None 15 28
+accept 1.26 first FW residual (-/0/+) 100 0 0 min nonzero |rho-M| 0.007190965473418909
+accept 1.26 FW 17.0 453 8520 16840 0/100/0 0.63 416 417 832
+accept 1.26 BLOCK 13.0 126 1655 3414 22/78/0 0.63 4 5 10
+accept 1.26 HALVE 14.0 59 1849 3345 40/26/34 0.63 None 8 13
+accept 1.26 PROBE 14.0 44 1437 2551 38/26/36 0.63 None 8 13
+accept both FW 24.0 691 19389 38474 0/200/0
+accept both BLOCK 16.0 220 4704 9798 37/163/0
+accept both HALVE 18.0 135 4835 9045 71/61/68
+accept both PROBE 19.0 112 4470 8350 64/59/77
+reject 1.0 first FW residual (-/0/+) 0 100 0 min nonzero |rho-M| 0.008906637148905272
+reject 1.0 FW 45.5 700 15980 31860 0/100/0 1.0 653 655 1309
+reject 1.0 BLOCK 20.0 94 2286 4835 43/57/0 1.0 9 10 22
+reject 1.0 HALVE 23.0 244 3664 7016 39/16/45 1.0 None 11 20
+reject 1.0 PROBE 19.5 82 2404 4543 62/17/21 1.0 None 11 20
+reject 1.26 first FW residual (-/0/+) 100 0 0 min nonzero |rho-M| 0.007190965473418909
+reject 1.26 FW 17.0 453 8520 16840 0/100/0 0.63 416 417 832
+reject 1.26 BLOCK 13.0 126 1655 3414 22/78/0 0.63 4 5 10
+reject 1.26 HALVE 14.0 59 1849 3345 40/26/34 0.63 None 8 13
+reject 1.26 PROBE 14.0 44 1437 2551 38/26/36 0.63 None 8 13
+reject both FW 32.0 700 24500 48700 0/200/0
+reject both BLOCK 14.0 126 3941 8249 65/135/0
+reject both HALVE 16.0 244 5513 10361 79/42/79
+reject both PROBE 16.0 82 3841 7094 100/43/57
+Extended precision: ties, N_U, Q, f matched in all 1600 control runs.

@@ -1,0 +1,2 @@
+mp.dps 60 series 64 rows 320
+Mismatches (case, m_init, tolerance, double, 60 digits) 0

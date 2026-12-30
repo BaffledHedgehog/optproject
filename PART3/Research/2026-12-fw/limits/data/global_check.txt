@@ -1,0 +1,8 @@
+1024 equal cells for 4z^2/3 over [0,27/2500], radius 1e-7
+initial discrepancy <= 0.0000000000000027
+max ||I-B dF||_inf <= 0.7188320
+max ||B F(predictor)||_inf <= 0.0000000091742
+min normalized separation >= 0.0168015
+min kappa >= 0.7819770
+max ||K-K(0)||_inf <= 0.00650008
+OK. Contraction, inclusion, separation and variation certified.
